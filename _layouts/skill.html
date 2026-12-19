@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ page.objective | escape }}">
+<title>{{ page.title | escape }} | njacksonmaths</title>
+<link rel="stylesheet" href="{{ '/assets/css/skill.css' | relative_url }}">
+</head>
+{% assign curriculum_entry = site.data.curriculum.records | where: "id", page.skill_id | first %}
+{% assign practice_total = 0 %}
+{% for group in page.practice %}{% assign practice_total = practice_total | plus: group.items.size %}{% endfor %}
+<body id="top">
+<header class="topbar"><div class="top-inner"><a href="{{ '/' | relative_url }}" class="brand" style="color:white;text-decoration:none" aria-label="njacksonmaths homepage">njackson<span>maths</span></a><div class="top-label"><a href="{{ '/' | relative_url }}#{{ curriculum_entry.area }}" style="color:#d1e0ec;text-decoration:none">Browse curriculum</a></div></div></header>
+<div class="layout">
+<aside class="sidebar" aria-label="Skill navigation">
+ <div class="side-card">
+  <div class="side-title">On this page</div>
+  <nav class="side-links">
+   <a href="#video" class="active">Instructional video</a><a href="#knowledge">Key knowledge</a><a href="#examples">Worked examples</a><a href="#check">Quick check</a><a href="#practice">Independent practice</a><a href="#challenge">Thinking hard</a><a href="#related">Related skills</a>
+  </nav>
+  <div class="progress-panel"><div class="progress-label"><span>Practice progress</span><span id="side-count">0/{{ practice_total }}</span></div><div class="meter" role="progressbar" aria-label="Independent practice questions correctly completed" aria-valuemin="0" aria-valuemax="{{ practice_total }}" aria-valuenow="0"><span id="progress-bar"></span></div><p class="under small">Correct answers</p></div>
+ </div>
+</aside>
+<main>
+<div class="breadcrumbs" aria-label="Curriculum hierarchy">{% for part in curriculum_entry.path %}{{ part | escape }} <span class="sep">›</span> {% endfor %}<strong>{{ page.title | escape }}</strong></div>
+<div class="hero{% unless page.hero %} no-equivalence{% endunless %}"><div><h1>{{ page.title | escape }}</h1><p>{{ page.objective | escape }}</p></div>{% if page.hero %}<div class="hero-equivalence" aria-label="{{ page.hero.left | escape }} equals {{ page.hero.right | escape }}"><span class="big">{{ page.hero.left | escape }}</span><span class="equal">=</span><span class="big">{{ page.hero.right | escape }}</span><span class="sub">{{ page.hero.caption | escape }}</span></div>{% endif %}</div>
+<section id="video">
+ <div class="section-heading"><h2>Instructional video</h2></div>
+ <div class="card">
+ {% if page.video_id and page.video_id != "" %}
+ <iframe class="video-frame" src="https://www.youtube-nocookie.com/embed/{{ page.video_id | escape }}" title="{{ page.video_title | escape }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+ {% else %}
+  <div class="video-slot"><div><div class="video-icon" aria-hidden="true">▷</div><h3>Video to be added here</h3><p class="under">{{ page.video_title | escape }}</p></div></div>
+  {% if page.video_plan %}<details class="video-brief" open><summary>Planned video content · approximately 4–5 minutes</summary><ul>{% for point in page.video_plan %}<li>{{ point | escape }}</li>{% endfor %}</ul></details>{% endif %}
+ {% endif %}
+ </div>
+</section>
+<section id="knowledge"><div class="section-heading"><h2>Key knowledge</h2></div><div class="card">{{ content }}</div></section>
+<section id="examples">
+ <div class="section-heading"><h2>Worked examples</h2><p>Follow the method, then try it yourself.</p></div>
+ <div class="examples">
+ {% for example in page.examples %}
+ <article class="card example"><div class="ex-heading">Example {{ forloop.index }} · {{ example.heading | escape }}</div><div class="ex-body"><p class="prompt">{{ example.prompt | escape }}</p><ol class="steps">{% for step in example.steps %}<li>{{ step | escape }}</li>{% endfor %}</ol><div class="answer-line">{{ example.answer | escape }}</div>{% if example.note and example.note != "" %}<p class="under">{{ example.note | escape }}</p>{% endif %}</div></article>
+ {% endfor %}
+ </div>
+</section>
+<section id="check">
+ <div class="section-heading"><h2>Check your understanding</h2><p>Choose one answer for each question.</p></div>
+ <div class="quick-grid" id="quick-grid">
+ {% for diagnostic in page.diagnostic %}
+ <article class="card quiz-card"><p class="quiz-title">{{ forloop.index }}. {{ diagnostic.prompt | escape }}</p><div class="options">{% for option in diagnostic.options %}<button class="opt" type="button" data-correct="{{ option.correct }}" data-feedback="{{ option.feedback | escape }}">{{ option.text | escape }}</button>{% endfor %}</div><p class="feedback" aria-live="polite"></p></article>
+ {% endfor %}
+ </div>
+</section>
+<section id="practice">
+ <div class="section-heading"><h2>Independent practice</h2><p>{{ practice_total }} questions · increasing challenge</p></div>
+ <p class="under" style="margin-bottom:12px">Try each question before checking your answer. You can reveal the worked solution if you get stuck. Enter the number only; any required unit is provided.</p>
+ <div class="practice-toolbar"><span class="toolbar-count" id="main-count" aria-live="polite">0 of {{ practice_total }} correct</span><div class="toolbar-actions"><button class="reset-btn" id="toggle-solutions" type="button">Show all solutions</button><button class="reset-btn" id="reset" type="button">Reset practice</button></div></div>
+ <noscript><div class="noscript">Interactive answer checking requires JavaScript. You can still use the questions and reveal each worked solution.</div></noscript>
+ <div id="practice-list" class="practice-list">
+ {% assign question_number = 0 %}
+ {% for group in page.practice %}
+ <div class="practice-group"><h3 class="group-name">{{ group.heading | escape }}<span class="line" aria-hidden="true"></span></h3><div class="practice-grid">
+ {% for question in group.items %}
+ {% assign question_number = question_number | plus: 1 %}
+ <article class="card question" data-answer="{{ question.answer }}" data-q="{{ question_number }}"><div class="question-header"><span class="qnum">{{ question_number }}</span><p class="qtext" id="q-{{ question_number }}">{{ question.prompt | escape }}</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question {{ question_number }} answer" aria-describedby="q-{{ question_number }}">{% if question.unit and question.unit != "" %}<span class="suffix">{{ question.unit | escape }}</span>{% endif %}</label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>{{ question.solution | escape }}</div></details></article>
+ {% endfor %}
+ </div></div>
+ {% endfor %}
+ </div>
+</section>
+<section id="challenge">
+ <div class="section-heading"><h2>Thinking hard</h2></div>
+ <article class="card challenge question" data-answer="{{ page.challenge.answer }}" data-q="challenge">
+ <h3>{{ page.challenge.prompt | escape }}</h3>
+ <form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Thinking hard answer">{% if page.challenge.unit and page.challenge.unit != "" %}<span class="suffix">{{ page.challenge.unit | escape }}</span>{% endif %}</label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p>
+ <details class="solution"><summary>Worked solution</summary><div>{{ page.challenge.solution | escape }}</div></details>
+ </article>
+</section>
+<section id="related">
+ <div class="section-heading"><h2>Related skills</h2></div>
+ <div class="related">
+ {% for related in page.related %}
+ {% assign related_episode = site.skills | where: "skill_id", related.skill_id | first %}
+ {% assign related_record = site.data.curriculum.records | where: "id", related.skill_id | first %}
+ <div class="card"><div class="cat">{{ related.kind | escape }}</div><h3>{{ related.title | escape }}</h3><p class="under">{{ related.description | escape }}</p>
+ {% if related_episode %}<a href="{{ related_episode.url | relative_url }}">Open learning episode</a>{% else %}{% if related_record %}<a href="{{ '/' | relative_url }}#{{ related_record.id }}">View curriculum entry (planned)</a>{% endif %}{% endif %}</div>
+ {% endfor %}
+ </div>
+</section>
+<footer><span>njacksonmaths · {{ curriculum_entry.path[1] | escape }}</span><a href="{{ '/' | relative_url }}">Back to homepage</a><a href="#top">Back to top ↑</a></footer>
+</main>
+</div>
+<script src="{{ '/assets/js/skill.js' | relative_url }}"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>njacksonmaths | KS3 &amp; GCSE Maths</title>
+<meta name="description" content="Find KS3 and GCSE maths skills. Browse the curriculum, view available learning episodes and practise one skill at a time.">
+<link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
+</head>
+<body id="top">
+<a href="#main" class="skip">Skip to main content</a>
+<header class="header">
+ <div class="wrap brand-row"><a class="brand" href="#top" aria-label="njacksonmaths homepage">njackson<span>maths</span></a><span class="header-label">KS3 &amp; GCSE Mathematics</span><button class="mobile-toggle" id="mobile-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Topics ☰</button></div>
+ <div class="menu-line"><nav class="wrap menu-wrap" id="main-menu" aria-label="Curriculum navigation"><a href="#top" class="home-link">Home</a>
+ {% for strand in site.data.curriculum.strands %}
+ <details class="nav-dropdown"><summary>{{ strand.nav_label | escape }}<span class="chevron" aria-hidden="true"></span></summary><div class="nav-popover"><h2>{{ strand.name | escape }}</h2><nav aria-label="{{ strand.name | escape }} topic areas">
+ {% for area in strand.areas %}<a href="#{{ area.id }}">{{ area.name | escape }}<span class="menu-count">{{ area.skill_count }} skills</span></a>{% endfor %}
+ </nav></div></details>
+ {% endfor %}
+ </nav></div>
+</header>
+<main id="main">
+<section class="hero">
+ <div class="wrap hero-content"><div>
+ <div class="eyebrow">KS3 &amp; GCSE Maths</div><h1>Build confidence in maths, one skill at a time.</h1>
+ <p class="hero-intro">Find the exact topic you need to learn or revise. Explore the curriculum, follow a learning episode and test your understanding.</p>
+ <form id="search-form" class="search-form" role="search"><label for="search">Find a mathematical skill or topic</label><div class="search-input-row"><span class="magnifier" aria-hidden="true"></span><input id="search" type="search" autocomplete="off" placeholder="e.g. fractions, Pythagoras, capacity" aria-controls="search-results"><button type="button" class="clear-search" id="clear-search" aria-label="Clear search">Clear</button><button type="submit" class="search-button">Search</button></div></form>
+ <div class="quick-links"><span>Try:</span><button type="button" data-example="Fractions">Fractions</button><button type="button" data-example="Equations">Equations</button><button type="button" data-example="Capacity units">Capacity units</button></div>
+ </div>
+ {% assign featured = site.skills | where: "title", "Converting Capacity Units" | first %}
+ {% if featured %}
+ <article class="feature-card"><div class="feature-top"><div class="feature-label">Available learning episode</div><div class="conversion-viz" role="img" aria-label="One litre equals one thousand millilitres"><div class="unit">1 L</div><span class="eq">=</span><div class="unit">1,000 ml</div></div><h2>{{ featured.title | escape }}</h2></div><div class="feature-body"><p class="tagline"><strong>Geometry and Measures</strong> · Measures and Units</p><p>{{ featured.objective | escape }}</p><div style="margin-top:15px"><a class="primary-link" href="{{ featured.url | relative_url }}">Open learning episode</a></div><div class="resource-state"><span class="state-dot" aria-hidden="true"></span>{{ site.skills.size }} learning episodes available{% if featured.video_id == "" %} · featured video coming soon{% endif %}</div></div></article>
+ {% endif %}
+ </div>
+</section>
+<section id="search-results" class="search-results" hidden aria-labelledby="results-title"><div class="wrap results-inner"><div class="section-heading"><h2 id="results-title">Search results</h2><button id="close-results" type="button" class="plain-btn">Close results</button></div><p aria-live="polite" class="results-summary" id="results-summary"></p><ul id="result-list" class="result-list"></ul><button type="button" class="plain-btn show-more" id="show-more" hidden>Show more results</button></div></section>
+<section class="wrap section" id="curriculum">
+ <div class="section-heading"><div><h2>Explore the curriculum</h2><p style="margin-top:6px">Choose a topic area to see the individual topics and skills.</p></div><span class="status-line">{{ site.data.curriculum.strand_count }} strands · {{ site.data.curriculum.area_count }} areas · {{ site.data.curriculum.topic_count }} topics · {{ site.data.curriculum.skill_count }} skills</span></div>
+ <div class="strand-grid">
+ {% for strand in site.data.curriculum.strands %}
+ <article class="strand-card {{ strand.color }}" id="{{ strand.id }}"><header><div class="subject-symbol" aria-hidden="true">{{ strand.symbol | escape }}</div><div><h3>{{ strand.name | escape }}</h3><p class="strand-meta">{{ strand.area_count }} areas · {{ strand.skill_count }} skills</p></div></header><p class="strand-desc">{{ strand.description | escape }}</p><ul>
+ {% for area in strand.areas %}<li><a href="#{{ area.id }}">{{ area.name | escape }}<span class="mini-arrow" aria-hidden="true">›</span></a></li>{% endfor %}
+ </ul></article>
+ {% endfor %}
+ </div>
+</section>
+<section class="wrap explorer" id="explorer" aria-labelledby="explorer-title">
+ <div class="section-heading"><div><h2 id="explorer-title">Topic and skill explorer</h2><p style="margin-top:6px">Browse the full curriculum. Planned entries are listed for navigation but do not yet have learning episodes.</p></div></div>
+ <div class="explorer-help" id="explorer-help"><h3>Choose a topic area above</h3><p>Its topics and individual skills will appear here. You can also use the menu at the top of the page or search for a specific skill.</p></div>
+ {% for strand in site.data.curriculum.strands %}
+ {% for area in strand.areas %}
+ <section class="area-panel" id="{{ area.id }}" tabindex="-1"><div class="area-header"><div><p class="crumb"><a href="#{{ strand.id }}">{{ strand.name | escape }}</a><span aria-hidden="true"> › </span>{{ area.name | escape }}</p><h3>{{ area.name | escape }}</h3><p class="area-meta">{{ area.topic_count }} topics · {{ area.skill_count }} skills</p></div><div class="area-controls"><button type="button" class="plain-btn" data-open-all="{{ area.id }}">Expand all</button><button type="button" class="plain-btn" data-close-all="{{ area.id }}">Collapse all</button></div></div><div class="topic-list">
+ {% for topic in area.topics %}
+ <details id="{{ topic.id }}" class="topic-detail"><summary><span>{{ topic.name | escape }}</span><span class="topic-meta">{{ topic.skill_count }} skills <span class="chevron" aria-hidden="true"></span></span></summary><ul class="skill-list">
+ {% for skill in topic.skills %}
+ {% assign skill_page = site.skills | where: "skill_id", skill.id | first %}
+ {% if skill_page %}
+ <li id="{{ skill.id }}" class="available-skill"><a href="{{ skill_page.url | relative_url }}">{{ skill.name | escape }}<span class="skill-status available">Open learning episode <span aria-hidden="true">›</span></span></a></li>
+ {% else %}
+ <li id="{{ skill.id }}"><span>{{ skill.name | escape }}</span><span class="skill-status">Planned</span></li>
+ {% endif %}
+ {% endfor %}
+ </ul></details>
+ {% endfor %}
+ </div></section>
+ {% endfor %}
+ {% endfor %}
+</section>
+</main>
+<footer class="foot"><div class="wrap foot-content"><div><a class="brand" href="#top">njackson<span>maths</span></a><p>Mathematics learning resources · KS3 and GCSE</p></div><div class="footer-nav"><a href="#curriculum">Curriculum</a><a href="#top">Back to top</a></div></div></footer>
+<noscript><div class="wrap" style="padding:16px"><p>Search requires JavaScript. You can still browse all topics and expand their skill lists below the curriculum cards.</p></div></noscript>
+<script type="application/json" id="curriculum-index">{{ site.data.curriculum.records | jsonify }}</script>
+<script type="application/json" id="published-index">[{% for skill in site.skills %}{"id":{{ skill.skill_id | jsonify }},"url":{{ skill.url | relative_url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+<script src="{{ '/assets/js/home.js' | relative_url }}"></script>
+</body>
+</html>

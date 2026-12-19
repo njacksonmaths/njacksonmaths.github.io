@@ -1,0 +1,19 @@
+title: njacksonmaths
+description: KS3 and GCSE mathematics learning resources
+baseurl: ""
+url: ""
+lang: en-GB
+markdown: kramdown
+collections:
+  skills:
+    output: true
+    permalink: /skills/:name/
+defaults:
+  - scope:
+      path: ""
+      type: skills
+    values:
+      layout: skill
+exclude:
+  - README.md
+  - authoring
