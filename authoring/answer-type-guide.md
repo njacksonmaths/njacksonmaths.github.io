@@ -67,7 +67,7 @@ Use `unit` to show a unit next to the answer box rather than requiring the stude
 
 ## Domains and scope
 
-For rational algebra, original domains matter. For instance, cancelling x in (x²+x)/x is only valid for x ≠ 0. Specify `domain_nonzero: ["x"]` when the question explicitly establishes that restriction. Supported equivalent denominator restrictions are checked conservatively; an uncertain comparison receives an unable-to-check result. Use explicit variables for algebra questions. Do not use this small bounded engine for general functions (trigonometry, logs, calculus), arbitrary equation equivalence, or full symbolic domains. Use the worked solution or teacher marking instead. Graphs beyond point plotting and half-line number lines, extended reasoning/proofs and diagram construction require additional components.
+For rational algebra, original domains matter. For instance, cancelling x in (x²+x)/x is only valid for x ≠ 0. Specify `domain_nonzero: ["x"]` when the question explicitly establishes that restriction. Supported equivalent denominator restrictions are checked conservatively; an uncertain comparison receives an unable-to-check result. Use explicit variables for algebra questions. Do not use this small bounded engine for general functions (trigonometry, logs, calculus), arbitrary equation equivalence, or full symbolic domains. Use the worked solution or teacher marking instead. v3 also supports ten graph/diagram types; see graphical-answer-guide.md. Extended reasoning/proofs, advanced graphical construction, subjective lines of best fit and arbitrary symbolic functions require additional components.
 
 ## Feedback and testing
 

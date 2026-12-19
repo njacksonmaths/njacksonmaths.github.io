@@ -90,9 +90,13 @@ function plottingControl(spec,label,onChange){
  const list=el('p','plot-status','No points plotted.');list.setAttribute('aria-live','polite');
  function draw(){
   if(!context)return;
-  const c=context;c.fillStyle='#fff';c.fillRect(0,0,W,H);c.font='12px system-ui';c.textAlign='center';c.textBaseline='middle';
-  for(let i=0;i<=Math.floor(span/step+1e-9);i++){const value=Number((min+i*step).toFixed(8)),x=px(value),y=py(value);c.strokeStyle=value===0?'#173451':'#d5e2eb';c.lineWidth=value===0?2:1;c.beginPath();c.moveTo(x,pad);c.lineTo(x,H-pad);c.moveTo(pad,y);c.lineTo(W-pad,y);c.stroke();c.fillStyle='#53677a';if(i%Math.max(1,Math.ceil(span/step/12))===0){c.fillText(String(value),x,H-pad+14);c.fillText(String(value),pad-17,y);}}
-  c.fillStyle='#20364a';c.fillText('x',W-pad+16,H-pad);c.fillText('y',pad,pad-17);
+  const c=context;
+  const centralAxes=window.NJGraphs?.drawFourQuadrantAxes(c,W,H,{min,max,tick:step,label:'x'},{min,max,tick:step,label:'y'},{L:pad,R:W-pad,T:pad,B:H-pad,px,py});
+  if(!centralAxes){
+   c.fillStyle='#fff';c.fillRect(0,0,W,H);c.font='12px system-ui';c.textAlign='center';c.textBaseline='middle';
+   for(let i=0;i<=Math.floor(span/step+1e-9);i++){const value=Number((min+i*step).toFixed(8)),x=px(value),y=py(value);c.strokeStyle=value===0?'#173451':'#d5e2eb';c.lineWidth=value===0?2:1;c.beginPath();c.moveTo(x,pad);c.lineTo(x,H-pad);c.moveTo(pad,y);c.lineTo(W-pad,y);c.stroke();c.fillStyle='#53677a';if(i%Math.max(1,Math.ceil(span/step/12))===0){c.fillText(String(value),x,H-pad+14);c.fillText(String(value),pad-17,y);}}
+   c.fillStyle='#20364a';c.fillText('x',W-pad+16,H-pad);c.fillText('y',pad,pad-17);
+  }
   for(const [x,y] of points){c.beginPath();c.arc(px(x),py(y),6,0,Math.PI*2);c.fillStyle='#185ea7';c.fill();c.strokeStyle='#fff';c.lineWidth=1.5;c.stroke();}
  }
  function update(){draw();list.textContent=points.length?points.map(p=>'('+p.join(', ')+')').join(' · '):'No points plotted.';onChange();}
@@ -122,6 +126,7 @@ function numberLineControl(spec,label,onChange){
  return {node:box,read:()=>{if(!endpoint.read().trim()||!direction.value||!closed.value)return '';return (spec.variable||'x')+direction.value+(closed.value==='closed'?'=':'')+endpoint.read();},reset:()=>{endpoint.reset();direction.value='';closed.value='';draw();},invalid:()=>{}};
 }
 function makeControl(spec,label,onChange){
+ if(window.NJGraphs?.has(typeOf(spec)))return window.NJGraphs.create(spec,label,onChange);
  switch(typeOf(spec)){
   case 'coordinate':case 'vector':return tupleControl(spec,label,onChange);
   case 'multi_part':case 'table':return multiControl(spec,label,onChange);
@@ -151,8 +156,13 @@ for(const card of all){
  let spec;try{spec=JSON.parse(card.dataset.spec)}catch{output.textContent='This question has not been configured correctly.';continue;}
  let control;
  const onChange=()=>{if(isPractice&&count.delete(id))updateProgress();output.textContent='';output.className='feedback';if(control){control.invalid(false);control.showParts?.(null);}};
- try{control=makeControl(spec,id==='challenge'?'Thinking hard answer':'Question '+id+' answer',onChange);container.append(control.node);controls.set(card,control);}
+ try{if(window.NJGraphs?.has(typeOf(spec)))card.classList.add('graph-question');control=makeControl(spec,id==='challenge'?'Thinking hard answer':'Question '+id+' answer',onChange);container.append(control.node);controls.set(card,control);}
  catch{output.textContent='This response interface could not be loaded. You can reveal the worked solution.';continue;}
+ if(window.NJGraphs?.has(typeOf(spec))){
+  const detail=card.querySelector('details.solution');let made=false;
+  if(detail)detail.addEventListener('toggle',()=>{if(detail.open&&!made){made=true;try{const model=window.NJGraphs.model(spec);if(model)detail.append(model)}catch{}}});
+ }
+
  form.addEventListener('submit',e=>{
   e.preventDefault();
   const out=window.NJAnswers?window.NJAnswers.check(control.read(),spec):{status:'unable',message:'Answer checking could not load. Reveal the worked solution.'};

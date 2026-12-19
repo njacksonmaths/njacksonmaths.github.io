@@ -396,6 +396,76 @@ function pointSetCheck(input,spec){
  if(good>0)return result('partial',good+' of '+bb.length+' points correct.'+(aa.length>good?' Remove incorrect extra points.':' Check for missing points.'));
  return wrong();
 }
+// Graphical marking consumes mathematical coordinates and values, never screen pixels.
+// UI snapping is independent from marking tolerance; by default values are exact.
+function distinctPoints(points){
+ if(!Array.isArray(points)||points.length>100||points.some(p=>!Array.isArray(p)||p.length!==2))fail('Plot valid points on the grid.');
+ return points.map(p=>p.map(rationalInput));
+}
+function straightLineCheck(input,spec){
+ const a=distinctPoints(input),b=distinctPoints(spec.answer);
+ if(b.length!==2||b.every(p=>p.every((v,j)=>qe(v,b[0][j]))))return unable('The reference line requires two distinct points.');
+ if(a.length!==2||a[1].every((v,j)=>qe(v,a[0][j])))return result('invalid','Choose two distinct points to draw the line.');
+ const dx=qs(b[1][0],b[0][0]),dy=qs(b[1][1],b[0][1]);
+ const good=a.filter(p=>qe(qm(qs(p[0],b[0][0]),dy),qm(qs(p[1],b[0][1]),dx))).length;
+ if(good===2)return ok();
+ if(good===1)return result('partial','One point lies on the correct line. Check the other point.');
+ return wrong();
+}
+function chartPointsCheck(input,spec){
+ let expected=distinctPoints(spec.answer);const got=distinctPoints(input);
+ if(!expected.length)return unable('The diagram needs at least one reference point.');
+ if(!got.length)return result('invalid','Plot at least one point before checking.');
+ const type=spec.answer_type||spec.type;
+ if(type==='scatter_plot')expected=expected.filter((p,i)=>!expected.slice(0,i).some(q=>p.every((v,k)=>qe(v,q[k]))));
+ if(type!=='scatter_plot'){
+  const repeatX=a=>a.some((p,i)=>a.slice(0,i).some(q=>qe(p[0],q[0])));
+  if(repeatX(expected))return unable('A connected graph requires distinct horizontal coordinates.');
+  if(repeatX(got))return result('incorrect','Each horizontal value should have only one plotted point.');
+ }
+ // Match each plotted point to at most one expected point, even with tolerance.
+ const same=(p,q)=>p.every((v,i)=>exactWithin(v,q[i],spec)),match=new Array(got.length).fill(-1);
+ function augment(i,seen){for(let j=0;j<got.length;j++)if(!seen[j]&&same(got[j],expected[i])){seen[j]=true;if(match[j]===-1||augment(match[j],seen)){match[j]=i;return true}}return false}
+ let good=0;for(let i=0;i<expected.length;i++)if(augment(i,new Array(got.length).fill(false)))good++;
+ if(good===expected.length&&got.length===expected.length)return ok();
+ return result(good?'partial':'incorrect',good+' of '+expected.length+' points correct.'+(got.length>good?' Check for extra or misplaced points.':' Check for missing points.'));
+}
+function chartValuesCheck(input,spec){
+ const a=input,b=spec.answer,type=spec.answer_type||spec.type;
+ if(!Array.isArray(b)||!b.length||b.length>100)return unable('This diagram has no valid reference values.');
+ if(!Array.isArray(a)||a.length!==b.length)return result('invalid','Complete the diagram values.');
+ const blank=v=>v===null||v===undefined||typeof v==='string'&&!v.trim();
+ const valid=a.map(v=>blank(v)?null:rationalInput(v)),target=b.map(rationalInput);
+ if(valid.every(v=>v===null))return result('invalid','Draw or enter at least one value.');
+ if(['bar_chart','histogram','pie_chart'].includes(type)&&valid.some(v=>v!==null&&v.n<0n))return result('incorrect','Heights and sector angles cannot be negative.');
+ const full=valid.every(v=>v!==null);
+ if(type==='box_plot'&&b.length!==5)return unable('A box plot requires exactly five reference values.');
+ if(type==='box_plot'&&full&&valid.some((v,i)=>i>0&&qcmp(v,valid[i-1])<0))return result('incorrect','The minimum, lower quartile, median, upper quartile and maximum must be in order.');
+ if(type==='pie_chart'){
+  if(!qe(target.reduce(qa,zero()),Q(360n)))return unable('The reference sector angles must add to 360°.');
+  if(valid.some(v=>v!==null&&qcmp(v,Q(360n))>0))return result('incorrect','Each sector must be at most 360°.');
+ }
+ const good=valid.filter((v,i)=>v!==null&&exactWithin(v,target[i],spec)).length;
+ if(type==='pie_chart'&&full&&!exactWithin(valid.reduce(qa,zero()),Q(360n),{tolerance:spec.total_tolerance??0})){
+  return result(good?'partial':'incorrect',good+' of '+b.length+' sector angles correct. The angles must also total 360°.');
+ }
+ if(good===b.length)return ok();
+ const noun=type==='pie_chart'?'sector angles':type==='box_plot'?'summary values':type==='histogram'?'frequency densities':'bar heights';
+ return result(good?'partial':'incorrect',good+' of '+b.length+' '+noun+' correct.'+(full?' Check the remaining values.':' Complete the remaining entries.'));
+}
+function stemLeafCheck(input,spec){
+ if(!Array.isArray(input)||!Array.isArray(spec.answer)||input.length!==spec.answer.length)return result('invalid','Complete each row of the stem-and-leaf diagram.');
+ const read=(v)=>{if(Array.isArray(v))return v.map(String);const s=String(v??'').trim();return s?s.split(/[\s,]+/):[];};
+ const a=input.map(read),b=spec.answer.map(read);
+ if(a.every(r=>!r.length)&&b.some(r=>r.length))return result('invalid','Enter the leaves before checking.');
+ if(a.some(row=>row.some(d=>!/^\d$/.test(d))))return result('invalid','Enter single-digit leaves separated by spaces.');
+ if(b.some(row=>row.some(d=>!/^\d$/.test(d))||row.some((v,i)=>i>0&&v<row[i-1])))return unable('The reference leaves must be sorted single digits.');
+ const same=(x,y)=>x.join(' ')===y.join(' ');
+ const good=a.filter((r,i)=>same(r,b[i])).length;
+ if(good===b.length)return ok();
+ if(a.every((r,i)=>same([...r].sort(),b[i])))return form('All leaves are correct. Put the leaves in ascending order within each row.');
+ return result(good?'partial':'incorrect',good+' of '+b.length+' rows correct. Include repeated values and order the leaves.');
+}
 function multiCheck(input,spec){if(!Array.isArray(input))fail('Complete the answer fields.');const fields=spec.parts||[];
  if(!fields.length)fail('This question has no configured parts.','unable');
  const parts=fields.map((f,i)=>check(input[i],f)),good=parts.filter(x=>x.status==='correct').length;
@@ -419,6 +489,10 @@ function core(input,spec){
  case 'text':case 'choice':return textCheck(input,spec);
  case 'bearing':return bearingCheck(input,spec);
  case 'coordinate_plot':return pointSetCheck(input,spec);
+ case 'straight_line':return straightLineCheck(input,spec);
+ case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':return chartPointsCheck(input,spec);
+ case 'bar_chart':case 'histogram':case 'pie_chart':case 'box_plot':return chartValuesCheck(input,spec);
+ case 'stem_leaf':return stemLeafCheck(input,spec);
  case 'multi_part':case 'table':return multiCheck(input,spec);
  default:return unable('This answer type is not implemented yet.');
  }

@@ -1,0 +1,964 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>njacksonmaths | Graphical answers</title><style>
+:root{--navy:#132b45;--ink:#20364a;--muted:#53677a;--blue:#185ea7;--blue-dark:#154e89;--sky:#eaf4ff;--teal:#087b70;--teal-soft:#e8f7f3;--paper:#fff;--back:#f4f7fa;--line:#d9e2ea;--amber:#8b5708;--amber-soft:#fff4dd;--red:#aa342c;--red-soft:#fff0ee;--shadow:0 3px 12px #1734510c;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:var(--back);color:var(--ink);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.65}a{color:var(--blue-dark)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f0ad38;outline-offset:3px}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.22;letter-spacing:-.025em}h1{font-size:clamp(2rem,4vw,3.3rem);font-weight:780}h2{font-size:1.65rem;font-weight:740}h3{font-size:1.12rem;font-weight:730}p+p{margin-top:9px}.under{font-size:.91rem;color:var(--muted)}.math{font-variant-numeric:tabular-nums;font-weight:650}.small{font-size:.88rem}.stack{display:grid;gap:16px}
+.topbar{background:var(--navy);color:white}.top-inner{max-width:1280px;padding:19px 38px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-size:1.38rem;font-weight:780;letter-spacing:-.065em;line-height:1.2}.brand span{color:#78c9fc}.top-label{font-size:.85rem;color:#d1e0ec;letter-spacing:.02em}
+.layout{max-width:1280px;margin:auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:35px 38px 65px}.sidebar{align-self:start;position:sticky;top:24px}.side-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px 14px;box-shadow:var(--shadow)}.side-title{font-size:.85rem;font-weight:750;color:var(--navy);padding:0 10px 10px}.side-links{display:grid;gap:3px}.side-links a{font-size:.9rem;line-height:1.5;display:block;text-decoration:none;color:var(--muted);border-radius:9px;padding:9px 10px}.side-links a:hover,.side-links a:focus-visible,.side-links a.active{background:var(--sky);font-weight:650;color:var(--blue-dark)}.progress-panel{padding:17px 10px 1px;border-top:1px solid var(--line);margin-top:13px}.progress-label{font-size:.83rem;font-weight:700;display:flex;justify-content:space-between;gap:10px;align-items:center}.meter{background:#e1e9ef;height:9px;border-radius:99px;overflow:hidden;margin:8px 0}.meter span{height:100%;display:block;background:var(--teal);width:0;transition:width .2s}.breadcrumbs{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}.breadcrumbs .sep{color:#8093a4}.breadcrumbs strong{color:var(--blue-dark)}.hero{background:var(--navy);border:1px solid #26445e;color:white;padding:30px 34px;border-radius:20px;display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:25px;align-items:center;box-shadow:var(--shadow)}.hero p{margin-top:13px;color:#dbe8f3;max-width:650px}.hero-equivalence{background:#213d58;border:1px solid #42627e;padding:22px 14px;border-radius:14px;text-align:center}.hero-equivalence span{display:block;line-height:1.25}.hero-equivalence .big{font-size:1.57rem;font-weight:750}.hero-equivalence .equal{color:#9fd7ff;font-weight:700;font-size:1.1rem;margin:6px 0}.hero-equivalence .sub{font-size:.75rem;color:#d6e6f2;margin-top:12px}
+main{min-width:0}section{margin-top:30px}.section-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:13px}.section-heading p{font-size:.9rem;color:var(--muted)}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}.video-slot{background:#e8eef4;border:2px dashed #a0b8cd;border-radius:14px;min-height:190px;display:flex;align-items:center;justify-content:center;padding:26px;text-align:center}.video-icon{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:white;color:var(--navy);font-size:24px;border:1px solid #c3d4e1;margin-bottom:10px}.video-slot h3{font-size:1.23rem}.video-slot p{margin-top:6px}.video-brief{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:#fff}.video-brief summary{cursor:pointer;font-weight:700;color:var(--navy)}.video-brief ul{margin:10px 0 4px;padding-left:22px}.recap{border-left:4px solid #9acdf4;background:var(--sky);padding:15px 17px;border-radius:10px;line-height:1.6}.recap strong{color:var(--navy)}.recap p{margin-top:4px}
+.diagram{margin:20px 0 14px;background:#f3f8fd;border:1px solid #c7ddef;border-radius:14px;padding:19px;display:grid;grid-template-columns:1fr 1.22fr 1fr;align-items:center;gap:12px;text-align:center}.unit-box{background:white;border:1px solid #91bde3;border-radius:13px;padding:18px 5px}.unit-box .unit{font-size:clamp(1.35rem,2.5vw,1.9rem);color:var(--blue-dark);font-weight:760;line-height:1.2}.unit-box .label{font-size:.83rem;color:var(--muted);display:block;margin-top:4px}.arrows{display:grid;gap:13px;color:var(--blue-dark);font-weight:740}.arrow{position:relative;height:25px;display:flex;align-items:center;justify-content:center}.arrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:#76a7d2}.arrow.right::after{content:"";width:8px;height:8px;border-top:2px solid #76a7d2;border-right:2px solid #76a7d2;transform:rotate(45deg);position:absolute;right:1px;top:9px}.arrow.left::after{content:"";width:8px;height:8px;border-top:2px solid #76a7d2;border-left:2px solid #76a7d2;transform:rotate(-45deg);position:absolute;left:1px;top:9px}.arrow span{position:relative;background:#f3f8fd;padding:0 7px;z-index:1;white-space:nowrap;font-size:1rem}.bar-visual{margin-top:20px}.bar-visual .bar-label{display:flex;justify-content:space-between;font-size:.86rem;font-weight:650;color:var(--muted);gap:8px}.litre-bar{display:grid;grid-template-columns:repeat(10,1fr);border:1px solid #8bb5da;border-radius:8px;overflow:hidden;margin:7px 0 8px;height:39px}.litre-bar span{background:#b8ddf6;border-right:1px solid #8bb5da}.litre-bar span:last-child{border-right:0}.bar-visual .caption{text-align:center;font-size:.84rem;color:var(--muted)}.tip{background:var(--teal-soft);border:1px solid #b8e3d8;color:#075d55;padding:14px 16px;border-radius:10px;margin-top:18px}.tip p{margin-top:3px}.warning{background:var(--amber-soft);border:1px solid #f0ddb2;color:#714b15;padding:14px 16px;border-radius:10px;margin-top:12px}
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.example{overflow:hidden;padding:0}.ex-heading{padding:13px 18px;background:#e9f2fa;border-bottom:1px solid #d4e2ef;font-weight:730;color:var(--navy);font-size:.95rem}.ex-body{padding:18px;display:grid;gap:11px}.prompt{font-size:1.06rem;font-weight:660;line-height:1.55}.steps{padding-left:25px;margin:0;display:grid;gap:6px}.steps li::marker{font-weight:650;color:var(--blue-dark)}.answer-line{background:var(--teal-soft);border-radius:8px;padding:10px 13px;font-weight:740;color:#075e55;font-variant-numeric:tabular-nums}.ex-body .under{line-height:1.5}.ex-wide{grid-column:1/-1}
+.quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.quiz-card{padding:16px;display:flex;flex-direction:column;gap:11px}.quiz-title{font-weight:700;color:var(--navy);line-height:1.4;min-height:47px}.options{display:grid;gap:7px}.opt{border:1px solid #bfcfdd;background:white;border-radius:8px;padding:9px 10px;text-align:left;color:var(--ink);font-weight:600;line-height:1.35;min-height:42px}.opt:hover{background:var(--sky);border-color:#7faad3}.opt.correct{background:var(--teal-soft);border-color:var(--teal);color:#075c53}.opt.wrong{background:var(--red-soft);border-color:#d37a72;color:#872c24}.feedback{font-size:.88rem;line-height:1.45;min-height:0;font-weight:550}.correct-text{color:#046457}.wrong-text{color:#9a3028}.practice-list{display:grid;gap:11px}.practice-group{display:grid;gap:11px;margin-top:17px}.group-name{display:flex;gap:10px;align-items:center;color:var(--navy);font-size:1.05rem}.group-name .line{height:1px;background:#d9e4ed;flex:1}.practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{padding:15px 16px;display:grid;gap:10px;align-content:start}.question-header{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start}.qnum{display:grid;place-items:center;width:25px;height:25px;font-size:.76rem;font-weight:740;background:#eaf2f9;color:var(--blue-dark);border-radius:7px}.qtext{font-size:.97rem;font-weight:625;line-height:1.45}.response{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.input-wrap{display:flex;align-items:center;gap:0;border:1px solid #adbfce;border-radius:9px;overflow:hidden;background:white;min-width:120px;flex:1}.input-wrap input{min-width:30px;width:100%;border:0;padding:10px 10px;color:var(--navy);outline:none;font-variant-numeric:tabular-nums;line-height:1.25}.input-wrap:focus-within{outline:3px solid #b3d5f6;outline-offset:1px}.input-wrap .suffix{padding:10px 11px;color:var(--muted);font-size:.88rem;font-weight:650;background:#f2f6fa;border-left:1px solid #d1dee8}.check-btn,.reset-btn{background:var(--blue);color:white;padding:10px 14px;border:0;border-radius:9px;font-size:.88rem;line-height:1.25;font-weight:700}.check-btn:hover{background:var(--blue-dark)}.reset-btn{background:white;border:1px solid #c1d3e1;color:var(--blue-dark)}.reset-btn:hover{background:var(--sky)}.solution{font-size:.85rem;color:var(--muted);border-top:1px solid #e3eaf0;padding-top:8px}.solution summary{font-weight:650;cursor:pointer;color:var(--blue-dark)}.solution>div:not(.graph-model){padding:10px 9px;margin-top:8px;border-radius:7px;background:#edf6f3;color:#075d55;line-height:1.55}.practice-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:12px 16px;background:white;border:1px solid var(--line);border-radius:12px}.toolbar-count{font-size:.92rem;font-weight:680;color:var(--navy)}.toolbar-actions{display:flex;gap:7px;flex-wrap:wrap}.challenge{border-left:4px solid #d2a34c;background:#fffaf0}.challenge .question-header{grid-template-columns:1fr}.challenge h3{margin-bottom:13px;line-height:1.5}.challenge .response{max-width:340px}.challenge .solution{margin-top:12px}.related{display:grid;grid-template-columns:1fr 1fr;gap:14px}.related .card{padding:18px}.related h3{margin-top:5px;line-height:1.35}.related p{margin-top:6px}.related .cat{font-size:.79rem;color:var(--blue-dark);font-weight:740;text-transform:uppercase;letter-spacing:.04em}.related a{display:inline-block;margin-top:9px;font-weight:650;font-size:.9rem}.integration-note{margin-top:13px;font-size:.82rem;color:var(--muted)}footer{margin-top:35px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.noscript{padding:12px;border:1px solid #edcd96;background:var(--amber-soft);border-radius:10px;margin:12px 0}
+@media(max-width:950px){.layout{grid-template-columns:180px minmax(0,1fr);gap:19px;padding:25px}.top-inner{padding:17px 25px}.side-card{padding:15px 9px}.hero{padding:23px;grid-template-columns:1fr 145px;gap:13px}.quick-grid{grid-template-columns:1fr}.quiz-title{min-height:auto}.options{grid-template-columns:repeat(2,minmax(0,1fr))}.examples{gap:10px}.practice-grid{grid-template-columns:1fr}.related{gap:10px}}
+@media(max-width:680px){.layout{display:block;padding:20px 16px 40px}.top-inner{padding:15px 16px}.top-label{font-size:.73rem}.sidebar{position:static;margin-bottom:16px}.side-card{padding:12px 13px}.side-title{padding:0 3px 5px}.side-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}.side-links a{padding:6px;font-size:.77rem}.progress-panel{padding:7px 3px 0;margin-top:8px}.hero{grid-template-columns:1fr;padding:22px;gap:17px}.hero-equivalence{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:9px;padding:12px}.hero-equivalence .equal{margin:0}.hero-equivalence .sub{display:none}.hero-equivalence .big{font-size:1.22rem}.breadcrumbs{font-size:.75rem;gap:5px;margin-bottom:12px}.examples,.related{grid-template-columns:1fr}.section-heading{display:block}.section-heading p{margin-top:4px}.card{padding:17px}.example{padding:0}.diagram{gap:7px;padding:12px 9px}.unit-box{padding:12px 3px}.arrows{gap:7px}.arrow span{font-size:.85rem;padding:0 4px}.unit-box .label{font-size:.74rem}.video-slot{min-height:165px;padding:18px}.practice-grid{grid-template-columns:1fr}section{margin-top:25px}.challenge{padding:15px}.hero h1{font-size:2rem}}
+@media print{body{background:white;font-size:10pt}.sidebar,.top-label,.check-btn,.reset-btn,.feedback,.integration-note{display:none!important}.layout{display:block;padding:0;max-width:none}.topbar,.hero{background:white;color:#000;border:1px solid #aaa}.brand,.brand span,.hero p,.hero-equivalence,.hero-equivalence .equal,.hero-equivalence .sub{color:black}.hero-equivalence{background:white;border-color:#aaa}.hero{padding:15px;grid-template-columns:1fr 135px}.card,.question,.example,.quiz-card,.related .card{box-shadow:none;break-inside:avoid}.practice-grid,.examples{grid-template-columns:1fr 1fr}.quick-grid{grid-template-columns:1fr 1fr 1fr}.input-wrap input{padding:4px}.video-slot{min-height:85px}.video-icon{display:none}section{margin-top:16px}.top-inner{padding:10px}.solution{display:none}.tip,.warning{margin-top:8px}h2{font-size:1.3rem}}
+
+.video-frame{aspect-ratio:16/9;display:block;border:0;border-radius:13px;width:100%;background:#132b45}.solution>div:not(.graph-model){white-space:pre-line}.hero.no-equivalence{grid-template-columns:1fr}.solution>div:not(.graph-model) p{margin:0}.knowledge-text>p{margin-top:12px}.knowledge-text>ul{padding-left:25px}.knowledge-text strong{color:var(--navy)}
+/* Typed response controls, kept in the established website visual style. */
+.typed-response{display:grid;gap:8px;align-items:start;max-width:none!important}.typed-response .check-btn{justify-self:start}.answer-fields{min-width:0;width:100%}.answer-control{display:grid;gap:7px;min-width:0}.answer-control .input-wrap{min-width:0}.answer-hint{font-size:.79rem;line-height:1.4;color:var(--muted);margin:0}.math-keys{display:flex;flex-wrap:wrap;gap:5px}.math-key,.math-editor-toggle{background:#f6f9fc;color:var(--navy);border:1px solid #c4d5e4;border-radius:6px;font:600 .83rem/1.25 system-ui;padding:6px 9px;min-height:32px}.math-key:hover,.math-editor-toggle:hover{background:#e8f3ff;border-color:#7fa7ca}.math-editor-toggle{color:var(--blue-dark)}.math-editor-panel{display:grid;gap:9px;background:#f3f7fb;border:1px solid #bfd1e2;border-radius:9px;padding:11px}.math-field-input{display:block;min-height:43px;background:white;border:1px solid #aebfd0;border-radius:7px;padding:6px;font-size:1.1rem;width:100%}.math-editor-panel .reset-btn{justify-self:start}.tuple-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.tuple-cell,.multi-row{display:grid;gap:4px}.part-label{font-size:.8rem;color:var(--navy);font-weight:650}.multi-fields{gap:10px}.multi-row{border-bottom:1px solid #dee8f0;padding:6px 0 10px}.part-feedback{margin:0;font-size:.79rem}.answer-select{font:inherit;background:white;color:var(--navy);border:1px solid #adbfce;border-radius:8px;padding:9px;max-width:100%;width:100%}.plot-canvas,.number-line-canvas{display:block;width:100%;height:auto;max-width:440px;border:1px solid #c7d9e7;border-radius:9px;background:white}.plot-canvas{cursor:crosshair}.plot-fields{display:grid;grid-template-columns:1fr 1fr;gap:6px}.plot-fields button{font-size:.8rem}.plot-status{color:var(--muted);font-size:.83rem;min-height:1.25em}.number-line-fields{display:grid;grid-template-columns:minmax(70px,1fr) minmax(100px,1.4fr);gap:7px}.number-line-fields select:last-child{grid-column:1/-1}.status-correct{color:#046457}.status-incorrect,.status-invalid{color:#9a3028}.status-form,.status-partial{color:#8a520b}.status-unable{color:#475d70}.feedback[class*='status-']{padding:8px 10px;border-radius:8px;border:1px solid #dce6ed;background:#f5f8fb}.feedback.status-correct{border-color:#b9e3d6;background:#e8f7f3}.feedback.status-incorrect,.feedback.status-invalid{border-color:#f0d2d0;background:#fff3f1}.feedback.status-form,.feedback.status-partial{border-color:#f1dbaf;background:#fff8e8}
+.area-model{border-collapse:collapse;margin:14px 0 17px;width:min(100%,340px);text-align:center;font-size:1.13rem;color:var(--navy)}.area-model th,.area-model td{padding:12px 14px;border:1px solid #a9c8e0}.area-model th{background:#e1edf8}.area-model td{background:#eff7ff}.area-model tr:nth-child(2) td{background:#e8f7f3}
+
+/* v3: responsive graphical answer components. */
+.graph-question{grid-column:1/-1}.graph-control{gap:12px}.graph-canvas{display:block;width:100%;max-width:720px;height:auto;aspect-ratio:auto;border:1px solid #c7d9e7;border-radius:10px;background:#fff;cursor:crosshair;touch-action:none}.graph-control[data-invalid]{outline:1px solid #d37a72;outline-offset:3px;border-radius:6px}.graph-coordinate-fields,.graph-value-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:8px;max-width:720px;align-items:end}.graph-number-field{display:flex;flex-direction:column;gap:5px;min-width:0}.graph-number{display:block;min-width:0;width:100%;border:1px solid #adbfce;border-radius:7px;background:white;color:var(--navy);font:inherit;font-variant-numeric:tabular-nums;padding:9px;min-height:38px}.graph-number:focus{outline:3px solid #b3d5f6;outline-offset:1px}.graph-actions{display:flex;flex-wrap:wrap;gap:7px}.graph-control>.reset-btn{justify-self:start}.graph-table-wrap{overflow-x:auto;max-width:100%}.graph-data-table,.stem-leaf-table{border-collapse:collapse;width:100%;max-width:720px;font-size:.88rem;color:var(--navy)}.graph-data-table caption{text-align:left;font-size:.8rem;color:var(--muted);margin-bottom:6px}.graph-data-table th,.graph-data-table td,.stem-leaf-table th,.stem-leaf-table td{border:1px solid #c8d8e5;padding:7px 10px;text-align:center}.graph-data-table th,.stem-leaf-table thead th{background:#eaf2f9;font-weight:650}.stem-leaf-table th:first-child{width:75px}.stem-leaf-table tbody th{background:#f5f8fb}.stem-leaf-table td{padding:5px}.stem-leaf-table .graph-number{border:0;border-radius:0;text-align:left;background:transparent}.graph-swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px;border:1px solid #0002}.graph-control .plot-status{min-height:1.5em}.graph-control .answer-select{max-width:400px}
+@media(max-width:600px){.graph-coordinate-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.graph-coordinate-fields button{grid-column:1/-1}.graph-value-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.graph-question{padding:12px}.graph-data-table th,.graph-data-table td{padding:6px;font-size:.8rem}}
+.graph-model{background:white;border:1px solid #c8d8e5;border-radius:8px;padding:8px;margin:10px 0 0;pointer-events:none}.graph-model .graph-coordinate-fields,.graph-model .graph-value-fields,.graph-model .graph-actions,.graph-model .plot-status,.graph-model .answer-select,.graph-model .reset-btn,.graph-model>.answer-hint:first-child{display:none}.graph-model .graph-canvas{cursor:default;max-width:560px}.graph-model .stem-leaf-table input:disabled{color:var(--navy);opacity:1;-webkit-text-fill-color:var(--navy)}
+
+.graph-pie-key{display:flex;flex-wrap:wrap;gap:8px 14px;color:var(--navy);font-size:.85rem}.graph-key-item{display:flex;align-items:center;gap:3px}
+
+.preview-main{max-width:1000px;margin:auto;padding:24px 25px 50px}@media(max-width:650px){.preview-main{padding:15px}}.preview-main .hero{grid-template-columns:1fr}.preview-main .practice-grid{grid-template-columns:1fr}.preview-main .hero h1{font-size:clamp(1.65rem,3.4vw,2.7rem)}
+</style></head><body id="top"><header class="topbar"><div class="top-inner"><div class="brand">njackson<span>maths</span></div><span class="top-label">Graphical answers</span></div></header><main class="preview-main"><div class="hero"><div><h1>Draw and check mathematical diagrams</h1><p>Plot straight lines, represent data and construct GCSE distributions. Click or drag the graphs, or use the labelled keyboard controls. Reveal the worked solution to compare your diagram with a model.</p></div></div><section id="practice"><div class="section-heading"><h2>Try the graphical question types</h2><p>14 examples · work in any order</p></div><div class="practice-toolbar"><span id="main-count" class="toolbar-count" aria-live="polite">0 of 14 correct</span><div class="toolbar-actions"><button class="reset-btn" id="toggle-solutions" type="button">Show all solutions</button><button class="reset-btn" id="reset" type="button">Reset practice</button></div></div><noscript><div class="noscript">Open in a browser with JavaScript to draw and check your diagrams.</div></noscript><div class="practice-list"><div class="practice-group"><h3 class="group-name">Straight-line graphs<span class="line" aria-hidden="true"></span></h3><div class="practice-grid"><article class="card question graph-question" data-q="1" data-spec="{&quot;prompt&quot;: &quot;Draw the line y = 2x + 1.&quot;, &quot;answer_type&quot;: &quot;straight_line&quot;, &quot;answer&quot;: [[0, 1], [2, 5]], &quot;solution&quot;: &quot;The y-intercept is 1 and the gradient is 2. For example, plot (0, 1) and (2, 5) and extend the line.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;y&quot;}}}"><div class="question-header"><span class="qnum">1</span><p class="qtext">Draw the line y = 2x + 1.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>The y-intercept is 1 and the gradient is 2. For example, plot (0, 1) and (2, 5) and extend the line.</div></details></article><article class="card question graph-question" data-q="2" data-spec="{&quot;prompt&quot;: &quot;Draw the line y = −x + 3.&quot;, &quot;answer_type&quot;: &quot;straight_line&quot;, &quot;answer&quot;: [[0, 3], [3, 0]], &quot;solution&quot;: &quot;Plot (0, 3) and (3, 0). Any two distinct points on this line are correct.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;y&quot;}}}"><div class="question-header"><span class="qnum">2</span><p class="qtext">Draw the line y = −x + 3.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Plot (0, 3) and (3, 0). Any two distinct points on this line are correct.</div></details></article><article class="card question graph-question" data-q="3" data-spec="{&quot;prompt&quot;: &quot;Draw the vertical line x = −2.&quot;, &quot;answer_type&quot;: &quot;straight_line&quot;, &quot;answer&quot;: [[-2, -4], [-2, 4]], &quot;solution&quot;: &quot;Every point has x-coordinate −2, regardless of its y-coordinate.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;y&quot;}}}"><div class="question-header"><span class="qnum">3</span><p class="qtext">Draw the vertical line x = −2.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Every point has x-coordinate −2, regardless of its y-coordinate.</div></details></article><article class="card question graph-question" data-q="4" data-spec="{&quot;prompt&quot;: &quot;Draw the horizontal line y = 4.&quot;, &quot;answer_type&quot;: &quot;straight_line&quot;, &quot;answer&quot;: [[-4, 4], [4, 4]], &quot;solution&quot;: &quot;Every point has y-coordinate 4, regardless of its x-coordinate.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;x&quot;}, &quot;y&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;y&quot;}}}"><div class="question-header"><span class="qnum">4</span><p class="qtext">Draw the horizontal line y = 4.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Every point has y-coordinate 4, regardless of its x-coordinate.</div></details></article><article class="card question graph-question" data-q="5" data-spec="{&quot;prompt&quot;: &quot;Draw y = ½x − 2. Use the half-unit grid when needed.&quot;, &quot;answer_type&quot;: &quot;straight_line&quot;, &quot;answer&quot;: [[0, -2], [4, 0]], &quot;solution&quot;: &quot;Start at (0, −2), then move 2 right and 1 up. For example, plot (0, −2) and (4, 0).&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 0.5, &quot;label&quot;: &quot;x&quot;, &quot;tick&quot;: 1}, &quot;y&quot;: {&quot;min&quot;: -6, &quot;max&quot;: 6, &quot;step&quot;: 0.5, &quot;label&quot;: &quot;y&quot;, &quot;tick&quot;: 1}}}"><div class="question-header"><span class="qnum">5</span><p class="qtext">Draw y = ½x − 2. Use the half-unit grid when needed.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Start at (0, −2), then move 2 right and 1 up. For example, plot (0, −2) and (4, 0).</div></details></article></div></div><div class="practice-group"><h3 class="group-name">Representing data<span class="line" aria-hidden="true"></span></h3><div class="practice-grid"><article class="card question graph-question" data-q="6" data-spec="{&quot;prompt&quot;: &quot;Draw a bar chart for the survey of favourite sports.&quot;, &quot;answer_type&quot;: &quot;bar_chart&quot;, &quot;answer&quot;: [6, 3, 8, 5], &quot;solution&quot;: &quot;The four bar heights are Football 6, Tennis 3, Swimming 8 and Cricket 5. Draw separated bars of equal width.&quot;, &quot;categories&quot;: [&quot;Football&quot;, &quot;Tennis&quot;, &quot;Swimming&quot;, &quot;Cricket&quot;], &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 4, &quot;step&quot;: 1, &quot;label&quot;: &quot;Sport&quot;}, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 10, &quot;step&quot;: 1, &quot;label&quot;: &quot;Frequency&quot;}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Sport&quot;, &quot;Frequency&quot;], &quot;rows&quot;: [[&quot;Football&quot;, 6], [&quot;Tennis&quot;, 3], [&quot;Swimming&quot;, 8], [&quot;Cricket&quot;, 5]]}}"><div class="question-header"><span class="qnum">6</span><p class="qtext">Draw a bar chart for the survey of favourite sports.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>The four bar heights are Football 6, Tennis 3, Swimming 8 and Cricket 5. Draw separated bars of equal width.</div></details></article><article class="card question graph-question" data-q="7" data-spec="{&quot;prompt&quot;: &quot;Draw a time-series line graph of the temperatures.&quot;, &quot;answer_type&quot;: &quot;line_graph&quot;, &quot;answer&quot;: [[0, 6], [2, 9], [4, 12], [6, 10], [8, 7]], &quot;solution&quot;: &quot;Plot the five temperature readings against their times, then join consecutive points.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 8, &quot;step&quot;: 1, &quot;label&quot;: &quot;Time after 08:00 (h)&quot;}, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 14, &quot;step&quot;: 1, &quot;label&quot;: &quot;Temperature (°C)&quot;, &quot;tick&quot;: 2}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Time after 08:00 (h)&quot;, 0, 2, 4, 6, 8], &quot;rows&quot;: [[&quot;Temperature (°C)&quot;, 6, 9, 12, 10, 7]]}}"><div class="question-header"><span class="qnum">7</span><p class="qtext">Draw a time-series line graph of the temperatures.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Plot the five temperature readings against their times, then join consecutive points.</div></details></article><article class="card question graph-question" data-q="8" data-spec="{&quot;prompt&quot;: &quot;Plot a scatter graph of revision time and test score.&quot;, &quot;answer_type&quot;: &quot;scatter_plot&quot;, &quot;answer&quot;: [[1, 20], [2, 35], [3, 40], [4, 55], [5, 65], [5, 75]], &quot;solution&quot;: &quot;Plot each paired reading. Two pupils revised for five hours, so there are two points at x = 5. Do not connect the points.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 6, &quot;step&quot;: 1, &quot;label&quot;: &quot;Revision time (hours)&quot;}, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 80, &quot;step&quot;: 5, &quot;label&quot;: &quot;Test score&quot;, &quot;tick&quot;: 10}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Revision time (h)&quot;, 1, 2, 3, 4, 5, 5], &quot;rows&quot;: [[&quot;Score&quot;, 20, 35, 40, 55, 65, 75]]}}"><div class="question-header"><span class="qnum">8</span><p class="qtext">Plot a scatter graph of revision time and test score.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Plot each paired reading. Two pupils revised for five hours, so there are two points at x = 5. Do not connect the points.</div></details></article><article class="card question graph-question" data-q="9" data-spec="{&quot;prompt&quot;: &quot;Draw a frequency polygon for the grouped journey times.&quot;, &quot;answer_type&quot;: &quot;frequency_polygon&quot;, &quot;answer&quot;: [[5, 4], [15, 8], [25, 10], [35, 6], [45, 2]], &quot;solution&quot;: &quot;The class midpoints are 5, 15, 25, 35 and 45. Plot these against the frequencies 4, 8, 10, 6 and 2, then join them in order.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 50, &quot;step&quot;: 5, &quot;label&quot;: &quot;Journey time (minutes)&quot;, &quot;tick&quot;: 10}, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 12, &quot;step&quot;: 1, &quot;label&quot;: &quot;Frequency&quot;, &quot;tick&quot;: 2}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Journey time (min)&quot;, &quot;Frequency&quot;], &quot;rows&quot;: [[&quot;0 ≤ t &lt; 10&quot;, 4], [&quot;10 ≤ t &lt; 20&quot;, 8], [&quot;20 ≤ t &lt; 30&quot;, 10], [&quot;30 ≤ t &lt; 40&quot;, 6], [&quot;40 ≤ t &lt; 50&quot;, 2]]}}"><div class="question-header"><span class="qnum">9</span><p class="qtext">Draw a frequency polygon for the grouped journey times.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>The class midpoints are 5, 15, 25, 35 and 45. Plot these against the frequencies 4, 8, 10, 6 and 2, then join them in order.</div></details></article><article class="card question graph-question" data-q="10" data-spec="{&quot;prompt&quot;: &quot;Draw a pie chart for the 24 pupils in the table.&quot;, &quot;answer_type&quot;: &quot;pie_chart&quot;, &quot;answer&quot;: [90, 120, 60, 90], &quot;solution&quot;: &quot;Each pupil corresponds to 360° ÷ 24 = 15°. The sectors are 90°, 120°, 60° and 90°, totalling 360°.&quot;, &quot;categories&quot;: [&quot;Bus&quot;, &quot;Walk&quot;, &quot;Cycle&quot;, &quot;Car&quot;], &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Transport&quot;, &quot;Frequency&quot;], &quot;rows&quot;: [[&quot;Bus&quot;, 6], [&quot;Walk&quot;, 8], [&quot;Cycle&quot;, 4], [&quot;Car&quot;, 6]]}}"><div class="question-header"><span class="qnum">10</span><p class="qtext">Draw a pie chart for the 24 pupils in the table.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Each pupil corresponds to 360° ÷ 24 = 15°. The sectors are 90°, 120°, 60° and 90°, totalling 360°.</div></details></article><article class="card question graph-question" data-q="11" data-spec="{&quot;prompt&quot;: &quot;Draw an ordered stem-and-leaf diagram for 14, 21, 17, 14, 32, 28, 21, 35, 30.&quot;, &quot;answer_type&quot;: &quot;stem_leaf&quot;, &quot;answer&quot;: [[4, 4, 7], [1, 1, 8], [0, 2, 5]], &quot;solution&quot;: &quot;The stems are 1, 2 and 3. Keep repeated leaves and list each row in ascending order.&quot;, &quot;stems&quot;: [1, 2, 3], &quot;key&quot;: &quot;1 | 4 represents 14&quot;}"><div class="question-header"><span class="qnum">11</span><p class="qtext">Draw an ordered stem-and-leaf diagram for 14, 21, 17, 14, 32, 28, 21, 35, 30.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>The stems are 1, 2 and 3. Keep repeated leaves and list each row in ascending order.</div></details></article></div></div><div class="practice-group"><h3 class="group-name">GCSE distributions<span class="line" aria-hidden="true"></span></h3><div class="practice-grid"><article class="card question graph-question" data-q="12" data-spec="{&quot;prompt&quot;: &quot;Draw a cumulative frequency graph for the grouped times. Include the starting point.&quot;, &quot;answer_type&quot;: &quot;cumulative_frequency&quot;, &quot;answer&quot;: [[0, 0], [10, 5], [20, 13], [30, 25], [40, 30]], &quot;solution&quot;: &quot;Cumulative frequencies are 0, 5, 13, 25, 30 at the lower starting boundary and successive upper class boundaries.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 40, &quot;step&quot;: 5, &quot;label&quot;: &quot;Time (minutes)&quot;, &quot;tick&quot;: 10}, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 32, &quot;step&quot;: 1, &quot;label&quot;: &quot;Cumulative frequency&quot;, &quot;tick&quot;: 5}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Time (min)&quot;, &quot;Frequency&quot;], &quot;rows&quot;: [[&quot;0 ≤ t &lt; 10&quot;, 5], [&quot;10 ≤ t &lt; 20&quot;, 8], [&quot;20 ≤ t &lt; 30&quot;, 12], [&quot;30 ≤ t &lt; 40&quot;, 5]]}}"><div class="question-header"><span class="qnum">12</span><p class="qtext">Draw a cumulative frequency graph for the grouped times. Include the starting point.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>Cumulative frequencies are 0, 5, 13, 25, 30 at the lower starting boundary and successive upper class boundaries.</div></details></article><article class="card question graph-question" data-q="13" data-spec="{&quot;prompt&quot;: &quot;Draw a histogram of the grouped times. Calculate frequency density first.&quot;, &quot;answer_type&quot;: &quot;histogram&quot;, &quot;answer&quot;: [2, 3, 1.5, 1], &quot;solution&quot;: &quot;The widths are 10, 5, 10 and 15; dividing the respective frequencies by these widths gives frequency densities 2, 3, 1.5 and 1.&quot;, &quot;intervals&quot;: [[0, 10], [10, 15], [15, 25], [25, 40]], &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 40, &quot;step&quot;: 5, &quot;label&quot;: &quot;Time (minutes)&quot;, &quot;tick&quot;: 5}, &quot;y&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 4, &quot;step&quot;: 0.5, &quot;label&quot;: &quot;Frequency density&quot;, &quot;tick&quot;: 1}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Time (min)&quot;, &quot;Frequency&quot;], &quot;rows&quot;: [[&quot;0 ≤ t &lt; 10&quot;, 20], [&quot;10 ≤ t &lt; 15&quot;, 15], [&quot;15 ≤ t &lt; 25&quot;, 15], [&quot;25 ≤ t &lt; 40&quot;, 15]]}}"><div class="question-header"><span class="qnum">13</span><p class="qtext">Draw a histogram of the grouped times. Calculate frequency density first.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>The widths are 10, 5, 10 and 15; dividing the respective frequencies by these widths gives frequency densities 2, 3, 1.5 and 1.</div></details></article><article class="card question graph-question" data-q="14" data-spec="{&quot;prompt&quot;: &quot;Construct a box plot from this five-number summary.&quot;, &quot;answer_type&quot;: &quot;box_plot&quot;, &quot;answer&quot;: [3, 7, 10, 16, 20], &quot;solution&quot;: &quot;The whiskers extend to 3 and 20. Draw the box from 7 to 16, with the median at 10.&quot;, &quot;graph&quot;: {&quot;x&quot;: {&quot;min&quot;: 0, &quot;max&quot;: 22, &quot;step&quot;: 1, &quot;label&quot;: &quot;Score&quot;, &quot;tick&quot;: 2}}, &quot;data_table&quot;: {&quot;headers&quot;: [&quot;Minimum&quot;, &quot;LQ&quot;, &quot;Median&quot;, &quot;UQ&quot;, &quot;Maximum&quot;], &quot;rows&quot;: [[3, 7, 10, 16, 20]]}}"><div class="question-header"><span class="qnum">14</span><p class="qtext">Construct a box plot from this five-number summary.</p></div><form class="response typed-response"><div class="answer-fields"></div><button class="check-btn" type="submit">Check diagram</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>The whiskers extend to 3 and 20. Draw the box from 7 to 16, with the median at 10.</div></details></article></div></div></div></section><footer><span>njacksonmaths · Graphical answer demonstration</span><a href="#top">Back to top ↑</a></footer></main><script>/* njacksonmaths formative marking engine. Exact arithmetic; no eval().
+   A deliberately bounded grammar, designed for KS3/GCSE expressions. */
+(function(root,factory){
+  const engine=factory();
+  if(typeof module==='object'&&module.exports)module.exports=engine;
+  if(root)root.NJAnswers=engine;
+})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';
+class CheckError extends Error{constructor(message,status='invalid'){super(message);this.status=status;}}
+const fail=(message,status='invalid')=>{throw new CheckError(message,status);};
+const result=(status,message,extra={})=>({status,message,...extra});
+const ok=()=>result('correct','Correct!');
+const wrong=()=>result('incorrect','Not quite. Check your answer and try again.');
+const form=msg=>result('form',msg);
+const unable=msg=>result('unable',msg||'This form cannot be checked reliably. Try a supported form or compare with the worked solution.');
+const abs=n=>n<0n?-n:n;
+function gcd(a,b){a=abs(a);b=abs(b);while(b){[a,b]=[b,a%b]}return a;}
+function Q(n,d=1n){
+ n=BigInt(n);d=BigInt(d);if(!d)fail('Division by zero is undefined.');
+ if(d<0n){n=-n;d=-d}
+ const g=gcd(n,d);if(abs(n).toString().length>500||d.toString().length>500)fail('The expression is too large to check.','unable');
+ return {n:n/g,d:d/g};
+}
+const zero=()=>Q(0n),one=()=>Q(1n);
+const qa=(a,b)=>Q(a.n*b.d+b.n*a.d,a.d*b.d);
+const qn=a=>Q(-a.n,a.d);
+const qs=(a,b)=>qa(a,qn(b));
+const qm=(a,b)=>Q(a.n*b.n,a.d*b.d);
+const qd=(a,b)=>Q(a.n*b.d,a.d*b.n);
+const qe=(a,b)=>a.n===b.n&&a.d===b.d;
+const qcmp=(a,b)=>{const x=a.n*b.d-b.n*a.d;return x===0n?0:x>0n?1:-1};
+const qabs=a=>Q(abs(a.n),a.d);
+const qstr=a=>a.d===1n?String(a.n):a.n+'/'+a.d;
+function qp(a,b){if(!Number.isInteger(b)||Math.abs(b)>100)fail('This power is too large to check.','unable');return b<0?Q(a.d**BigInt(-b),a.n**BigInt(-b)):Q(a.n**BigInt(b),a.d**BigInt(b));}
+function decimal(s){
+ let m=String(s).trim().match(/^([+-]?)(\d+(?:\.\d*)?|\.\d+)(?:e([+-]?\d+))?$/i);
+ if(!m)fail('Enter a valid number.');
+ const [i,f='']=m[2].split('.');const power=Number(m[3]||0)-f.length;
+ if(Math.abs(power)>100||i.length+f.length>120)fail('This number is too large to check.','unable');
+ let n=BigInt((i||'0')+f)*(m[1]==='-'?-1n:1n);
+ return power>=0?Q(n*10n**BigInt(power)):Q(n,10n**BigInt(-power));
+}
+const superDigits={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-','⁺':'+'};
+function normalize(input){
+ let s=String(input??'').trim();
+ if(s.length>300)fail('Please enter a shorter answer.','unable');
+ s=s.replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/＝/g,'=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>superDigits[c]).join('')+')');
+ // Thousands separators only when they occur inside a valid grouped decimal.
+ if(/^[+-]?\d{1,3}(?:,\d{3})+(?:\.\d+)?$/.test(s))s=s.replace(/,/g,'');
+ return s;
+}
+function tokenize(input){
+ const s=normalize(input);let pos=0;const t=[];
+ while(pos<s.length){
+  const rest=s.slice(pos);let m;
+  if((m=rest.match(/^\s+/))){pos+=m[0].length;continue;}
+  if((m=rest.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?/))){t.push({k:'n',v:m[0]});pos+=m[0].length;continue;}
+  if(rest.startsWith('sqrt')){t.push({k:'sqrt'});pos+=4;continue;}
+  if(rest.startsWith('pi')){t.push({k:'v',v:'pi'});pos+=2;continue;}
+  if((m=rest.match(/^[a-zA-Z]/))){t.push({k:'v',v:m[0]});pos++;continue;}
+  if('+-*/^()'.includes(rest[0])){t.push({k:rest[0]});pos++;continue;}
+  fail('I could not read this notation. Use numbers, letters, brackets, /, ^ and sqrt().');
+ }
+ if(t.length>220)fail('Please enter a shorter expression.','unable');
+ t.push({k:'end'});return t;
+}
+function parse(s){
+ const tokens=tokenize(s);let i=0,depth=0;
+ const peek=()=>tokens[i].k;
+ const take=k=>{if(peek()!==k)fail('Check your brackets and mathematical notation.');return tokens[i++];};
+ const node=(k,a,b)=>({k,a,b});
+ function expr(){let a=term();while(['+','-'].includes(peek())){const op=tokens[i++].k;a=node(op,a,term());}return a;}
+ function term(){let a=unary();while(true){const k=peek();if(k==='*'||k==='/'){i++;a=node(k,a,unary());}else if(['n','v','sqrt','('].includes(k)){// implicit multiplication, but not two adjacent numerals
+    if(a.k==='n'&&k==='n')fail('Separate numbers with an operation sign.');
+    a=node('*',a,unary());
+  }else break;}return a;}
+ function unary(){if(++depth>60)fail('Too many nested operations.','unable');let a;if(peek()==='+'){i++;a=unary();}else if(peek()==='-'){i++;a=node('neg',unary());}else a=power();depth--;return a;}
+ function power(){let a=atom();if(peek()==='^'){i++;a=node('^',a,unary());}return a;}
+ function atom(){const k=peek();if(k==='n'){const raw=take('n').v;return {k:'n',q:decimal(raw),raw};}if(k==='v')return {k:'v',v:take('v').v};if(k==='sqrt'){i++;return node('sqrt',atom());}if(k==='('){i++;const a=expr();take(')');return a;}fail('Enter a complete mathematical expression.');}
+ if(peek()==='end')fail('Enter an answer first.');
+ const a=expr();take('end');return a;
+}
+// Rational constants.
+function constant(a){
+ switch(a.k){
+ case 'n':return a.q;
+ case 'neg':return qn(constant(a.a));
+ case '+':return qa(constant(a.a),constant(a.b));
+ case '-':return qs(constant(a.a),constant(a.b));
+ case '*':return qm(constant(a.a),constant(a.b));
+ case '/':return qd(constant(a.a),constant(a.b));
+ case '^':{const b=constant(a.b);if(b.d!==1n)fail('Use integer powers in this answer.','unable');return qp(constant(a.a),Number(b.n));}
+ default:fail('This answer should be numerical.','invalid');
+ }
+}
+function rationalInput(s){
+ s=normalize(s);const mixed=s.match(/^([+-]?)(\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+ if(mixed){const n=Q(BigInt(mixed[3]),BigInt(mixed[4]));if(qcmp(n,one())>=0)fail('The fractional part of a mixed number must be less than 1.');const v=qa(Q(BigInt(mixed[2])),n);return mixed[1]==='-'?qn(v):v;}
+ return constant(parse(s));
+}
+// Exact polynomials over rational coefficients. Monomial keys are sorted symbol sequences.
+const pc=q=>q.n===0n?new Map():new Map([['',q]]);
+const pv=v=>new Map([[v,one()]]);
+function pAdd(a,b){const c=new Map(a);for(const[k,v]of b){const n=qa(c.get(k)||zero(),v);if(n.n)c.set(k,n);else c.delete(k);}if(c.size>400)fail('This expression has too many terms to check.','unable');return c;}
+const pScale=(a,q)=>q.n?new Map([...a].map(([k,v])=>[k,qm(v,q)])):new Map();
+const pSub=(a,b)=>pAdd(a,pScale(b,Q(-1n)));
+function pMul(a,b){if(a.size*b.size>20000)fail('This expression has too many terms to check.','unable');let c=new Map();for(const[ak,av]of a)for(const[bk,bv]of b){const k=[...ak.split(';').filter(Boolean),...bk.split(';').filter(Boolean)].sort().join(';');if(k.split(';').length>24)fail('This degree is too large to check.','unable');const q=qa(c.get(k)||zero(),qm(av,bv));if(q.n)c.set(k,q);else c.delete(k);}if(c.size>400)fail('This expression has too many terms to check.','unable');return c;}
+function pPow(a,n){if(n<0||n>24)fail('Use a smaller integer power.','unable');let c=pc(one());while(n){if(n%2)c=pMul(c,a);n=Math.floor(n/2);if(n)a=pMul(a,a);}return c;}
+const pEq=(a,b)=>a.size===b.size&&[...a].every(([k,v])=>b.has(k)&&qe(v,b.get(k)));
+const pConst=a=>a.size===0?zero():a.size===1&&a.has('')?a.get(''):null;
+function pSig(a){if(!a.size)return '0';const pairs=[...a].sort((x,y)=>x[0].localeCompare(y[0]));const lead=pairs[0][1];return pairs.map(([k,v])=>k+':'+qstr(qd(v,lead))).join('|');}
+const sameSet=(a,b)=>a.size===b.size&&[...a].every(x=>b.has(x));
+const union=(...s)=>new Set(s.flatMap(a=>[...a]));
+function symbols(a,out=new Set()){if(a.k==='v')out.add(a.v);if(a.a)symbols(a.a,out);if(a.b)symbols(a.b,out);return out;}
+function polynomial(a){const r=rf(a);const d=pConst(r.d);if(!d||r.domain.size)fail('This operation requires a polynomial without variable denominators.','unable');return pScale(r.n,qd(one(),d));}
+function factorDomain(a,p){
+ if(!p.size)fail('An expression has a zero denominator.');
+ if(pConst(p)!==null)return new Set();
+ // If the denominator is a monomial, its domain is the non-zero factor variables.
+ if(p.size===1){const k=[...p.keys()][0];return new Set(k.split(';').map(v=>pSig(pv(v))));}
+ if(a.k==='*')return union(factorDomain(a.a,rf(a.a).n),factorDomain(a.b,rf(a.b).n));
+ if(a.k==='^')return factorDomain(a.a,rf(a.a).n);
+ if(a.k==='neg')return factorDomain(a.a,p);
+ return new Set([pSig(p)]);
+}
+function rf(a){
+ if(a.k==='n')return {n:pc(a.q),d:pc(one()),domain:new Set()};
+ if(a.k==='v')return {n:pv(a.v),d:pc(one()),domain:new Set()};
+ if(a.k==='sqrt')fail('Variable roots and surds require a specialised answer type.','unable');
+ if(a.k==='neg'){const x=rf(a.a);return {...x,n:pScale(x.n,Q(-1n))};}
+ if(a.k==='^'){
+  const x=rf(a.a),exp=constant(a.b);if(exp.d!==1n)fail('Use integer powers in this algebra question.','unable');
+  const i=Number(exp.n);if(Math.abs(i)>24)fail('This degree is too large to check.','unable');
+  if(i===0&&!x.n.size)fail('0 to the power of 0 is undefined.');
+  if(i===0&&pConst(x.n)===null)return {n:pc(one()),d:pc(one()),domain:union(x.domain,factorDomain(a.a,x.n))};
+  if(i<0)return {n:pPow(x.d,-i),d:pPow(x.n,-i),domain:union(x.domain,factorDomain(a.a,x.n))};
+  return {n:pPow(x.n,i),d:pPow(x.d,i),domain:x.domain};
+ }
+ const a1=rf(a.a),a2=rf(a.b),dom=union(a1.domain,a2.domain);
+ if(a.k==='+')return {n:pAdd(pMul(a1.n,a2.d),pMul(a2.n,a1.d)),d:pMul(a1.d,a2.d),domain:dom};
+ if(a.k==='-')return {n:pSub(pMul(a1.n,a2.d),pMul(a2.n,a1.d)),d:pMul(a1.d,a2.d),domain:dom};
+ if(a.k==='*')return {n:pMul(a1.n,a2.n),d:pMul(a1.d,a2.d),domain:dom};
+ if(a.k==='/')return {n:pMul(a1.n,a2.d),d:pMul(a1.d,a2.n),domain:union(dom,factorDomain(a.b,a2.n))};
+ fail('Unsupported algebraic expression.','unable');
+}
+function declaredDomain(spec){let out=new Set();for(const v of spec.domain_nonzero||[]){const a=parse(v);out=union(out,factorDomain(a,polynomial(a)));}return out;}
+function compareRational(a,b,spec){
+ const x=rf(a),y=rf(b);
+ if(!pEq(pMul(x.n,y.d),pMul(y.n,x.d)))return false;
+ const known=declaredDomain(spec),remaining=s=>new Set([...s].filter(v=>!known.has(v)));
+ if(!sameSet(remaining(x.domain),remaining(y.domain)))fail('These expressions agree where both are defined, but their domains may differ. Check the original restrictions.','unable');
+ return true;
+}
+function flattenSum(a,sign=1,arr=[]){
+ if(a.k==='+'){flattenSum(a.a,sign,arr);flattenSum(a.b,sign,arr);}
+ else if(a.k==='-'){flattenSum(a.a,sign,arr);flattenSum(a.b,-sign,arr);}
+ else if(a.k==='neg'){flattenSum(a.a,-sign,arr);}
+ else arr.push({a,sign});
+ return arr;
+}
+function productFactors(a,out=[]){
+ if(a.k==='*'){productFactors(a.a,out);productFactors(a.b,out);}
+ else if(a.k==='neg'){out.push({k:'n',q:Q(-1n),raw:'-1'});productFactors(a.a,out);}
+ else out.push(a);
+ return out;
+}
+function termIsMonomial(a){
+ if(a.k==='n'||a.k==='v')return true;
+ if(a.k==='neg')return termIsMonomial(a.a);
+ if(a.k==='*')return termIsMonomial(a.a)&&termIsMonomial(a.b);
+ if(a.k==='/')return termIsMonomial(a.a)&&symbols(a.b).size===0;
+ if(a.k==='^'){
+  const exp=constant(a.b);
+  return a.a.k==='v'&&exp.d===1n&&exp.n>=2n;
+ }
+ return false;
+}
+function expandedForm(a){
+ if(a.k==='n'&&a.q.n===0n)return true;
+ const seen=new Set();
+ for(const t of flattenSum(a)){
+  if(!termIsMonomial(t.a))return false;
+  const p=polynomial(t.a);if(p.size!==1)return false;
+  const k=[...p.keys()][0];if(seen.has(k))return false;seen.add(k);
+  // reject repeat variable factors and numerical multiplications which could be collected.
+  const factors=productFactors(t.a);
+  const variables=new Set();let numerals=0;
+  for(const f of factors){const s=symbols(f);if(!s.size){if(++numerals>1)return false;}else for(const v of s){if(variables.has(v))return false;variables.add(v);}}
+ }
+ return true;
+}
+function factorList(a){
+ let factors=[],outer=one(),primitive=true,constantFactors=0;
+ function walk(t,multiple=1){
+  if(multiple>24)fail('Too many factors.','unable');
+  if(t.k==='*'){walk(t.a,multiple);walk(t.b,multiple);return}
+  if(t.k==='neg'){outer=qm(outer,qp(Q(-1n),multiple));walk(t.a,multiple);return}
+  if(t.k==='^'&&symbols(t.a).size){const ex=constant(t.b);if(ex.d!==1n||ex.n<1n||ex.n>24n)fail('Use positive integer exponents in factored form.','form');walk(t.a,multiple*Number(ex.n));return}
+  const p=polynomial(t),c=pConst(p);
+  if(c!==null){outer=qm(outer,qp(c,multiple));constantFactors++;return;}
+  if([...p.values()].every(q=>q.d===1n)){
+   const g=[...p.values()].reduce((g,q)=>gcd(g,q.n),0n);if(g>1n)primitive=false;
+  }
+  for(let i=0;i<multiple;i++)factors.push(pSig(p));
+ }
+ walk(a);return {factors:factors.sort(),primitive,outer,constantFactors};
+}
+function algebraCheck(input,spec){
+ const a=parse(input),b=parse(spec.answer);
+ const allowed=new Set(spec.variables||[...symbols(b),...(spec.domain_nonzero||[]).flatMap(x=>[...symbols(parse(x))])]);
+ for(const v of symbols(a))if(!allowed.has(v))return result('incorrect','Check the letters in your expression; '+v+' is not expected here.');
+ if(!compareRational(a,b,spec))return wrong();
+ const req=spec.required_form;
+ if(req==='expanded'||req==='expanded_and_collected'||req==='simplified'){
+  if(!expandedForm(a))return form('Your expression is equivalent, but expand and collect the like terms fully.');
+ }else if(req==='factorised'||req==='fully_factorised'){
+  const af=factorList(a),bf=factorList(b);
+  if(JSON.stringify(af.factors)!==JSON.stringify(bf.factors)||(qcmp(qabs(bf.outer),one())>0&&qcmp(qabs(af.outer),one())<=0)||(req==='fully_factorised'&&(!af.primitive||af.constantFactors>1)))return form('Your expression is equivalent, but factorise it fully in the requested form.');
+ }
+ return ok();
+}
+// Exact rational surds: a linear combination of sqrt(squarefree positive integers).
+const rc=q=>q.n?new Map([[1,q]]):new Map();
+function squarefree(n){
+ if(n<=0n)fail('Use a positive radicand inside the square root.');
+ if(n>100000000n)fail('This radical is too large to check exactly.','unable');
+ let square=1n,remaining=n;
+ for(let f=2n;f*f<=remaining;f+=(f===2n?1n:2n)){const sq=f*f;while(remaining%sq===0n){remaining/=sq;square*=f;}}
+ return [square,Number(remaining)];
+}
+function radd(a,b){let c=new Map(a);for(const[k,v]of b){const q=qa(c.get(k)||zero(),v);if(q.n)c.set(k,q);else c.delete(k)}return c;}
+const rscale=(a,q)=>new Map([...a].filter(()=>q.n).map(([k,v])=>[k,qm(v,q)]));
+function rmul(a,b){let c=new Map();for(const[ak,av]of a)for(const[bk,bv]of b){const [f,k]=squarefree(BigInt(ak)*BigInt(bk));const q=qa(c.get(k)||zero(),qm(Q(f),qm(av,bv)));if(q.n)c.set(k,q);else c.delete(k);}if(c.size>50)fail('Too many surd terms.','unable');return c;}
+function rinv(a){
+ if(a.size===1){const[k,v]=[...a][0];return new Map([[k,qd(one(),qm(v,Q(k)))]]);}
+ if(a.size===2&&a.has(1)){const[k,v]=[...a].find(([k])=>k!==1);const r=a.get(1);const den=qs(qm(r,r),qm(Q(k),qm(v,v)));return new Map([[1,qd(r,den)],[k,qd(qn(v),den)]]);}
+ fail('This denominator is too complicated for exact surd checking.','unable');
+}
+function reval(a){
+ if(a.k==='n')return rc(a.q);
+ if(a.k==='v')fail('Surd answers in this version must be numerical.','unable');
+ if(a.k==='sqrt'){
+  const q=constant(a.a);if(q.n<0n)fail('The square root of a negative number is not real.');if(q.n===0n)return new Map();
+  const [f,k]=squarefree(q.n*q.d);return new Map([[k,Q(f,q.d)]]);
+ }
+ if(a.k==='neg')return rscale(reval(a.a),Q(-1n));
+ if(a.k==='^'){const p=constant(a.b);if(p.d!==1n||abs(p.n)>12n)fail('Use small integer powers with surds.','unable');let x=reval(a.a),r=rc(one()),n=Number(p.n);if(n<0){x=rinv(x);n=-n;}for(let i=0;i<n;i++)r=rmul(r,x);return r;}
+ const x=reval(a.a),y=reval(a.b);
+ if(a.k==='+')return radd(x,y);if(a.k==='-')return radd(x,rscale(y,Q(-1n)));if(a.k==='*')return rmul(x,y);if(a.k==='/')return rmul(x,rinv(y));fail('Unsupported surd notation.','unable');
+}
+const req=(a,b)=>a.size===b.size&&[...a].every(([k,v])=>b.has(k)&&qe(v,b.get(k)));
+function simplifiedSurd(a){
+ const seen=new Set();
+ for(const t of flattenSum(a)){
+  let roots=0,bad=false;
+  function inspect(n,den=false){
+   if(n.k==='sqrt'){roots++;const v=constant(n.a);if(den||v.d!==1n||v.n<=1n||squarefree(v.n)[0]!==1n)bad=true;return;}
+   if(n.k==='+'||n.k==='-'){bad=true;return;}
+   if(n.k==='/'&&symbols(n.b).size)bad=true;
+   if(n.a)inspect(n.a,den);if(n.b)inspect(n.b,den||n.k==='/');
+  }
+  inspect(t.a);if(bad||roots>1)return false;
+  const p=reval(t.a);if(p.size!==1)return false;const k=[...p.keys()][0];if(seen.has(k))return false;seen.add(k);
+ }
+ return true;
+}
+function surdCheck(input,spec){const a=parse(input),b=parse(spec.answer);if(!req(reval(a),reval(b)))return wrong();if(spec.required_form==='simplified_surd'&&!simplifiedSurd(a))return form('Your answer is equivalent. Simplify the surds fully and remove any surd from the denominator.');return ok();}
+function strictNumber(s){s=normalize(s);if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(s))fail('Enter the numerical answer, with no unit or calculation.');return decimal(s);}
+function exactWithin(a,b,spec){if(spec.tolerance!==undefined){const t=decimal(spec.tolerance);if(t.n<0n)fail('The answer tolerance is invalid.','unable');return qcmp(qabs(qs(a,b)),t)<=0;}return qe(a,b);}
+function decimalPlaces(s){const m=normalize(s).match(/^[+-]?\d*\.(\d+)$/);return m?m[1].length:/^[+-]?\d+$/.test(s)?0:null;}
+function significantFigures(s){const m=normalize(s).match(/^[+-]?(\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i);if(!m)return null;const mant=m[1];const stripped=mant.replace('.','').replace(/^0+/,'');if(!stripped)return mant.includes('.')?mant.split('.')[1].length:1;
+ if(!mant.includes('.')&&!/e/i.test(s)&&/0$/.test(mant))return null;return stripped.length;}
+function numberCheck(input,spec){
+ const a=spec.allow_expression?rationalInput(input):strictNumber(input),b=rationalInput(spec.answer);
+ if(!exactWithin(a,b,spec))return wrong();
+ if((spec.answer_type||spec.type)==='integer'&&a.d!==1n)return form('Write your answer as a whole number.');
+ if(spec.decimal_places!==undefined&&decimalPlaces(String(input).trim())!==Number(spec.decimal_places))return form('Correct value. Write it to '+spec.decimal_places+' decimal places.');
+ if(spec.significant_figures!==undefined){const sf=significantFigures(String(input));if(sf!==null&&sf!==Number(spec.significant_figures))return form('Correct value. Write it to '+spec.significant_figures+' significant figures.');}
+ return ok();
+}
+function fractionCheck(input,spec){
+ const a=rationalInput(input),b=rationalInput(spec.answer);if(!qe(a,b))return wrong();
+ const s=normalize(input).replace(/\s+/g,''),raw=s.match(/^([+-]?\d+)\/([+]?[1-9]\d*)$/);
+ if(spec.required_form==='fraction'||spec.required_form==='simplest_form'){
+  if(!raw)return form('Correct value. Write your answer as a fraction.');
+  if(spec.required_form==='simplest_form'&&gcd(BigInt(raw[1]),BigInt(raw[2]))!==1n)return form('Your fraction is equivalent, but simplify it to its lowest terms.');
+ }else if(spec.required_form==='mixed_number'){
+  const m=normalize(input).match(/^([+-]?\d+)\s+(\d+)\s*\/\s*([1-9]\d*)$/);
+  if(!m||BigInt(m[2])<=0n||BigInt(m[2])>=BigInt(m[3])||gcd(BigInt(m[2]),BigInt(m[3]))!==1n)return form('Correct value. Write a simplified mixed number.');
+ }
+ return ok();
+}
+function ratioParts(s){let p=Array.isArray(s)?s:String(s).split(':');if(p.length<2||p.length>10)fail('Use a colon between each part of the ratio.');const a=p.map(rationalInput);if(a.some(x=>x.n<0n)||a.every(x=>!x.n))fail('Enter a non-negative ratio with at least one non-zero part.');return a;}
+function ratioCheck(input,spec){
+ const a=ratioParts(input),b=ratioParts(spec.answer);if(a.length!==b.length)return wrong();const i=b.findIndex(x=>x.n!==0n);
+ if(!a[i].n||!a.every((x,j)=>qe(qm(x,b[i]),qm(b[j],a[i]))))return wrong();
+ if(spec.required_form==='simplest_form'&&(a.some(x=>x.d!==1n)||a.reduce((g,x)=>gcd(g,x.n),0n)!==1n))return form('Your ratio is equivalent, but write it as the smallest whole-number parts.');
+ return ok();
+}
+function standardCheck(input,spec){
+ const a=parse(input),b=rationalInput(spec.answer);if(!qe(constant(a),b))return wrong();
+ const s=normalize(input);if(spec.allow_e_notation&&/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)[eE][+-]?\d+$/.test(s)){let c=decimal(s.split(/[eE]/)[0]);if(qcmp(qabs(c),one())>=0&&qcmp(qabs(c),Q(10n))<0)return ok();}
+ let c=a.k==='neg'?a.a:a;
+ if(c.k==='*'){
+  const [l,r]=[c.a,c.b],power=r.k==='^'?r:l.k==='^'?l:null,coef=power===r?l:r;
+  if(power&&power.a.k==='n'&&qe(power.a.q,Q(10n))&&(coef.k==='n'||coef.k==='neg'&&coef.a.k==='n')){
+   const x=qabs(constant(coef)),ex=constant(power.b);
+   if(ex.d===1n&&qcmp(x,one())>=0&&qcmp(x,Q(10n))<0)return ok();
+  }
+ }
+ return form('Correct value. Write it in standard form: a × 10^n, with 1 ≤ |a| < 10 and an integer power.');
+}
+function relation(s,opRE){const x=normalize(s).split(opRE);if(x.length<3||x.some(t=>!t.trim()))fail('Enter a complete relation.');return x;}
+function equationCheck(input,spec){
+ const s=normalize(input).split('='),t=normalize(spec.answer).split('=');
+ if(s.length!==2||t.length!==2)fail('Enter one complete equation using an equals sign.');
+ const al=parse(s[0]),ar=parse(s[1]),bl=parse(t[0]),br=parse(t[1]);
+ const a=polynomial({k:'-',a:al,b:ar}),b=polynomial({k:'-',a:bl,b:br});
+ if(pSig(a)!==pSig(b))return wrong();
+ if(spec.subject){
+  const isolate=(left,right)=>left.k==='v'&&left.v===spec.subject&&!symbols(right).has(spec.subject);
+  if(!isolate(al,ar)&&!(spec.required_form!=='subject_left'&&isolate(ar,al)))return form('Equivalent equation. Make '+spec.subject+' the subject.');
+ }
+ return ok();
+}
+function inequalityBounds(s,variable){
+ const bound={lo:null,hi:null};let invalid=false;
+ function add(v,op){
+  const low=op==='>'||op==='>=',key=low?'lo':'hi',closed=op.includes('=');
+  const old=bound[key];if(!old||low&&qcmp(v,old.v)>0||!low&&qcmp(v,old.v)<0)bound[key]={v,closed};
+  else if(qcmp(v,old.v)===0)old.closed=old.closed&&closed;
+ }
+ const flip={'<':'>','>':'<','<=':'>=','>=':'<='};
+ for(const seg of normalize(s).split(/\s+and\s+|;/i)){
+  const parts=relation(seg,/(<=|>=|<|>)/);
+  if(parts.length%2===0)fail('Enter an inequality using <, >, ≤ or ≥.');
+  for(let i=1;i<parts.length;i+=2){
+   let op=parts[i];const p=polynomial({k:'-',a:parse(parts[i-1]),b:parse(parts[i+1])});
+   if([...p.keys()].some(k=>k!==''&&k!==variable))fail('Only linear inequalities in '+variable+' are supported.','unable');
+   const c=p.get(variable)||zero(),k=p.get('')||zero();if(!c.n)fail('This inequality has no variable term.','unable');
+   if(c.n<0n)op=flip[op];add(qd(qn(k),c),op);
+  }
+ }
+ if(bound.lo&&bound.hi){const c=qcmp(bound.lo.v,bound.hi.v);invalid=c>0||c===0&&(!bound.lo.closed||!bound.hi.closed);}
+ if(invalid)fail('This gives an empty interval; empty-set checking requires a specialised question.','unable');
+ return bound;
+}
+const sameBound=(a,b)=>a===null&&b===null||a!==null&&b!==null&&a.closed===b.closed&&qe(a.v,b.v);
+function inequalityCheck(input,spec){const a=inequalityBounds(input,spec.variable||'x'),b=inequalityBounds(spec.answer,spec.variable||'x');return sameBound(a.lo,b.lo)&&sameBound(a.hi,b.hi)?ok():wrong();}
+function listInput(input){
+ if(Array.isArray(input))return input;
+ let s=String(input).trim();
+ const pairs={'(':')','{':'}','[':']'};
+ if(pairs[s[0]]===s.at(-1)){
+  let level=0,whole=true;
+  for(let i=0;i<s.length;i++){if('({['.includes(s[i]))level++;if(')}]'.includes(s[i]))level--;if(level===0&&i<s.length-1){whole=false;break;}}
+  if(whole)s=s.slice(1,-1);
+ }
+ let depth=0,start=0,parts=[];
+ for(let i=0;i<s.length;i++){
+  if('({['.includes(s[i]))depth++;
+  if(')}]'.includes(s[i]))depth--;
+  if(depth!==0)continue;
+  const m=s.slice(i).match(/^(?:,|;|\s+(?:or|and)\s+)/i);
+  if(m){parts.push(s.slice(start,i).trim());i+=m[0].length-1;start=i+1;}
+ }
+ parts.push(s.slice(start).trim());
+ return parts.filter(Boolean);
+}
+function tupleCheck(input,spec){
+ const a=listInput(input),b=listInput(spec.answer);
+ if(a.length!==b.length)return result('incorrect','Enter '+b.length+' components, in the correct order.');
+ const n=a.filter((x,i)=>exactWithin(rationalInput(x),rationalInput(b[i]),spec)).length;
+ return n===b.length?ok():n>0?result('partial',n+' of '+b.length+' components are correct.'):wrong();
+}
+function solutionSetCheck(input,spec){
+ const strip=x=>String(x).replace(/^\s*[a-zA-Z]\s*=\s*/,'');
+ const a=listInput(input).map(x=>reval(parse(strip(x)))),b=listInput(spec.answer).map(x=>reval(parse(strip(x))));
+ const unique=arr=>arr.filter((x,i)=>!arr.slice(0,i).some(y=>req(x,y)));
+ const aa=unique(a),bb=unique(b);const found=bb.filter(x=>aa.some(y=>req(x,y))).length;
+ if(found===bb.length&&aa.length===bb.length)return ok();
+ if(found>0)return result('partial',found+' of '+bb.length+' required solutions found.'+(aa.length>found?' Check for extra incorrect solutions.':' Check for any missing solutions.'));
+ return wrong();
+}
+function textCheck(input,spec){const norm=x=>String(x).trim().toLocaleLowerCase('en-GB').replace(/\s+/g,' ').replace(/[–—]/g,'-');return [spec.answer,...(spec.accepted||[])].map(norm).includes(norm(input))?ok():wrong();}
+function bearingCheck(input,spec){const s=normalize(input).replace(/°$/,'').trim();const a=strictNumber(s),b=rationalInput(spec.answer);if(!qe(a,b))return wrong();if(spec.required_form!=='value_only'&&!/^\d{3}$/.test(s))return form('Correct angle. Bearings are written using three figures.');return ok();}
+function percentCheck(input,spec){let s=normalize(input);let has=s.endsWith('%');if(has)s=s.slice(0,-1);if(!exactWithin(strictNumber(s),rationalInput(spec.answer),spec))return wrong();if(spec.required_form==='percent'&&spec.unit!=='%'&&!has)return form('Correct value. Add the percentage sign.');return ok();}
+function pointSetCheck(input,spec){
+ if(!Array.isArray(input)||!Array.isArray(spec.answer))fail('Plot the points on the grid first.');
+ const a=input,b=spec.answer;
+ const eq=(p,q)=>Array.isArray(p)&&Array.isArray(q)&&p.length===2&&q.length===2&&p.every((v,i)=>exactWithin(rationalInput(v),rationalInput(q[i]),spec));
+ const unique=arr=>arr.filter((p,i)=>!arr.slice(0,i).some(q=>eq(p,q)));
+ const aa=unique(a),bb=unique(b);
+ const good=bb.filter(x=>aa.some(y=>eq(x,y))).length;
+ if(good===bb.length&&aa.length===bb.length)return ok();
+ if(good>0)return result('partial',good+' of '+bb.length+' points correct.'+(aa.length>good?' Remove incorrect extra points.':' Check for missing points.'));
+ return wrong();
+}
+// Graphical marking consumes mathematical coordinates and values, never screen pixels.
+// UI snapping is independent from marking tolerance; by default values are exact.
+function distinctPoints(points){
+ if(!Array.isArray(points)||points.length>100||points.some(p=>!Array.isArray(p)||p.length!==2))fail('Plot valid points on the grid.');
+ return points.map(p=>p.map(rationalInput));
+}
+function straightLineCheck(input,spec){
+ const a=distinctPoints(input),b=distinctPoints(spec.answer);
+ if(b.length!==2||b.every(p=>p.every((v,j)=>qe(v,b[0][j]))))return unable('The reference line requires two distinct points.');
+ if(a.length!==2||a[1].every((v,j)=>qe(v,a[0][j])))return result('invalid','Choose two distinct points to draw the line.');
+ const dx=qs(b[1][0],b[0][0]),dy=qs(b[1][1],b[0][1]);
+ const good=a.filter(p=>qe(qm(qs(p[0],b[0][0]),dy),qm(qs(p[1],b[0][1]),dx))).length;
+ if(good===2)return ok();
+ if(good===1)return result('partial','One point lies on the correct line. Check the other point.');
+ return wrong();
+}
+function chartPointsCheck(input,spec){
+ let expected=distinctPoints(spec.answer);const got=distinctPoints(input);
+ if(!expected.length)return unable('The diagram needs at least one reference point.');
+ if(!got.length)return result('invalid','Plot at least one point before checking.');
+ const type=spec.answer_type||spec.type;
+ if(type==='scatter_plot')expected=expected.filter((p,i)=>!expected.slice(0,i).some(q=>p.every((v,k)=>qe(v,q[k]))));
+ if(type!=='scatter_plot'){
+  const repeatX=a=>a.some((p,i)=>a.slice(0,i).some(q=>qe(p[0],q[0])));
+  if(repeatX(expected))return unable('A connected graph requires distinct horizontal coordinates.');
+  if(repeatX(got))return result('incorrect','Each horizontal value should have only one plotted point.');
+ }
+ // Match each plotted point to at most one expected point, even with tolerance.
+ const same=(p,q)=>p.every((v,i)=>exactWithin(v,q[i],spec)),match=new Array(got.length).fill(-1);
+ function augment(i,seen){for(let j=0;j<got.length;j++)if(!seen[j]&&same(got[j],expected[i])){seen[j]=true;if(match[j]===-1||augment(match[j],seen)){match[j]=i;return true}}return false}
+ let good=0;for(let i=0;i<expected.length;i++)if(augment(i,new Array(got.length).fill(false)))good++;
+ if(good===expected.length&&got.length===expected.length)return ok();
+ return result(good?'partial':'incorrect',good+' of '+expected.length+' points correct.'+(got.length>good?' Check for extra or misplaced points.':' Check for missing points.'));
+}
+function chartValuesCheck(input,spec){
+ const a=input,b=spec.answer,type=spec.answer_type||spec.type;
+ if(!Array.isArray(b)||!b.length||b.length>100)return unable('This diagram has no valid reference values.');
+ if(!Array.isArray(a)||a.length!==b.length)return result('invalid','Complete the diagram values.');
+ const blank=v=>v===null||v===undefined||typeof v==='string'&&!v.trim();
+ const valid=a.map(v=>blank(v)?null:rationalInput(v)),target=b.map(rationalInput);
+ if(valid.every(v=>v===null))return result('invalid','Draw or enter at least one value.');
+ if(['bar_chart','histogram','pie_chart'].includes(type)&&valid.some(v=>v!==null&&v.n<0n))return result('incorrect','Heights and sector angles cannot be negative.');
+ const full=valid.every(v=>v!==null);
+ if(type==='box_plot'&&b.length!==5)return unable('A box plot requires exactly five reference values.');
+ if(type==='box_plot'&&full&&valid.some((v,i)=>i>0&&qcmp(v,valid[i-1])<0))return result('incorrect','The minimum, lower quartile, median, upper quartile and maximum must be in order.');
+ if(type==='pie_chart'){
+  if(!qe(target.reduce(qa,zero()),Q(360n)))return unable('The reference sector angles must add to 360°.');
+  if(valid.some(v=>v!==null&&qcmp(v,Q(360n))>0))return result('incorrect','Each sector must be at most 360°.');
+ }
+ const good=valid.filter((v,i)=>v!==null&&exactWithin(v,target[i],spec)).length;
+ if(type==='pie_chart'&&full&&!exactWithin(valid.reduce(qa,zero()),Q(360n),{tolerance:spec.total_tolerance??0})){
+  return result(good?'partial':'incorrect',good+' of '+b.length+' sector angles correct. The angles must also total 360°.');
+ }
+ if(good===b.length)return ok();
+ const noun=type==='pie_chart'?'sector angles':type==='box_plot'?'summary values':type==='histogram'?'frequency densities':'bar heights';
+ return result(good?'partial':'incorrect',good+' of '+b.length+' '+noun+' correct.'+(full?' Check the remaining values.':' Complete the remaining entries.'));
+}
+function stemLeafCheck(input,spec){
+ if(!Array.isArray(input)||!Array.isArray(spec.answer)||input.length!==spec.answer.length)return result('invalid','Complete each row of the stem-and-leaf diagram.');
+ const read=(v)=>{if(Array.isArray(v))return v.map(String);const s=String(v??'').trim();return s?s.split(/[\s,]+/):[];};
+ const a=input.map(read),b=spec.answer.map(read);
+ if(a.every(r=>!r.length)&&b.some(r=>r.length))return result('invalid','Enter the leaves before checking.');
+ if(a.some(row=>row.some(d=>!/^\d$/.test(d))))return result('invalid','Enter single-digit leaves separated by spaces.');
+ if(b.some(row=>row.some(d=>!/^\d$/.test(d))||row.some((v,i)=>i>0&&v<row[i-1])))return unable('The reference leaves must be sorted single digits.');
+ const same=(x,y)=>x.join(' ')===y.join(' ');
+ const good=a.filter((r,i)=>same(r,b[i])).length;
+ if(good===b.length)return ok();
+ if(a.every((r,i)=>same([...r].sort(),b[i])))return form('All leaves are correct. Put the leaves in ascending order within each row.');
+ return result(good?'partial':'incorrect',good+' of '+b.length+' rows correct. Include repeated values and order the leaves.');
+}
+function multiCheck(input,spec){if(!Array.isArray(input))fail('Complete the answer fields.');const fields=spec.parts||[];
+ if(!fields.length)fail('This question has no configured parts.','unable');
+ const parts=fields.map((f,i)=>check(input[i],f)),good=parts.filter(x=>x.status==='correct').length;
+ if(good===fields.length)return result('correct','Correct — all parts!',{parts});
+ if(parts.every(x=>x.status==='unable'))return result('unable','Unable to check these parts reliably.',{parts});
+ return result(good>0?'partial':'incorrect',good+' of '+fields.length+' parts correct.',{parts});
+}
+function core(input,spec){
+ switch(spec.answer_type||spec.type||'number'){
+ case 'number':case 'integer':case 'decimal':case 'rounded':return numberCheck(input,spec);
+ case 'fraction':return fractionCheck(input,spec);
+ case 'percentage':case 'percent':return percentCheck(input,spec);
+ case 'ratio':return ratioCheck(input,spec);
+ case 'standard_form':return standardCheck(input,spec);
+ case 'surd':return surdCheck(input,spec);
+ case 'algebra':return algebraCheck(input,spec);
+ case 'equation':return equationCheck(input,spec);
+ case 'inequality':case 'number_line':return inequalityCheck(input,spec);
+ case 'coordinate':case 'vector':return tupleCheck(input,spec);
+ case 'solution_set':return solutionSetCheck(input,spec);
+ case 'text':case 'choice':return textCheck(input,spec);
+ case 'bearing':return bearingCheck(input,spec);
+ case 'coordinate_plot':return pointSetCheck(input,spec);
+ case 'straight_line':return straightLineCheck(input,spec);
+ case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':return chartPointsCheck(input,spec);
+ case 'bar_chart':case 'histogram':case 'pie_chart':case 'box_plot':return chartValuesCheck(input,spec);
+ case 'stem_leaf':return stemLeafCheck(input,spec);
+ case 'multi_part':case 'table':return multiCheck(input,spec);
+ default:return unable('This answer type is not implemented yet.');
+ }
+}
+function check(input,spec={}){
+ try{
+  if(input===null||input===undefined||typeof input==='string'&&!input.trim())return result('invalid','Enter an answer first.');
+  if(spec.answer===undefined&&!['multi_part','table'].includes(spec.answer_type||spec.type))return unable('The expected answer has not been configured.');
+  const out=core(input,spec);
+  if(out.status==='incorrect'&&Array.isArray(spec.misconceptions)){
+   for(const m of spec.misconceptions){
+    try{const comparison=core(input,{...spec,answer:m.answer,required_form:undefined,subject:undefined,decimal_places:undefined,significant_figures:undefined,misconceptions:undefined});if(comparison.status==='correct'||comparison.status==='form')return result('incorrect',m.feedback);}catch{}
+   }
+  }
+  return out;
+ }catch(e){return e instanceof CheckError?result(e.status,e.message):unable('This answer could not be checked reliably. Try a simpler notation or review the solution.');}
+}
+return Object.freeze({check,normalize});
+});
+
+/* Reusable graphical question controls; marking lives in answer-engine.js.
+   Native canvas graphics, pointer interaction, and keyboard-accessible alternatives.
+   No external chart libraries or network requests. */
+(function(root,factory){
+ const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.NJGraphs=api;
+})(typeof globalThis!=='undefined'?globalThis:this,function(){
+'use strict';
+const types=new Set(['straight_line','scatter_plot','line_graph','frequency_polygon','cumulative_frequency','bar_chart','histogram','pie_chart','box_plot','stem_leaf']);
+const el=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node};
+const btn=(label,cls='reset-btn')=>{const b=el('button',cls,label);b.type='button';return b};
+const finite=x=>x!==null&&x!==undefined&&String(x).trim()!==''&&Number.isFinite(Number(x));
+const round=x=>Number(x.toFixed(10));
+const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+const near=(x,y)=>Math.abs(x-y)<1e-8*Math.max(1,Math.abs(x),Math.abs(y));
+const val=x=>finite(x)?Number(x):null;
+function axisConfig(raw={},fallback={}){
+ const a={min:Number(raw.min??fallback.min??0),max:Number(raw.max??fallback.max??10),step:Number(raw.step??fallback.step??1),tick:Number(raw.tick??raw.step??fallback.tick??fallback.step??1),label:String(raw.label??fallback.label??'')};
+ if(![a.min,a.max,a.step,a.tick].every(Number.isFinite)||a.max<=a.min||a.step<=0||a.tick<=0||(a.max-a.min)/a.step>400||(a.max-a.min)/a.tick>100)throw Error('Invalid graph axis. Check min, max, step and tick.');
+ return a;
+}
+const snap=(x,a)=>round(clamp(a.min+Math.round((x-a.min)/a.step)*a.step,a.min,a.max));
+const onAxis=(x,a)=>Number.isFinite(x)&&x>=a.min-1e-8&&x<=a.max+1e-8&&near(snap(x,a),x);
+function clipLine(a,b,x,y){
+ const dx=b[0]-a[0],dy=b[1]-a[1];if(!dx&&!dy)return [];
+ const points=[];
+ const add=(X,Y)=>{if(X>=x.min-1e-8&&X<=x.max+1e-8&&Y>=y.min-1e-8&&Y<=y.max+1e-8&&!points.some(p=>near(X,p[0])&&near(Y,p[1])))points.push([round(X),round(Y)])};
+ if(dx){for(const X of [x.min,x.max])add(X,a[1]+(X-a[0])*dy/dx)}
+ if(dy){for(const Y of [y.min,y.max])add(a[0]+(Y-a[1])*dx/dy,Y)}
+ return points.slice(0,2);
+}
+const palette=['#2166ac','#e6a23c','#278a77','#9a668d','#d65d58','#6677ad','#859b36','#4b8dba','#96623f','#5e6872'];
+const ink='#20364a',muted='#53677a',blue='#2166ac',gridColor='#d7e3ec';
+function numeric(label,placeholder=''){
+ const wrap=el('label','graph-number-field');wrap.append(el('span','part-label',label));
+ const input=el('input','graph-number');input.type='text';input.inputMode='decimal';input.autocomplete='off';input.spellcheck=false;input.placeholder=placeholder;input.setAttribute('aria-label',label);wrap.append(input);
+ return {wrap,input};
+}
+function dataTable(spec){
+ if(!spec.data_table)return null;
+ const {headers,rows,caption}=spec.data_table;if(!Array.isArray(headers)||!Array.isArray(rows)||!headers.length)return null;
+ const box=el('div','graph-table-wrap'),table=el('table','graph-data-table');
+ if(caption)table.append(el('caption','',caption));
+ const head=el('thead'),tr=el('tr');
+ headers.forEach(h=>{const th=el('th','',String(h));th.scope='col';tr.append(th)});head.append(tr);table.append(head);
+ const body=el('tbody');for(const row of rows){const r=el('tr');for(const item of row)r.append(el('td','',String(item)));body.append(r)}table.append(body);box.append(table);return box;
+}
+function shell(spec,hint){
+ const box=el('div','answer-control graph-control'),table=dataTable(spec);if(table)box.append(table);
+ box.append(el('p','answer-hint',spec.input_hint||hint));return box;
+}
+function canvasFor(box,desc,height=340){
+ const canvas=el('canvas','graph-canvas');canvas.width=560;canvas.height=height;canvas.style.aspectRatio='auto';canvas.setAttribute('role','img');canvas.setAttribute('aria-label',desc);box.append(canvas);
+ const ctx=canvas.getContext('2d');let fn=()=>{};
+ function redraw(){if(ctx)fn(ctx,canvas.width,canvas.height)}
+ function fit(){const w=Math.round(canvas.clientWidth||0);if(w>=260&&Math.abs(w-canvas.width)>2){canvas.width=Math.min(720,w);redraw()}}
+ if(typeof ResizeObserver!=='undefined'){const observer=new ResizeObserver(fit);observer.observe(canvas)}
+ return {canvas,draw(f){fn=f;redraw()},redraw,point(e){let r=canvas.getBoundingClientRect();return [(e.clientX-r.left)*canvas.width/r.width,(e.clientY-r.top)*canvas.height/r.height]}};
+}
+function line(c,x1,y1,x2,y2,color=ink,width=1){
+ c.strokeStyle=color;c.lineWidth=width;c.beginPath();c.moveTo(x1,y1);c.lineTo(x2,y2);c.stroke();
+}
+function text(c,s,x,y,{align='center',font='12px system-ui',color=muted}={}){
+ c.textAlign=align;c.textBaseline='middle';c.font=font;c.fillStyle=color;c.fillText(String(s),x,y);
+}
+function dot(c,x,y,color=blue,r=5){c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=color;c.fill();c.strokeStyle='white';c.lineWidth=1.3;c.stroke()}
+function clear(c,w,h){c.fillStyle='#fff';c.fillRect(0,0,w,h)}
+function layout(w,h,x,y){const L=65,R=w-19,T=20,B=h-63;return {L,R,T,B,px:v=>L+(v-x.min)*(R-L)/(x.max-x.min),py:v=>B-(v-y.min)*(B-T)/(y.max-y.min),vx:p=>x.min+(p-L)*(x.max-x.min)/(R-L),vy:p=>y.min+(B-p)*(y.max-y.min)/(B-T)}}
+function ticks(a){return Array.from({length:Math.floor((a.max-a.min)/a.tick+1e-9)+1},(_,i)=>round(a.min+i*a.tick))}
+// Cartesian grids use the coordinate axes themselves for tick labels. The
+// separate edge-axis renderer below is retained for statistical diagrams.
+function fourQuadrants(x,y){return x.min<0&&x.max>0&&y.min<0&&y.max>0}
+function drawFourQuadrantAxes(c,w,h,x,y,g){
+ if(!fourQuadrants(x,y))return false;
+ const {L,R,T,B,px,py}=g,ox=px(0),oy=py(0),xt=ticks(x),yt=ticks(y);
+ clear(c,w,h);
+ const skipX=Math.max(1,Math.ceil((xt.length-1)/Math.max(1,Math.floor((R-L)/32))));
+ const skipY=Math.max(1,Math.ceil((yt.length-1)/Math.max(1,Math.floor((B-T)/20))));
+ const labelled=(v,i,a,skip)=>{const n=v/a.tick;return (near(n,Math.round(n))?Math.round(n):i)%skip===0};
+ xt.forEach(v=>line(c,px(v),T,px(v),B,gridColor));
+ yt.forEach(v=>line(c,L,py(v),R,py(v),gridColor));
+ // Draw at exactly zero even when the chosen grid increment does not contain zero.
+ line(c,L,oy,R,oy,ink,1.8);line(c,ox,T,ox,B,ink,1.8);
+ function tickLabel(v,X,Y,align='center'){
+  c.textAlign=align;c.textBaseline='middle';c.font='12px system-ui';c.strokeStyle='#fff';c.lineWidth=3;
+  if(typeof c.strokeText==='function')c.strokeText(String(v),X,Y);
+  text(c,v,X,Y,{align,font:'12px system-ui',color:ink});
+ }
+ xt.forEach((v,i)=>{if(near(v,0))return;line(c,px(v),oy-3,px(v),oy+3,ink,1);if(labelled(v,i,x,skipX)&&Math.abs(px(v)-ox)>=19)tickLabel(v,px(v),oy+13)});
+ yt.forEach((v,i)=>{if(near(v,0))return;line(c,ox-3,py(v),ox+3,py(v),ink,1);if(labelled(v,i,y,skipY)&&Math.abs(py(v)-oy)>=13)tickLabel(v,ox-8,py(v),'right')});
+ tickLabel(0,ox-8,oy+13,'right');
+ // Short Cartesian axis names belong at the axis tips; descriptive names and
+ // units retain their usual outer title positions.
+ if(x.label==='x'||x.label==='X')text(c,x.label,Math.min(w-7,R+10),oy,{font:'600 13px system-ui',color:ink});
+ else if(x.label)text(c,x.label,(L+R)/2,h-14,{font:'600 13px system-ui',color:ink});
+ if(y.label==='y'||y.label==='Y')text(c,y.label,ox,Math.max(8,T-10),{font:'600 13px system-ui',color:ink});
+ else if(y.label){c.save();c.translate(13,(T+B)/2);c.rotate(-Math.PI/2);text(c,y.label,0,0,{font:'600 13px system-ui',color:ink});c.restore()}
+ return true;
+}
+function axes(c,w,h,x,y,opts={}){
+ const g=layout(w,h,x,y),{L,R,T,B,px,py}=g;
+ if(!opts.categories&&drawFourQuadrantAxes(c,w,h,x,y,g))return g;
+ clear(c,w,h);
+ const xt=ticks(x),yt=ticks(y),skipX=Math.max(1,Math.ceil(xt.length/Math.max(3,Math.floor((R-L)/38)))),skipY=Math.max(1,Math.ceil(yt.length/Math.max(3,Math.floor((B-T)/23))));
+ if(!opts.categories)xt.forEach((v,i)=>{line(c,px(v),T,px(v),B,v===0&&x.min<0?ink:gridColor,v===0&&x.min<0?1.6:1);if(i%skipX===0)text(c,v,px(v),B+15)});
+ yt.forEach((v,i)=>{line(c,L,py(v),R,py(v),v===0&&y.min<0?ink:gridColor,v===0&&y.min<0?1.6:1);if(i%skipY===0)text(c,v,L-9,py(v),{align:'right'})});
+ line(c,L,T,L,B,ink,1.5);line(c,L,B,R,B,ink,1.5);
+ text(c,x.label,(L+R)/2,h-14,{font:'600 13px system-ui',color:ink});
+ c.save();c.translate(13,(T+B)/2);c.rotate(-Math.PI/2);text(c,y.label,0,0,{font:'600 13px system-ui',color:ink});c.restore();
+ return g;
+}
+function chartTool(spec,label,onChange){
+ const type=spec.answer_type||spec.type,graph=spec.graph||{},straight=type==='straight_line',connected=type!=='scatter_plot'&&!straight;
+ const x=axisConfig(graph.x,straight?{min:-5,max:5,step:1,label:'x'}:{min:0,max:10,step:1,label:'x'}),y=axisConfig(graph.y,straight?{min:-5,max:5,step:1,label:'y'}:{min:0,max:10,step:1,label:'y'});
+ const box=shell(spec,straight?'Select two distinct points on the line. The line extends across the grid. Select a point again to remove it.':connected?'Click grid intersections or enter coordinates. The points are joined from left to right.':'Click grid intersections or enter coordinates. Select an existing point to remove it.');
+ const view=canvasFor(box,straight?'Straight line drawing grid; keyboard coordinate controls follow.':'Statistical plotting grid; keyboard coordinate controls follow.');
+ const points=[],maxPoints=straight?2:100;let g;
+ const fields=el('div','graph-coordinate-fields'),xf=numeric(x.label||'x-coordinate','x'),yf=numeric(y.label||'y-coordinate','y'),add=btn('Add / remove point'),undo=btn('Remove last point'),resetBtn=btn('Clear graph');
+ const status=el('p','plot-status','No points plotted.');status.setAttribute('aria-live','polite');
+ const draw=()=>view.draw((c,w,h)=>{g=axes(c,w,h,x,y);let path=straight&&points.length===2?clipLine(points[0],points[1],x,y):connected?[...points].sort((a,b)=>a[0]-b[0]||a[1]-b[1]):[];
+  c.save();c.beginPath();c.rect(g.L,g.T,g.R-g.L,g.B-g.T);c.clip();for(let i=1;i<path.length;i++)line(c,g.px(path[i-1][0]),g.py(path[i-1][1]),g.px(path[i][0]),g.py(path[i][1]),blue,2.7);c.restore();for(const p of points)dot(c,g.px(p[0]),g.py(p[1]));
+ });
+ function refresh(notify=true){draw();status.textContent=points.length?points.map(p=>'('+p.join(', ')+')').join(' · '):'No points plotted.';if(notify)onChange()}
+ function toggle(X,Y){
+  if(!onAxis(X,x)||!onAxis(Y,y)){status.textContent='Choose coordinates within the grid at the marked intervals.';return}
+  X=snap(X,x);Y=snap(Y,y);const i=points.findIndex(p=>near(p[0],X)&&near(p[1],Y));
+  if(i>=0)points.splice(i,1);
+  else if(straight&&points.length===2){status.textContent='Remove one of the two points first, or clear the graph.';return}
+  else if(connected&&points.some(p=>near(p[0],X))){status.textContent='Remove the existing point at this horizontal value first.';return}
+  else if(points.length<maxPoints)points.push([X,Y]);
+  else{status.textContent='The graph has reached its point limit.';return}
+  refresh();
+ }
+ view.canvas.addEventListener('pointerdown',e=>{if(!g)return;const [X,Y]=view.point(e);if(X<g.L-6||X>g.R+6||Y<g.T-6||Y>g.B+6)return;toggle(snap(g.vx(X),x),snap(g.vy(Y),y))});
+ add.addEventListener('click',()=>{const X=val(xf.input.value),Y=val(yf.input.value);if(X===null||Y===null){status.textContent='Enter both coordinates.';return}toggle(X,Y);xf.input.value=yf.input.value=''});
+ undo.addEventListener('click',()=>{points.pop();refresh()});resetBtn.addEventListener('click',()=>{points.length=0;refresh()});
+ fields.append(xf.wrap,yf.wrap,add);const buttons=el('div','graph-actions');buttons.append(undo,resetBtn);box.append(fields,buttons,status);draw();
+ return {node:box,read:()=>points.map(p=>p.slice()),setResponse:response=>{points.splice(0,points.length,...response.map(p=>p.map(Number)));refresh(false)},reset:()=>{points.length=0;xf.input.value=yf.input.value='';refresh(false)},invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function valueEditor(box,labels,update){
+ const fields=el('div','graph-value-fields'),inputs=[];
+ for(const label of labels){const f=numeric(label);f.input.addEventListener('input',update);fields.append(f.wrap);inputs.push(f.input)}
+ box.append(fields);return inputs;
+}
+function resetButton(box,fn){const b=btn('Clear diagram');b.addEventListener('click',fn);box.append(b);return b}
+function heightsControl(spec,label,onChange){
+ const hist=(spec.answer_type||spec.type)==='histogram',graph=spec.graph||{};
+ let intervals=[],cats=[];
+ if(hist){
+  intervals=spec.intervals;if(!Array.isArray(intervals)||!intervals.length||intervals.length>30||intervals.some((p,i)=>!Array.isArray(p)||p.length!==2||!p.every(finite)||Number(p[1])<=Number(p[0])||i&&Number(p[0])<Number(intervals[i-1][1])))throw Error('Invalid histogram intervals.');
+  intervals=intervals.map(p=>p.map(Number));
+ }else{cats=spec.categories;if(!Array.isArray(cats)||!cats.length||cats.length>24)throw Error('Invalid bar chart categories.')}
+ const x=hist?axisConfig(graph.x,{min:intervals[0][0],max:intervals.at(-1)[1],step:1,label:'Value'}):axisConfig({min:0,max:cats.length,step:1,label:graph.x?.label||'Category'});
+ const y=axisConfig(graph.y,{min:0,max:10,step:1,label:hist?'Frequency density':'Frequency'});
+ if(y.min!==0||hist&&intervals.some(p=>p[0]<x.min||p[1]>x.max))throw Error('Bar and histogram vertical scale must start at zero, and classes must fit.');
+ const labels=hist?intervals.map(p=>p[0]+'–'+p[1]):cats.map(String);
+ const box=shell(spec,hist?'Click or drag within a class interval to set the frequency density. Bars have their actual class widths. You may enter heights below.':'Click or drag over a category to set the bar height, or enter the heights below.');
+ const view=canvasFor(box,hist?'Histogram drawing area with class intervals.':'Bar chart drawing area with labelled categories.');
+ let inputs=[],g,active=-1;
+ const status=el('p','plot-status','Set a height for every '+(hist?'class.':'category.'));status.setAttribute('aria-live','polite');
+ const values=()=>inputs.map(f=>val(f.value));
+ const valid=n=>n===null||onAxis(n,y);
+ function draw(){view.draw((c,w,h)=>{
+  g=axes(c,w,h,x,y,{categories:!hist});
+  const vals=values();
+  labels.forEach((name,i)=>{
+   const pair=hist?intervals[i]:[i+.17,i+.83],left=g.px(pair[0]),right=g.px(pair[1]);const v=vals[i];
+   if(!hist){const center=(left+right)/2;const trimmed=name.length>15?name.slice(0,13)+'…':name;const maxWidth=(g.R-g.L)/labels.length-3;c.save();c.beginPath();c.rect(center-maxWidth/2,g.B+2,maxWidth,37);c.clip();text(c,trimmed,center,g.B+17,{font:'11px system-ui'});c.restore()}
+   if(v===null||!valid(v))return;const T=g.py(v);c.fillStyle='#82b5dc';c.strokeStyle=blue;c.lineWidth=1.5;c.fillRect(left,T,right-left,g.B-T);c.strokeRect(left,T,right-left,g.B-T);if(v===0)dot(c,(left+right)/2,g.B,blue,3);
+  });
+ })}
+ function update(notify=true){draw();const vals=values();status.textContent=inputs.some(f=>f.value.trim()&&val(f.value)===null)||vals.some(v=>!valid(v))?'Enter heights within the vertical scale at the permitted intervals.':vals.filter(v=>v!==null).length+' of '+labels.length+' heights set.';if(notify)onChange()}
+ inputs=valueEditor(box,labels,()=>update());
+ function indexAt(p){let v=g.vx(p);return hist?intervals.findIndex(([a,b],i)=>v>=a&&(v<b||i===intervals.length-1&&near(v,b))):clamp(Math.floor(v),0,cats.length-1)}
+ function setAt(e,choose){if(!g)return;const [X,Y]=view.point(e);if(choose){if(X<g.L||X>g.R||Y<g.T-4||Y>g.B+8)return;active=indexAt(X);if(active>=0)view.canvas.setPointerCapture?.(e.pointerId)}if(active<0)return;inputs[active].value=String(snap(g.vy(Y),y));update()}
+ view.canvas.addEventListener('pointerdown',e=>setAt(e,true));view.canvas.addEventListener('pointermove',e=>{if(active>=0)setAt(e,false)});for(const event of ['pointerup','pointercancel','lostpointercapture'])view.canvas.addEventListener(event,()=>active=-1);
+ const reset=()=>{inputs.forEach(f=>f.value='');active=-1;update(false)};resetButton(box,()=>{reset();onChange()});box.append(status);draw();
+ return {node:box,read:()=>inputs.some(f=>f.value.trim()&&val(f.value)===null)||values().some(v=>!valid(v))?null:values(),setResponse:a=>{inputs.forEach((f,i)=>f.value=String(a[i]??''));update(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function pieControl(spec,label,onChange){
+ const categories=spec.categories;if(!Array.isArray(categories)||!categories.length||categories.length>10)throw Error('A pie chart needs one to ten categories.');
+ const box=shell(spec,'Enter the sector angle for each category. The pie chart is drawn clockwise from the top; check that the sectors total 360°.');const view=canvasFor(box,'Pie chart drawn from the sector angles entered below.',277);
+ let inputs=[];const status=el('p','plot-status','Total: 0° / 360°');status.setAttribute('aria-live','polite');
+ const vals=()=>inputs.map(f=>val(f.value));
+ function draw(){view.draw((c,w,h)=>{clear(c,w,h);const cx=w/2,cy=h/2,r=Math.min(w/2-12,h/2-20);c.strokeStyle=ink;c.lineWidth=1.3;c.beginPath();c.arc(cx,cy,r,0,Math.PI*2);c.stroke();
+  let start=-Math.PI/2,sum=0;const values=vals();values.forEach((v,i)=>{if(v===null||v<0||v>360||sum>=360)return;const visible=Math.min(v,360-sum);if(visible<=0)return;const end=start+visible*Math.PI/180;c.beginPath();c.moveTo(cx,cy);c.arc(cx,cy,r,start,end);c.closePath();c.fillStyle=palette[i%palette.length];c.fill();c.strokeStyle='#fff';c.lineWidth=1.5;c.stroke();if(visible>=19){const a=(start+end)/2;text(c,visible+'°',cx+.61*r*Math.cos(a),cy+.61*r*Math.sin(a),{font:'600 13px system-ui',color:i%10===1?'#263445':'#fff'})}sum+=visible;start=end;});
+  c.beginPath();c.arc(cx,cy,r,0,Math.PI*2);c.strokeStyle=ink;c.lineWidth=1.3;c.stroke();
+ })}
+ function update(notify=true){draw();const values=vals(),valid=values.every(v=>v===null||v>=0&&v<=360),sum=round(values.reduce((s,v)=>s+(v??0),0));status.textContent=!valid||inputs.some(f=>f.value.trim()&&val(f.value)===null)?'Enter angles between 0° and 360°.':'Total: '+sum+'° / 360°'+(sum>360?' — exceeds a full circle.':sum===360?' — complete circle.':' — remaining angle '+round(360-sum)+'°.');if(notify)onChange()}
+ inputs=valueEditor(box,categories.map(s=>String(s)+' (°)'),()=>update());
+ const fields=box.querySelector('.graph-value-fields');Array.from(fields.children).forEach((f,i)=>{const key=el('span','graph-swatch');key.style.background=palette[i%palette.length];f.firstChild.prepend(key)});
+ const reset=()=>{inputs.forEach(f=>f.value='');update(false)};resetButton(box,()=>{reset();onChange()});box.append(status);draw();
+ return {node:box,read:()=>inputs.some(f=>f.value.trim()&&val(f.value)===null)?null:vals(),setResponse:a=>{inputs.forEach((f,i)=>f.value=String(a[i]??''));update(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function boxPlotControl(spec,label,onChange){
+ const x=axisConfig(spec.graph?.x,{min:0,max:20,step:1,label:'Value'}),names=['Minimum','Lower quartile','Median','Upper quartile','Maximum'];
+ const box=shell(spec,'Select a summary value, then click or drag on the scale. You can also enter the five values directly.');const view=canvasFor(box,'Box plot drawing area with five summary values.',190);
+ const which=el('select','answer-select');which.setAttribute('aria-label','Choose summary value to place');names.forEach((n,i)=>{const o=el('option','',n);o.value=String(i);which.append(o)});box.append(which);
+ let inputs=[],geom,active=false;
+ const status=el('p','plot-status','Set all five summary values.');status.setAttribute('aria-live','polite');
+ const vals=()=>inputs.map(f=>val(f.value));
+ function draw(){view.draw((c,w,h)=>{clear(c,w,h);const L=34,R=w-22,mid=71,axisY=130,px=v=>L+(v-x.min)*(R-L)/(x.max-x.min);geom={L,R,px,vx:p=>x.min+(p-L)*(x.max-x.min)/(R-L)};
+  line(c,L,axisY,R,axisY,ink,1.5);const tt=ticks(x),skip=Math.max(1,Math.ceil(tt.length/Math.max(3,Math.floor((R-L)/35))));
+  tt.forEach((v,i)=>{const X=px(v);line(c,X,axisY-4,X,axisY+4,ink);if(i%skip===0)text(c,v,X,axisY+16);line(c,X,23,X,axisY-5,gridColor)});
+  text(c,x.label,(L+R)/2,h-12,{font:'600 13px system-ui',color:ink});const v=vals(),proper=v.every(n=>n!==null&&onAxis(n,x))&&v.every((n,i)=>!i||n>=v[i-1]);
+  if(proper){const p=v.map(px);line(c,p[0],mid,p[1],mid,blue,2);line(c,p[3],mid,p[4],mid,blue,2);line(c,p[0],mid-18,p[0],mid+18,blue,2);line(c,p[4],mid-18,p[4],mid+18,blue,2);c.fillStyle='#c4def2';c.strokeStyle=blue;c.lineWidth=2;c.fillRect(p[1],mid-30,p[3]-p[1],60);c.strokeRect(p[1],mid-30,p[3]-p[1],60);line(c,p[2],mid-30,p[2],mid+30,ink,2.5)}
+  else v.forEach((n,i)=>{if(n!==null&&onAxis(n,x)){line(c,px(n),mid-23+i*5,px(n),mid+23+i*5,palette[i],2);dot(c,px(n),mid-23+i*5,palette[i],3.7)}});
+ })}
+ function update(notify=true){draw();const v=vals(),invalid=inputs.some(f=>f.value.trim()&&val(f.value)===null)||v.some(n=>n!==null&&!onAxis(n,x));status.textContent=invalid?'Enter values within the scale at the permitted intervals.':v.every(n=>n!==null)&&v.some((n,i)=>i&&n<v[i-1])?'The five values must be in ascending order.':v.filter(n=>n!==null).length+' of 5 summary values set.';if(notify)onChange()}
+ inputs=valueEditor(box,names,()=>update());
+ function setAt(e,choose){if(!geom)return;const [X]=view.point(e);if(choose){if(X<geom.L-5||X>geom.R+5)return;active=true;view.canvas.setPointerCapture?.(e.pointerId)}if(!active)return;const at=Number(which.value||0);inputs[at].value=String(snap(geom.vx(X),x));update()}
+ view.canvas.addEventListener('pointerdown',e=>setAt(e,true));view.canvas.addEventListener('pointermove',e=>{if(active)setAt(e,false)});for(const event of ['pointerup','pointercancel','lostpointercapture'])view.canvas.addEventListener(event,()=>{active=false});
+ const reset=()=>{inputs.forEach(f=>f.value='');which.value='0';active=false;update(false)};resetButton(box,()=>{reset();onChange()});box.append(status);draw();
+ return {node:box,read:()=>inputs.some(f=>f.value.trim()&&val(f.value)===null)||vals().some(v=>v!==null&&!onAxis(v,x))?null:vals(),setResponse:a=>{inputs.forEach((f,i)=>f.value=String(a[i]??''));update(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function stemLeafControl(spec,label,onChange){
+ const stems=spec.stems;if(!Array.isArray(stems)||!stems.length||stems.length>30)throw Error('A stem-and-leaf diagram needs stems.');
+ const box=shell(spec,'Enter the leaves for each stem in ascending order, separated by spaces. Include repeated leaves. Leave unused stems blank.'),table=el('table','stem-leaf-table'),head=el('thead'),hr=el('tr');hr.append(el('th','','Stem'),el('th','','Leaves'));head.append(hr);table.append(head);const tbody=el('tbody'),inputs=[];
+ stems.forEach(s=>{const row=el('tr'),stub=el('th','',String(s)),cell=el('td'),field=el('input','graph-number');stub.scope='row';field.type='text';field.inputMode='text';field.autocomplete='off';field.setAttribute('aria-label','Leaves for stem '+s);field.placeholder='e.g. 1 3 3 8';field.addEventListener('input',onChange);inputs.push(field);cell.append(field);row.append(stub,cell);tbody.append(row)});table.append(tbody);box.append(table);
+ if(spec.key)box.append(el('p','answer-hint','Key: '+spec.key));
+ const reset=()=>inputs.forEach(f=>f.value='');resetButton(box,()=>{reset();onChange()});
+ return {node:box,read:()=>inputs.map(f=>f.value),setResponse:a=>{inputs.forEach((f,i)=>f.value=Array.isArray(a[i])?a[i].join(' '):String(a[i]??''))},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function create(spec,label,onChange){
+ const type=spec.answer_type||spec.type;
+ switch(type){case 'straight_line':case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':return chartTool(spec,label,onChange);case 'bar_chart':case 'histogram':return heightsControl(spec,label,onChange);case 'pie_chart':return pieControl(spec,label,onChange);case 'box_plot':return boxPlotControl(spec,label,onChange);case 'stem_leaf':return stemLeafControl(spec,label,onChange);default:return null}
+}
+function model(spec){
+ const control=create({...spec,data_table:undefined},'Model diagram',()=>{});if(!control||!control.setResponse)return null;
+ control.node.classList.add('graph-model');control.setResponse(spec.answer);
+ control.node.querySelectorAll('input,select,button').forEach(f=>{f.disabled=true;f.removeAttribute('placeholder')});
+ if((spec.answer_type||spec.type)==='pie_chart'){
+  const key=el('div','graph-pie-key');spec.categories.forEach((name,i)=>{const item=el('span','graph-key-item'),swatch=el('span','graph-swatch');swatch.style.background=palette[i%palette.length];item.append(swatch,el('span','',String(name)+' '+spec.answer[i]+'°'));key.append(item)});control.node.append(key);
+ }
+ const canvas=control.node.querySelector('canvas');if(canvas)canvas.setAttribute('aria-label','Correct model diagram: '+JSON.stringify(spec.answer));
+ return control.node;
+}
+return Object.freeze({create,model,has:t=>types.has(t),axisConfig,snap,onAxis,clipLine,drawFourQuadrantAxes});
+});
+
+'use strict';
+/* All marking rules live in answer-engine.js. This file builds the interface only. */
+(function(){
+const el=(tag,cls,text)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;};
+const btn=(label,cls='reset-btn')=>{const b=el('button',cls,label);b.type='button';return b;};
+const opts=(select,values)=>{for(const [v,t] of values){const o=el('option','',t);o.value=v;select.append(o);}};
+const mathTypes=new Set(['fraction','ratio','standard_form','surd','algebra','equation','inequality','solution_set']);
+const typeOf=s=>s.answer_type||s.type||'number';
+const hintText={fraction:'Use / for fractions, e.g. 3/4.',ratio:'Separate the parts with a colon, e.g. 2:3.',standard_form:'Use ^ for powers, e.g. 3.2*10^5.',surd:'Use sqrt(...), e.g. 3sqrt(2).',algebra:'Use ^ for powers, e.g. x^2. Brackets and implicit multiplication are accepted.',equation:'Use = to enter both sides of the equation.',inequality:'Use <, >, <= or >=. A chain such as 2<x<=5 is supported.',solution_set:'Separate solutions with commas, e.g. 2, 3.',bearing:'Enter a three-figure bearing, e.g. 065.',text:'Type your answer.',rounded:'Write the requested number of decimal places or significant figures.'};
+let mathLivePromise;
+function loadMathLive(){
+ if(customElements.get('math-field'))return Promise.resolve();
+ if(mathLivePromise)return mathLivePromise;
+ mathLivePromise=new Promise((resolve,reject)=>{
+   const script=document.createElement('script');script.src='https://cdn.jsdelivr.net/npm/mathlive@0.111.4';script.async=true;
+   let done=false;const timeout=setTimeout(()=>{if(!done){done=true;script.remove();reject(new Error('Math editor did not load.'))}},8000);
+   script.onload=()=>{customElements.whenDefined('math-field').then(()=>{if(!done){done=true;clearTimeout(timeout);resolve();}})};
+   script.onerror=()=>{if(!done){done=true;clearTimeout(timeout);script.remove();reject(new Error('Math editor did not load.'))}};
+   document.head.append(script);
+ }).catch(e=>{mathLivePromise=null;throw e});
+ return mathLivePromise;
+}
+function insertAt(input,s){
+ const a=input.selectionStart??input.value.length,b=input.selectionEnd??a;
+ input.setRangeText(s,a,b,'end');input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));
+}
+function textControl(spec,label,onChange,allowEditor=true){
+ const type=typeOf(spec),box=el('div','answer-control'),wrap=el('label','input-wrap'),input=el('input');
+ input.type='text';input.autocomplete='off';input.spellcheck=false;input.placeholder='Answer';input.setAttribute('aria-label',label);
+ input.inputMode=['number','integer','decimal','rounded','bearing','percent','percentage'].includes(type)?'decimal':'text';wrap.append(input);
+ if(spec.unit){wrap.append(el('span','suffix',spec.unit));}
+ box.append(wrap);input.addEventListener('input',onChange);
+ let editorPanel=null,editorField=null,editorButton=null;
+ if(mathTypes.has(type)){
+  box.append(el('p','answer-hint',spec.input_hint||hintText[type]||'Enter a mathematical expression.'));
+  const keys=el('div','math-keys');let tokens;
+  if(type==='ratio')tokens=[':'];
+  else if(type==='fraction')tokens=['/','−'];
+  else if(type==='inequality')tokens=['<','>','≤','≥','−'];
+  else if(type==='solution_set')tokens=[',','−','√(','/','^'];
+  else if(type==='standard_form')tokens=['×','10^','−'];
+  else if(type==='surd')tokens=['√(','^','/','−',')'];
+  else tokens=['x','y','^2','^','(',')','/','−','×','='];
+  for(const token of tokens){const key=btn(token,'math-key');key.setAttribute('aria-label','Insert '+token);key.addEventListener('click',()=>insertAt(input,token));keys.append(key);}
+  if(allowEditor&&['algebra','equation','fraction','surd','standard_form','inequality'].includes(type)){
+   editorButton=btn('Maths editor','math-editor-toggle');keys.append(editorButton);
+   editorButton.addEventListener('click',async()=>{
+    if(editorPanel){editorPanel.remove();editorPanel=null;editorField=null;editorButton.textContent='Maths editor';input.focus();return}
+    editorButton.disabled=true;editorButton.textContent='Loading…';
+    try{
+     await loadMathLive();
+     editorPanel=el('div','math-editor-panel');editorField=el('math-field','math-field-input');editorField.setAttribute('aria-label',label+' mathematics editor');editorField.setAttribute('math-virtual-keyboard-policy','manual');
+     const labelEl=el('p','answer-hint','Type a fresh expression in the editor; select Use expression to transfer it into your answer.');
+     const use=btn('Use expression','reset-btn');
+     use.addEventListener('click',()=>{try{input.value=editorField.getValue('ascii-math');input.dispatchEvent(new Event('input',{bubbles:true}));editorPanel.remove();editorPanel=null;editorField=null;editorButton.textContent='Maths editor';input.focus();}catch{labelEl.textContent='Could not transfer this notation. Use the ordinary answer field.'}});
+     editorPanel.append(labelEl,editorField,use);box.append(editorPanel);editorButton.textContent='Close editor';editorField.focus();
+    }catch{editorButton.textContent='Editor unavailable';box.append(el('p','answer-hint','The online editor could not load. The ordinary answer field and symbol buttons still work.'));}
+    finally{editorButton.disabled=false;}
+   });
+  }
+  box.append(keys);
+ }else if(hintText[type]||spec.input_hint)box.append(el('p','answer-hint',spec.input_hint||hintText[type]));
+ return {node:box,read:()=>input.value,reset:()=>{input.value='';if(editorPanel){editorPanel.remove();editorPanel=null;editorField=null;editorButton.textContent='Maths editor';}},invalid:v=>v?input.setAttribute('aria-invalid','true'):input.removeAttribute('aria-invalid')};
+}
+function tupleControl(spec,label,onChange){
+ const box=el('div','answer-control tuple-control'),row=el('div','tuple-fields'),parts=[],type=typeOf(spec);
+ const n=Array.isArray(spec.answer)?spec.answer.length:2;
+ for(let i=0;i<n;i++){const field=textControl({answer_type:'number'},label+' component '+(i+1),onChange,false);const w=el('div','tuple-cell');w.append(el('span','part-label',type==='coordinate'&&i<2?['x-coordinate','y-coordinate'][i]:'Component '+(i+1)),field.node);row.append(w);parts.push(field);}
+ box.append(row);return {node:box,read:()=>parts.map(p=>p.read()),reset:()=>parts.forEach(p=>p.reset()),invalid:v=>parts.forEach(p=>p.invalid(v))};
+}
+function choiceControl(spec,label,onChange){
+ const box=el('div','answer-control'),select=el('select','answer-select');select.setAttribute('aria-label',label);opts(select,[['','Choose an answer'],...(spec.choices||[]).map(x=>[String(x),String(x)])]);select.addEventListener('change',onChange);box.append(select);return {node:box,read:()=>select.value,reset:()=>select.value='',invalid:v=>v?select.setAttribute('aria-invalid','true'):select.removeAttribute('aria-invalid')};
+}
+function multiControl(spec,label,onChange){
+ const box=el('div','answer-control multi-fields'),parts=[],feedbacks=[];
+ for(const [i,p] of (spec.parts||[]).entries()){
+  const row=el('div','multi-row');row.append(el('span','part-label',p.label||'Part '+(i+1)));const control=makeControl(p,label+' '+(p.label||'part '+(i+1)),onChange);
+  const feedback=el('p','part-feedback');feedback.setAttribute('aria-live','polite');row.append(control.node,feedback);box.append(row);parts.push(control);feedbacks.push(feedback);
+ }
+ return {node:box,read:()=>parts.map(x=>x.read()),reset:()=>{parts.forEach(x=>x.reset());feedbacks.forEach(x=>{x.textContent='';x.className='part-feedback';});},invalid:v=>parts.forEach(x=>x.invalid(v)),showParts:values=>feedbacks.forEach((f,i)=>{const v=values?.[i];f.textContent=v?v.message:'';f.className='part-feedback '+(v?'status-'+v.status:'');})};
+}
+function plottingControl(spec,label,onChange){
+ const box=el('div','answer-control plot-control'),canvas=el('canvas','plot-canvas');canvas.width=440;canvas.height=440;canvas.setAttribute('aria-label','Coordinate grid. Use the fields below for keyboard input.');canvas.setAttribute('role','img');
+ const cfg=spec.grid||{},min=Number(cfg.min??-5),max=Number(cfg.max??5),step=Number(cfg.step??1);
+ const valid=Number.isFinite(min)&&Number.isFinite(max)&&Number.isFinite(step)&&step>0&&max>min&&(max-min)/step<=30;
+ if(!valid){box.append(el('p','answer-hint','This grid has invalid limits.'));return {node:box,read:()=>null,reset(){},invalid(){}};}
+ const points=[],pad=38,W=440,H=440,span=max-min,scale=(W-2*pad)/span;
+ const px=x=>pad+(x-min)*scale,py=y=>H-pad-(y-min)*scale,rounded=x=>Number((min+Math.round((x-min)/step)*step).toFixed(8));
+ const context=canvas.getContext('2d');
+ const list=el('p','plot-status','No points plotted.');list.setAttribute('aria-live','polite');
+ function draw(){
+  if(!context)return;
+  const c=context;
+  const centralAxes=window.NJGraphs?.drawFourQuadrantAxes(c,W,H,{min,max,tick:step,label:'x'},{min,max,tick:step,label:'y'},{L:pad,R:W-pad,T:pad,B:H-pad,px,py});
+  if(!centralAxes){
+   c.fillStyle='#fff';c.fillRect(0,0,W,H);c.font='12px system-ui';c.textAlign='center';c.textBaseline='middle';
+   for(let i=0;i<=Math.floor(span/step+1e-9);i++){const value=Number((min+i*step).toFixed(8)),x=px(value),y=py(value);c.strokeStyle=value===0?'#173451':'#d5e2eb';c.lineWidth=value===0?2:1;c.beginPath();c.moveTo(x,pad);c.lineTo(x,H-pad);c.moveTo(pad,y);c.lineTo(W-pad,y);c.stroke();c.fillStyle='#53677a';if(i%Math.max(1,Math.ceil(span/step/12))===0){c.fillText(String(value),x,H-pad+14);c.fillText(String(value),pad-17,y);}}
+   c.fillStyle='#20364a';c.fillText('x',W-pad+16,H-pad);c.fillText('y',pad,pad-17);
+  }
+  for(const [x,y] of points){c.beginPath();c.arc(px(x),py(y),6,0,Math.PI*2);c.fillStyle='#185ea7';c.fill();c.strokeStyle='#fff';c.lineWidth=1.5;c.stroke();}
+ }
+ function update(){draw();list.textContent=points.length?points.map(p=>'('+p.join(', ')+')').join(' · '):'No points plotted.';onChange();}
+ function setPoint(x,y){if(x<min||x>max||y<min||y>max||!Number.isFinite(x)||!Number.isFinite(y)){list.textContent='Enter coordinates within the grid.';return;}
+  const x1=rounded(x),y1=rounded(y);if(Math.abs(x1-x)>1e-7||Math.abs(y1-y)>1e-7){list.textContent='Use coordinates at the marked grid intervals.';return;}
+  const i=points.findIndex(p=>p[0]===x1&&p[1]===y1);if(i>=0)points.splice(i,1);else if(points.length<30)points.push([x1,y1]);update();}
+ canvas.addEventListener('pointerdown',e=>{const b=canvas.getBoundingClientRect(),x=(e.clientX-b.left)*W/b.width,y=(e.clientY-b.top)*H/b.height;if(x<pad-5||x>W-pad+5||y<pad-5||y>H-pad+5)return;setPoint(rounded(min+(x-pad)/scale),rounded(min+(H-pad-y)/scale));});
+ const fields=el('div','plot-fields'),x=textControl({answer_type:'number'},label+' x coordinate',()=>{},false),y=textControl({answer_type:'number'},label+' y coordinate',()=>{},false);
+ x.node.querySelector('input').placeholder='x';y.node.querySelector('input').placeholder='y';
+ const add=btn('Add / remove point'),clear=btn('Clear points');
+ add.addEventListener('click',()=>{if(!x.read().trim()||!y.read().trim()){list.textContent='Enter both coordinates.';return;}setPoint(Number(x.read()),Number(y.read()));x.reset();y.reset();});clear.addEventListener('click',()=>{points.length=0;update();});
+ fields.append(x.node,y.node,add,clear);box.append(el('p','answer-hint','Click a grid intersection to toggle a point, or enter the coordinates below.'),canvas,fields,list);draw();
+ return {node:box,read:()=>points.slice(),reset:()=>{points.length=0;x.reset();y.reset();draw();list.textContent='No points plotted.';},invalid:()=>{}};
+}
+function numberLineControl(spec,label,onChange){
+ const box=el('div','answer-control'),row=el('div','number-line-fields'),endpoint=textControl({answer_type:'number'},'Endpoint',onChange,false),direction=el('select','answer-select'),closed=el('select','answer-select');
+ direction.setAttribute('aria-label','Direction of shading');closed.setAttribute('aria-label','Endpoint type');
+ opts(direction,[['','Choose direction'],['<','Left of endpoint'],['>','Right of endpoint']]);opts(closed,[['','Choose endpoint type'],['open','Open circle'],['closed','Closed circle']]);
+ const preview=el('canvas','number-line-canvas');preview.width=440;preview.height=100;preview.setAttribute('role','img');preview.setAttribute('aria-label','Preview of selected number line');
+ const min=Number(spec.grid?.min??-5),max=Number(spec.grid?.max??5);
+ function draw(){const c=preview.getContext('2d');if(!c)return;const left=25,right=415,y=62;const scale=(right-left)/(max-min);c.fillStyle='#fff';c.fillRect(0,0,440,100);c.strokeStyle='#20364a';c.lineWidth=1;c.beginPath();c.moveTo(left,y);c.lineTo(right,y);c.stroke();
+  const markStep=Math.max(1,Math.ceil((max-min)/12));c.font='11px system-ui';c.fillStyle='#53677a';c.textAlign='center';for(let i=min;i<=max;i+=markStep){const x=left+(i-min)*scale;c.beginPath();c.moveTo(x,y-5);c.lineTo(x,y+5);c.stroke();c.fillText(String(i),x,y+20);}
+  const n=Number(endpoint.read());if(endpoint.read().trim()&&n>=min&&n<=max&&direction.value&&closed.value){const x=left+(n-min)*scale,end=direction.value==='<'?left:right;c.strokeStyle='#185ea7';c.fillStyle=closed.value==='closed'?'#185ea7':'#fff';c.lineWidth=3;c.beginPath();c.moveTo(x,37);c.lineTo(end,37);c.stroke();c.beginPath();c.arc(x,37,5,0,Math.PI*2);c.fill();c.stroke();c.beginPath();const sign=end===left?1:-1;c.moveTo(end+sign*10,30);c.lineTo(end,37);c.lineTo(end+sign*10,44);c.stroke();}}
+ const changed=()=>{draw();onChange();};
+ endpoint.node.querySelector('input').addEventListener('input',changed);direction.addEventListener('change',changed);closed.addEventListener('change',changed);
+ row.append(endpoint.node,direction,closed);box.append(el('p','answer-hint','Choose the endpoint, direction and open or closed circle.'),row,preview);draw();
+ return {node:box,read:()=>{if(!endpoint.read().trim()||!direction.value||!closed.value)return '';return (spec.variable||'x')+direction.value+(closed.value==='closed'?'=':'')+endpoint.read();},reset:()=>{endpoint.reset();direction.value='';closed.value='';draw();},invalid:()=>{}};
+}
+function makeControl(spec,label,onChange){
+ if(window.NJGraphs?.has(typeOf(spec)))return window.NJGraphs.create(spec,label,onChange);
+ switch(typeOf(spec)){
+  case 'coordinate':case 'vector':return tupleControl(spec,label,onChange);
+  case 'multi_part':case 'table':return multiControl(spec,label,onChange);
+  case 'choice':return choiceControl(spec,label,onChange);
+  case 'coordinate_plot':return plottingControl(spec,label,onChange);
+  case 'number_line':return numberLineControl(spec,label,onChange);
+  default:return textControl(spec,label,onChange);
+ }
+}
+for(const group of document.querySelectorAll('.options'))for(const opt of group.querySelectorAll('button')){
+ opt.setAttribute('aria-pressed','false');opt.addEventListener('click',()=>{
+  for(const other of group.querySelectorAll('button')){other.classList.remove('correct','wrong');other.setAttribute('aria-pressed','false');}
+  const good=opt.dataset.correct==='true';opt.classList.add(good?'correct':'wrong');opt.setAttribute('aria-pressed','true');
+  const out=group.parentElement.querySelector('.feedback');out.textContent=opt.dataset.feedback;out.className='feedback '+(good?'status-correct':'status-incorrect');
+ });
+}
+const practice=[...document.querySelectorAll('#practice .question')],all=[...document.querySelectorAll('.question')],count=new Set(),total=practice.length;
+function updateProgress(){
+ const n=count.size,side=document.getElementById('side-count'),main=document.getElementById('main-count'),bar=document.getElementById('progress-bar'),meter=document.querySelector('.meter');
+ if(side)side.textContent=n+'/'+total;if(main)main.textContent=n+' of '+total+' correct'+(n===total&&total>0?' — excellent work!':'');
+ if(bar)bar.style.width=(total?n/total*100:0)+'%';if(meter)meter.setAttribute('aria-valuenow',String(n));
+}
+const controls=new Map();
+for(const card of all){
+ const form=card.querySelector('form'),container=card.querySelector('.answer-fields'),output=card.querySelector('.feedback'),id=card.dataset.q,isPractice=practice.includes(card);
+ if(!form||!container||!output)continue;
+ let spec;try{spec=JSON.parse(card.dataset.spec)}catch{output.textContent='This question has not been configured correctly.';continue;}
+ let control;
+ const onChange=()=>{if(isPractice&&count.delete(id))updateProgress();output.textContent='';output.className='feedback';if(control){control.invalid(false);control.showParts?.(null);}};
+ try{if(window.NJGraphs?.has(typeOf(spec)))card.classList.add('graph-question');control=makeControl(spec,id==='challenge'?'Thinking hard answer':'Question '+id+' answer',onChange);container.append(control.node);controls.set(card,control);}
+ catch{output.textContent='This response interface could not be loaded. You can reveal the worked solution.';continue;}
+ if(window.NJGraphs?.has(typeOf(spec))){
+  const detail=card.querySelector('details.solution');let made=false;
+  if(detail)detail.addEventListener('toggle',()=>{if(detail.open&&!made){made=true;try{const model=window.NJGraphs.model(spec);if(model)detail.append(model)}catch{}}});
+ }
+
+ form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const out=window.NJAnswers?window.NJAnswers.check(control.read(),spec):{status:'unable',message:'Answer checking could not load. Reveal the worked solution.'};
+  output.textContent=out.message;output.className='feedback status-'+out.status;
+  if(control.showParts)control.showParts(out.parts);control.invalid(out.status==='invalid');
+  if(isPractice){if(out.status==='correct')count.add(id);else count.delete(id);updateProgress();}
+ });
+}
+const toggle=document.getElementById('toggle-solutions'),reset=document.getElementById('reset'),solutions=practice.map(c=>c.querySelector('details')).filter(Boolean);
+function updateToggle(){if(toggle)toggle.textContent=solutions.length&&solutions.every(d=>d.open)?'Hide all solutions':'Show all solutions';}
+solutions.forEach(d=>d.addEventListener('toggle',updateToggle));
+if(toggle)toggle.addEventListener('click',()=>{const shouldOpen=!solutions.every(d=>d.open);solutions.forEach(d=>d.open=shouldOpen);updateToggle();});
+if(reset)reset.addEventListener('click',()=>{for(const card of practice){const c=controls.get(card);c?.reset();c?.invalid(false);c?.showParts?.(null);const out=card.querySelector('.feedback');if(out){out.textContent='';out.className='feedback';}const d=card.querySelector('details');if(d)d.open=false;}count.clear();updateToggle();updateProgress();});
+if('IntersectionObserver' in window){
+ const links=[...document.querySelectorAll('.side-links a')];const obs=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting)for(const a of links)a.classList.toggle('active',a.hash==='#'+e.target.id);},{rootMargin:'-8% 0px -75% 0px',threshold:0});
+ document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+}
+})();
+</script></body></html>

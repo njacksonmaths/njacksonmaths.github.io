@@ -1,0 +1,649 @@
+[
+  {
+    "prompt": "Draw the line y = 2x + 1.",
+    "answer_type": "straight_line",
+    "answer": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        5
+      ]
+    ],
+    "solution": "The y-intercept is 1 and the gradient is 2. For example, plot (0, 1) and (2, 5) and extend the line.",
+    "graph": {
+      "x": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Draw the line y = −x + 3.",
+    "answer_type": "straight_line",
+    "answer": [
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        0
+      ]
+    ],
+    "solution": "Plot (0, 3) and (3, 0). Any two distinct points on this line are correct.",
+    "graph": {
+      "x": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Draw the vertical line x = −2.",
+    "answer_type": "straight_line",
+    "answer": [
+      [
+        -2,
+        -4
+      ],
+      [
+        -2,
+        4
+      ]
+    ],
+    "solution": "Every point has x-coordinate −2, regardless of its y-coordinate.",
+    "graph": {
+      "x": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Draw the horizontal line y = 4.",
+    "answer_type": "straight_line",
+    "answer": [
+      [
+        -4,
+        4
+      ],
+      [
+        4,
+        4
+      ]
+    ],
+    "solution": "Every point has y-coordinate 4, regardless of its x-coordinate.",
+    "graph": {
+      "x": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Draw y = ½x − 2. Use the half-unit grid when needed.",
+    "answer_type": "straight_line",
+    "answer": [
+      [
+        0,
+        -2
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "solution": "Start at (0, −2), then move 2 right and 1 up. For example, plot (0, −2) and (4, 0).",
+    "graph": {
+      "x": {
+        "min": -6,
+        "max": 6,
+        "step": 0.5,
+        "label": "x",
+        "tick": 1
+      },
+      "y": {
+        "min": -6,
+        "max": 6,
+        "step": 0.5,
+        "label": "y",
+        "tick": 1
+      }
+    }
+  },
+  {
+    "prompt": "Draw a bar chart for the survey of favourite sports.",
+    "answer_type": "bar_chart",
+    "answer": [
+      6,
+      3,
+      8,
+      5
+    ],
+    "solution": "The four bar heights are Football 6, Tennis 3, Swimming 8 and Cricket 5. Draw separated bars of equal width.",
+    "categories": [
+      "Football",
+      "Tennis",
+      "Swimming",
+      "Cricket"
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 4,
+        "step": 1,
+        "label": "Sport"
+      },
+      "y": {
+        "min": 0,
+        "max": 10,
+        "step": 1,
+        "label": "Frequency"
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Sport",
+        "Frequency"
+      ],
+      "rows": [
+        [
+          "Football",
+          6
+        ],
+        [
+          "Tennis",
+          3
+        ],
+        [
+          "Swimming",
+          8
+        ],
+        [
+          "Cricket",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw a time-series line graph of the temperatures.",
+    "answer_type": "line_graph",
+    "answer": [
+      [
+        0,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        8,
+        7
+      ]
+    ],
+    "solution": "Plot the five temperature readings against their times, then join consecutive points.",
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "label": "Time after 08:00 (h)"
+      },
+      "y": {
+        "min": 0,
+        "max": 14,
+        "step": 1,
+        "label": "Temperature (°C)",
+        "tick": 2
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Time after 08:00 (h)",
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      "rows": [
+        [
+          "Temperature (°C)",
+          6,
+          9,
+          12,
+          10,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Plot a scatter graph of revision time and test score.",
+    "answer_type": "scatter_plot",
+    "answer": [
+      [
+        1,
+        20
+      ],
+      [
+        2,
+        35
+      ],
+      [
+        3,
+        40
+      ],
+      [
+        4,
+        55
+      ],
+      [
+        5,
+        65
+      ],
+      [
+        5,
+        75
+      ]
+    ],
+    "solution": "Plot each paired reading. Two pupils revised for five hours, so there are two points at x = 5. Do not connect the points.",
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 6,
+        "step": 1,
+        "label": "Revision time (hours)"
+      },
+      "y": {
+        "min": 0,
+        "max": 80,
+        "step": 5,
+        "label": "Test score",
+        "tick": 10
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Revision time (h)",
+        1,
+        2,
+        3,
+        4,
+        5,
+        5
+      ],
+      "rows": [
+        [
+          "Score",
+          20,
+          35,
+          40,
+          55,
+          65,
+          75
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw a frequency polygon for the grouped journey times.",
+    "answer_type": "frequency_polygon",
+    "answer": [
+      [
+        5,
+        4
+      ],
+      [
+        15,
+        8
+      ],
+      [
+        25,
+        10
+      ],
+      [
+        35,
+        6
+      ],
+      [
+        45,
+        2
+      ]
+    ],
+    "solution": "The class midpoints are 5, 15, 25, 35 and 45. Plot these against the frequencies 4, 8, 10, 6 and 2, then join them in order.",
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 50,
+        "step": 5,
+        "label": "Journey time (minutes)",
+        "tick": 10
+      },
+      "y": {
+        "min": 0,
+        "max": 12,
+        "step": 1,
+        "label": "Frequency",
+        "tick": 2
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Journey time (min)",
+        "Frequency"
+      ],
+      "rows": [
+        [
+          "0 ≤ t < 10",
+          4
+        ],
+        [
+          "10 ≤ t < 20",
+          8
+        ],
+        [
+          "20 ≤ t < 30",
+          10
+        ],
+        [
+          "30 ≤ t < 40",
+          6
+        ],
+        [
+          "40 ≤ t < 50",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw a pie chart for the 24 pupils in the table.",
+    "answer_type": "pie_chart",
+    "answer": [
+      90,
+      120,
+      60,
+      90
+    ],
+    "solution": "Each pupil corresponds to 360° ÷ 24 = 15°. The sectors are 90°, 120°, 60° and 90°, totalling 360°.",
+    "categories": [
+      "Bus",
+      "Walk",
+      "Cycle",
+      "Car"
+    ],
+    "data_table": {
+      "headers": [
+        "Transport",
+        "Frequency"
+      ],
+      "rows": [
+        [
+          "Bus",
+          6
+        ],
+        [
+          "Walk",
+          8
+        ],
+        [
+          "Cycle",
+          4
+        ],
+        [
+          "Car",
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw an ordered stem-and-leaf diagram for 14, 21, 17, 14, 32, 28, 21, 35, 30.",
+    "answer_type": "stem_leaf",
+    "answer": [
+      [
+        4,
+        4,
+        7
+      ],
+      [
+        1,
+        1,
+        8
+      ],
+      [
+        0,
+        2,
+        5
+      ]
+    ],
+    "solution": "The stems are 1, 2 and 3. Keep repeated leaves and list each row in ascending order.",
+    "stems": [
+      1,
+      2,
+      3
+    ],
+    "key": "1 | 4 represents 14"
+  },
+  {
+    "prompt": "Draw a cumulative frequency graph for the grouped times. Include the starting point.",
+    "answer_type": "cumulative_frequency",
+    "answer": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        5
+      ],
+      [
+        20,
+        13
+      ],
+      [
+        30,
+        25
+      ],
+      [
+        40,
+        30
+      ]
+    ],
+    "solution": "Cumulative frequencies are 0, 5, 13, 25, 30 at the lower starting boundary and successive upper class boundaries.",
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 40,
+        "step": 5,
+        "label": "Time (minutes)",
+        "tick": 10
+      },
+      "y": {
+        "min": 0,
+        "max": 32,
+        "step": 1,
+        "label": "Cumulative frequency",
+        "tick": 5
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Time (min)",
+        "Frequency"
+      ],
+      "rows": [
+        [
+          "0 ≤ t < 10",
+          5
+        ],
+        [
+          "10 ≤ t < 20",
+          8
+        ],
+        [
+          "20 ≤ t < 30",
+          12
+        ],
+        [
+          "30 ≤ t < 40",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw a histogram of the grouped times. Calculate frequency density first.",
+    "answer_type": "histogram",
+    "answer": [
+      2,
+      3,
+      1.5,
+      1
+    ],
+    "solution": "The widths are 10, 5, 10 and 15; dividing the respective frequencies by these widths gives frequency densities 2, 3, 1.5 and 1.",
+    "intervals": [
+      [
+        0,
+        10
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        15,
+        25
+      ],
+      [
+        25,
+        40
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 40,
+        "step": 5,
+        "label": "Time (minutes)",
+        "tick": 5
+      },
+      "y": {
+        "min": 0,
+        "max": 4,
+        "step": 0.5,
+        "label": "Frequency density",
+        "tick": 1
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Time (min)",
+        "Frequency"
+      ],
+      "rows": [
+        [
+          "0 ≤ t < 10",
+          20
+        ],
+        [
+          "10 ≤ t < 15",
+          15
+        ],
+        [
+          "15 ≤ t < 25",
+          15
+        ],
+        [
+          "25 ≤ t < 40",
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Construct a box plot from this five-number summary.",
+    "answer_type": "box_plot",
+    "answer": [
+      3,
+      7,
+      10,
+      16,
+      20
+    ],
+    "solution": "The whiskers extend to 3 and 20. Draw the box from 7 to 16, with the median at 10.",
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 22,
+        "step": 1,
+        "label": "Score",
+        "tick": 2
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Minimum",
+        "LQ",
+        "Median",
+        "UQ",
+        "Maximum"
+      ],
+      "rows": [
+        [
+          3,
+          7,
+          10,
+          16,
+          20
+        ]
+      ]
+    }
+  }
+]
