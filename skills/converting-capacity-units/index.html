@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Learn to convert between litres and millilitres, check your understanding and practise with worked solutions.">
+<title>Converting Capacity Units | njacksonmaths</title>
+<style>
+:root{--navy:#132b45;--ink:#20364a;--muted:#53677a;--blue:#185ea7;--blue-dark:#154e89;--sky:#eaf4ff;--teal:#087b70;--teal-soft:#e8f7f3;--paper:#fff;--back:#f4f7fa;--line:#d9e2ea;--amber:#8b5708;--amber-soft:#fff4dd;--red:#aa342c;--red-soft:#fff0ee;--shadow:0 3px 12px #1734510c;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:25px}body{margin:0;background:var(--back);color:var(--ink);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.65}a{color:var(--blue-dark)}button,input{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #f0ad38;outline-offset:3px}button:disabled{cursor:default}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.22;letter-spacing:-.025em}h1{font-size:clamp(2rem,4vw,3.3rem);font-weight:780}h2{font-size:1.65rem;font-weight:740}h3{font-size:1.12rem;font-weight:730}p+p{margin-top:9px}.under{font-size:.91rem;color:var(--muted)}.math{font-variant-numeric:tabular-nums;font-weight:650}.small{font-size:.88rem}.stack{display:grid;gap:16px}
+.topbar{background:var(--navy);color:white}.top-inner{max-width:1280px;padding:19px 38px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{font-size:1.38rem;font-weight:780;letter-spacing:-.065em;line-height:1.2}.brand span{color:#78c9fc}.top-label{font-size:.85rem;color:#d1e0ec;letter-spacing:.02em}
+.layout{max-width:1280px;margin:auto;display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;padding:35px 38px 65px}.sidebar{align-self:start;position:sticky;top:24px}.side-card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:20px 14px;box-shadow:var(--shadow)}.side-title{font-size:.85rem;font-weight:750;color:var(--navy);padding:0 10px 10px}.side-links{display:grid;gap:3px}.side-links a{font-size:.9rem;line-height:1.5;display:block;text-decoration:none;color:var(--muted);border-radius:9px;padding:9px 10px}.side-links a:hover,.side-links a:focus-visible,.side-links a.active{background:var(--sky);font-weight:650;color:var(--blue-dark)}.progress-panel{padding:17px 10px 1px;border-top:1px solid var(--line);margin-top:13px}.progress-label{font-size:.83rem;font-weight:700;display:flex;justify-content:space-between;gap:10px;align-items:center}.meter{background:#e1e9ef;height:9px;border-radius:99px;overflow:hidden;margin:8px 0}.meter span{height:100%;display:block;background:var(--teal);width:0;transition:width .2s}.breadcrumbs{font-size:.82rem;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 18px}.breadcrumbs .sep{color:#8093a4}.breadcrumbs strong{color:var(--blue-dark)}.hero{background:var(--navy);border:1px solid #26445e;color:white;padding:30px 34px;border-radius:20px;display:grid;grid-template-columns:minmax(0,1fr) 180px;gap:25px;align-items:center;box-shadow:var(--shadow)}.hero p{margin-top:13px;color:#dbe8f3;max-width:650px}.hero-equivalence{background:#213d58;border:1px solid #42627e;padding:22px 14px;border-radius:14px;text-align:center}.hero-equivalence span{display:block;line-height:1.25}.hero-equivalence .big{font-size:1.57rem;font-weight:750}.hero-equivalence .equal{color:#9fd7ff;font-weight:700;font-size:1.1rem;margin:6px 0}.hero-equivalence .sub{font-size:.75rem;color:#d6e6f2;margin-top:12px}
+main{min-width:0}section{margin-top:30px}.section-heading{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-bottom:13px}.section-heading p{font-size:.9rem;color:var(--muted)}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}.video-slot{background:#e8eef4;border:2px dashed #a0b8cd;border-radius:14px;min-height:190px;display:flex;align-items:center;justify-content:center;padding:26px;text-align:center}.video-icon{display:inline-grid;place-items:center;width:52px;height:52px;border-radius:50%;background:white;color:var(--navy);font-size:24px;border:1px solid #c3d4e1;margin-bottom:10px}.video-slot h3{font-size:1.23rem}.video-slot p{margin-top:6px}.video-brief{margin-top:14px;border:1px solid var(--line);border-radius:10px;padding:12px 16px;background:#fff}.video-brief summary{cursor:pointer;font-weight:700;color:var(--navy)}.video-brief ul{margin:10px 0 4px;padding-left:22px}.recap{border-left:4px solid #9acdf4;background:var(--sky);padding:15px 17px;border-radius:10px;line-height:1.6}.recap strong{color:var(--navy)}.recap p{margin-top:4px}
+.diagram{margin:20px 0 14px;background:#f3f8fd;border:1px solid #c7ddef;border-radius:14px;padding:19px;display:grid;grid-template-columns:1fr 1.22fr 1fr;align-items:center;gap:12px;text-align:center}.unit-box{background:white;border:1px solid #91bde3;border-radius:13px;padding:18px 5px}.unit-box .unit{font-size:clamp(1.35rem,2.5vw,1.9rem);color:var(--blue-dark);font-weight:760;line-height:1.2}.unit-box .label{font-size:.83rem;color:var(--muted);display:block;margin-top:4px}.arrows{display:grid;gap:13px;color:var(--blue-dark);font-weight:740}.arrow{position:relative;height:25px;display:flex;align-items:center;justify-content:center}.arrow::before{content:"";position:absolute;left:0;right:0;top:13px;height:2px;background:#76a7d2}.arrow.right::after{content:"";width:8px;height:8px;border-top:2px solid #76a7d2;border-right:2px solid #76a7d2;transform:rotate(45deg);position:absolute;right:1px;top:9px}.arrow.left::after{content:"";width:8px;height:8px;border-top:2px solid #76a7d2;border-left:2px solid #76a7d2;transform:rotate(-45deg);position:absolute;left:1px;top:9px}.arrow span{position:relative;background:#f3f8fd;padding:0 7px;z-index:1;white-space:nowrap;font-size:1rem}.bar-visual{margin-top:20px}.bar-visual .bar-label{display:flex;justify-content:space-between;font-size:.86rem;font-weight:650;color:var(--muted);gap:8px}.litre-bar{display:grid;grid-template-columns:repeat(10,1fr);border:1px solid #8bb5da;border-radius:8px;overflow:hidden;margin:7px 0 8px;height:39px}.litre-bar span{background:#b8ddf6;border-right:1px solid #8bb5da}.litre-bar span:last-child{border-right:0}.bar-visual .caption{text-align:center;font-size:.84rem;color:var(--muted)}.tip{background:var(--teal-soft);border:1px solid #b8e3d8;color:#075d55;padding:14px 16px;border-radius:10px;margin-top:18px}.tip p{margin-top:3px}.warning{background:var(--amber-soft);border:1px solid #f0ddb2;color:#714b15;padding:14px 16px;border-radius:10px;margin-top:12px}
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.example{overflow:hidden;padding:0}.ex-heading{padding:13px 18px;background:#e9f2fa;border-bottom:1px solid #d4e2ef;font-weight:730;color:var(--navy);font-size:.95rem}.ex-body{padding:18px;display:grid;gap:11px}.prompt{font-size:1.06rem;font-weight:660;line-height:1.55}.steps{padding-left:25px;margin:0;display:grid;gap:6px}.steps li::marker{font-weight:650;color:var(--blue-dark)}.answer-line{background:var(--teal-soft);border-radius:8px;padding:10px 13px;font-weight:740;color:#075e55;font-variant-numeric:tabular-nums}.ex-body .under{line-height:1.5}.ex-wide{grid-column:1/-1}
+.quick-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.quiz-card{padding:16px;display:flex;flex-direction:column;gap:11px}.quiz-title{font-weight:700;color:var(--navy);line-height:1.4;min-height:47px}.options{display:grid;gap:7px}.opt{border:1px solid #bfcfdd;background:white;border-radius:8px;padding:9px 10px;text-align:left;color:var(--ink);font-weight:600;line-height:1.35;min-height:42px}.opt:hover{background:var(--sky);border-color:#7faad3}.opt.correct{background:var(--teal-soft);border-color:var(--teal);color:#075c53}.opt.wrong{background:var(--red-soft);border-color:#d37a72;color:#872c24}.feedback{font-size:.88rem;line-height:1.45;min-height:0;font-weight:550}.correct-text{color:#046457}.wrong-text{color:#9a3028}.practice-list{display:grid;gap:11px}.practice-group{display:grid;gap:11px;margin-top:17px}.group-name{display:flex;gap:10px;align-items:center;color:var(--navy);font-size:1.05rem}.group-name .line{height:1px;background:#d9e4ed;flex:1}.practice-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.question{padding:15px 16px;display:grid;gap:10px;align-content:start}.question-header{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start}.qnum{display:grid;place-items:center;width:25px;height:25px;font-size:.76rem;font-weight:740;background:#eaf2f9;color:var(--blue-dark);border-radius:7px}.qtext{font-size:.97rem;font-weight:625;line-height:1.45}.response{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.input-wrap{display:flex;align-items:center;gap:0;border:1px solid #adbfce;border-radius:9px;overflow:hidden;background:white;min-width:120px;flex:1}.input-wrap input{min-width:30px;width:100%;border:0;padding:10px 10px;color:var(--navy);outline:none;font-variant-numeric:tabular-nums;line-height:1.25}.input-wrap:focus-within{outline:3px solid #b3d5f6;outline-offset:1px}.input-wrap .suffix{padding:10px 11px;color:var(--muted);font-size:.88rem;font-weight:650;background:#f2f6fa;border-left:1px solid #d1dee8}.check-btn,.reset-btn{background:var(--blue);color:white;padding:10px 14px;border:0;border-radius:9px;font-size:.88rem;line-height:1.25;font-weight:700}.check-btn:hover{background:var(--blue-dark)}.reset-btn{background:white;border:1px solid #c1d3e1;color:var(--blue-dark)}.reset-btn:hover{background:var(--sky)}.solution{font-size:.85rem;color:var(--muted);border-top:1px solid #e3eaf0;padding-top:8px}.solution summary{font-weight:650;cursor:pointer;color:var(--blue-dark)}.solution div{padding:10px 9px;margin-top:8px;border-radius:7px;background:#edf6f3;color:#075d55;line-height:1.55}.practice-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;padding:12px 16px;background:white;border:1px solid var(--line);border-radius:12px}.toolbar-count{font-size:.92rem;font-weight:680;color:var(--navy)}.toolbar-actions{display:flex;gap:7px;flex-wrap:wrap}.challenge{border-left:4px solid #d2a34c;background:#fffaf0}.challenge .question-header{grid-template-columns:1fr}.challenge h3{margin-bottom:13px;line-height:1.5}.challenge .response{max-width:340px}.challenge .solution{margin-top:12px}.related{display:grid;grid-template-columns:1fr 1fr;gap:14px}.related .card{padding:18px}.related h3{margin-top:5px;line-height:1.35}.related p{margin-top:6px}.related .cat{font-size:.79rem;color:var(--blue-dark);font-weight:740;text-transform:uppercase;letter-spacing:.04em}.related a{display:inline-block;margin-top:9px;font-weight:650;font-size:.9rem}.integration-note{margin-top:13px;font-size:.82rem;color:var(--muted)}footer{margin-top:35px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.noscript{padding:12px;border:1px solid #edcd96;background:var(--amber-soft);border-radius:10px;margin:12px 0}
+@media(max-width:950px){.layout{grid-template-columns:180px minmax(0,1fr);gap:19px;padding:25px}.top-inner{padding:17px 25px}.side-card{padding:15px 9px}.hero{padding:23px;grid-template-columns:1fr 145px;gap:13px}.quick-grid{grid-template-columns:1fr}.quiz-title{min-height:auto}.options{grid-template-columns:repeat(2,minmax(0,1fr))}.examples{gap:10px}.practice-grid{grid-template-columns:1fr}.related{gap:10px}}
+@media(max-width:680px){.layout{display:block;padding:20px 16px 40px}.top-inner{padding:15px 16px}.top-label{font-size:.73rem}.sidebar{position:static;margin-bottom:16px}.side-card{padding:12px 13px}.side-title{padding:0 3px 5px}.side-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}.side-links a{padding:6px;font-size:.77rem}.progress-panel{padding:7px 3px 0;margin-top:8px}.hero{grid-template-columns:1fr;padding:22px;gap:17px}.hero-equivalence{display:flex;align-items:baseline;justify-content:center;flex-wrap:wrap;gap:9px;padding:12px}.hero-equivalence .equal{margin:0}.hero-equivalence .sub{display:none}.hero-equivalence .big{font-size:1.22rem}.breadcrumbs{font-size:.75rem;gap:5px;margin-bottom:12px}.examples,.related{grid-template-columns:1fr}.section-heading{display:block}.section-heading p{margin-top:4px}.card{padding:17px}.example{padding:0}.diagram{gap:7px;padding:12px 9px}.unit-box{padding:12px 3px}.arrows{gap:7px}.arrow span{font-size:.85rem;padding:0 4px}.unit-box .label{font-size:.74rem}.video-slot{min-height:165px;padding:18px}.practice-grid{grid-template-columns:1fr}section{margin-top:25px}.challenge{padding:15px}.hero h1{font-size:2rem}}
+@media print{body{background:white;font-size:10pt}.sidebar,.top-label,.check-btn,.reset-btn,.feedback,.integration-note{display:none!important}.layout{display:block;padding:0;max-width:none}.topbar,.hero{background:white;color:#000;border:1px solid #aaa}.brand,.brand span,.hero p,.hero-equivalence,.hero-equivalence .equal,.hero-equivalence .sub{color:black}.hero-equivalence{background:white;border-color:#aaa}.hero{padding:15px;grid-template-columns:1fr 135px}.card,.question,.example,.quiz-card,.related .card{box-shadow:none;break-inside:avoid}.practice-grid,.examples{grid-template-columns:1fr 1fr}.quick-grid{grid-template-columns:1fr 1fr 1fr}.input-wrap input{padding:4px}.video-slot{min-height:85px}.video-icon{display:none}section{margin-top:16px}.top-inner{padding:10px}.solution{display:none}.tip,.warning{margin-top:8px}h2{font-size:1.3rem}}
+</style>
+</head>
+<body id="top">
+<header class="topbar"><div class="top-inner"><a href="../../index.html" class="brand" style="color:white;text-decoration:none" aria-label="njacksonmaths homepage">njackson<span>maths</span></a><div class="top-label"><a href="../../index.html#area-geometry-and-measures--measures-and-units" style="color:#d1e0ec;text-decoration:none">Browse curriculum</a></div></div></header>
+<div class="layout">
+<aside class="sidebar" aria-label="Skill navigation">
+ <div class="side-card">
+  <div class="side-title">On this page</div>
+  <nav class="side-links">
+   <a href="#video" class="active">Instructional video</a><a href="#knowledge">Key knowledge</a><a href="#examples">Worked examples</a><a href="#check">Quick check</a><a href="#practice">Independent practice</a><a href="#challenge">Thinking hard</a><a href="#related">Related skills</a>
+  </nav>
+  <div class="progress-panel"><div class="progress-label"><span>Practice progress</span><span id="side-count">0/12</span></div><div class="meter" role="progressbar" aria-label="Independent practice questions correctly completed" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0"><span id="progress-bar"></span></div><p class="under small">Correct answers</p></div>
+ </div>
+</aside>
+<main>
+<div class="breadcrumbs" aria-label="Curriculum hierarchy">Geometry and Measures <span class="sep">›</span> Measures and Units <span class="sep">›</span> Converting Length, Mass and Capacity <span class="sep">›</span> <strong>Converting Capacity Units</strong></div>
+<div class="hero"><div><h1>Converting Capacity Units</h1><p>Learn to convert between litres (L) and millilitres (ml), including measurements written as decimals or in mixed units.</p></div><div class="hero-equivalence" aria-label="One litre equals one thousand millilitres"><span class="big">1 L</span><span class="equal">=</span><span class="big">1,000 ml</span><span class="sub">The key conversion</span></div></div>
+<section id="video">
+ <div class="section-heading"><h2>Instructional video</h2></div>
+ <div class="card">
+  <div class="video-slot"><div><div class="video-icon" aria-hidden="true">▷</div><h3>Video to be added here</h3><p class="under">Converting between litres and millilitres</p></div></div>
+  <details class="video-brief" open><summary>Planned video content · approximately 4–5 minutes</summary>
+  <ul><li><strong>Introduce capacity:</strong> show a 1-litre container and explain that it holds 1,000 ml; use a graduated jug or a labelled bar with ten equal 100 ml sections.</li><li><strong>Model the conversion:</strong> litres to millilitres (× 1,000), then millilitres to litres (÷ 1,000). Explicitly link the direction to the size of the unit.</li><li><strong>Work through examples:</strong> 2.6 L = 2,600 ml; 450 ml = 0.45 L; 1 L 75 ml = 1,075 ml.</li><li><strong>Address misconceptions:</strong> 0.08 L = 80 ml, not 8 ml; do not multiply and divide in the wrong direction or drop place-value zeros.</li><li><strong>Pause and try:</strong> invite the learner to convert 720 ml to litres, then reveal 0.72 L with working.</li></ul>
+  <p class="under">Production note: replace the placeholder with the embedded teaching video and add captions or a transcript when it is available.</p></details>
+ </div>
+</section>
+<section id="knowledge">
+ <div class="section-heading"><h2>Key knowledge</h2></div>
+ <div class="card">
+  <div class="recap" id="prerequisite"><strong>Before you start</strong><p>You should know how to multiply and divide whole numbers and decimals by 1,000. In the metric system, the prefix <em>milli-</em> means one thousandth.</p></div>
+  <p style="margin-top:17px">Capacity is the amount a container can hold. A litre is a larger unit than a millilitre. There are <strong>1,000 millilitres in 1 litre</strong>.</p>
+  <div class="diagram" role="img" aria-label="Litres to millilitres: multiply by one thousand. Millilitres to litres: divide by one thousand.">
+   <div class="unit-box"><div class="unit">L</div><span class="label">litres</span></div>
+   <div class="arrows"><div class="arrow right"><span>× 1,000 →</span></div><div class="arrow left"><span>← ÷ 1,000</span></div></div>
+   <div class="unit-box"><div class="unit">ml</div><span class="label">millilitres</span></div>
+  </div>
+  <p><strong>To convert L to ml:</strong> multiply by 1,000.</p><p><strong>To convert ml to L:</strong> divide by 1,000.</p>
+  <div class="bar-visual" role="img" aria-label="One litre made up of ten equal sections of one hundred millilitres each, making one thousand millilitres in total."><div class="bar-label"><span>0 ml</span><span>1,000 ml (1 L)</span></div><div class="litre-bar" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="caption">10 equal sections of 100 ml each</div></div>
+  <div class="tip"><strong>Make sense of your answer.</strong><p>When you convert to the smaller unit (ml), the number gets larger. When you convert to the larger unit (L), the number gets smaller. The actual amount has not changed.</p></div>
+  <div class="warning"><strong>Common mistake:</strong> 0.4 L is not 40 ml. <span class="math">0.4 × 1,000 = 400 ml.</span> Always use the conversion factor of 1,000.</div>
+ </div>
+</section>
+<section id="examples">
+ <div class="section-heading"><h2>Worked examples</h2><p>Follow the method, then try it yourself.</p></div>
+ <div class="examples">
+  <article class="card example"><div class="ex-heading">Example 1 · Litres to millilitres</div><div class="ex-body"><p class="prompt">Convert 3.6 L to ml.</p><ol class="steps"><li>Convert from a larger unit to a smaller unit. Multiply by 1,000.</li><li><span class="math">3.6 × 1,000 = 3,600</span></li></ol><div class="answer-line">3.6 L = 3,600 ml</div></div></article>
+  <article class="card example"><div class="ex-heading">Example 2 · Millilitres to litres</div><div class="ex-body"><p class="prompt">Convert 475 ml to L.</p><ol class="steps"><li>Convert from a smaller unit to a larger unit. Divide by 1,000.</li><li><span class="math">475 ÷ 1,000 = 0.475</span></li></ol><div class="answer-line">475 ml = 0.475 L</div></div></article>
+  <article class="card example"><div class="ex-heading">Example 3 · Mixed units</div><div class="ex-body"><p class="prompt">Convert 2 L 75 ml to ml.</p><ol class="steps"><li><span class="math">2 × 1,000 = 2,000 ml</span></li><li>Add the remaining 75 ml.<br><span class="math">2,000 + 75 = 2,075</span></li></ol><div class="answer-line">2 L 75 ml = 2,075 ml</div><p class="under">The 75 ml is already in the required unit.</p></div></article>
+  <article class="card example"><div class="ex-heading">Example 4 · Applying conversions</div><div class="ex-body"><p class="prompt">Six bottles hold 250 ml each. How many litres do they hold altogether?</p><ol class="steps"><li>Find the total: <span class="math">6 × 250 = 1,500 ml</span>.</li><li>Convert to litres: <span class="math">1,500 ÷ 1,000 = 1.5</span>.</li></ol><div class="answer-line">1.5 L</div></div></article>
+ </div>
+</section>
+<section id="check">
+ <div class="section-heading"><h2>Check your understanding</h2><p>Choose one answer for each question.</p></div>
+ <div class="quick-grid" id="quick-grid">
+  <article class="card quiz-card"><p class="quiz-title">1. Convert 0.7 L to ml.</p><div class="options" data-quiz="0"><button class="opt" type="button" data-index="0">7 ml</button><button class="opt" type="button" data-index="1">70 ml</button><button class="opt" type="button" data-index="2">700 ml</button><button class="opt" type="button" data-index="3">7,000 ml</button></div><p class="feedback" aria-live="polite"></p></article>
+  <article class="card quiz-card"><p class="quiz-title">2. Convert 65 ml to L.</p><div class="options" data-quiz="1"><button class="opt" type="button" data-index="0">0.065 L</button><button class="opt" type="button" data-index="1">0.65 L</button><button class="opt" type="button" data-index="2">6.5 L</button><button class="opt" type="button" data-index="3">65,000 L</button></div><p class="feedback" aria-live="polite"></p></article>
+  <article class="card quiz-card"><p class="quiz-title">3. Convert 1 L 30 ml to ml.</p><div class="options" data-quiz="2"><button class="opt" type="button" data-index="0">130 ml</button><button class="opt" type="button" data-index="1">1,300 ml</button><button class="opt" type="button" data-index="2">1,030 ml</button><button class="opt" type="button" data-index="3">31,000 ml</button></div><p class="feedback" aria-live="polite"></p></article>
+ </div>
+</section>
+<section id="practice">
+ <div class="section-heading"><h2>Independent practice</h2><p>12 questions · increasing challenge</p></div>
+ <p class="under" style="margin-bottom:12px">Try each question before checking your answer. You can reveal the worked solution if you get stuck. Enter the number only; the required unit is provided.</p>
+ <div class="practice-toolbar"><span class="toolbar-count" id="main-count" aria-live="polite">0 of 12 correct</span><div class="toolbar-actions"><button class="reset-btn" id="toggle-solutions" type="button">Show all solutions</button><button class="reset-btn" id="reset" type="button">Reset practice</button></div></div>
+ <noscript><div class="noscript">Interactive answer checking requires JavaScript. You can still use the questions and reveal each worked solution.</div></noscript>
+ <div id="practice-list" class="practice-list">
+<div class="practice-group"><h3 class="group-name">Fluency<span class="line" aria-hidden="true"></span></h3><div class="practice-grid">
+<article class="card question" data-answer="5000" data-q="1"><div class="question-header"><span class="qnum">1</span><p class="qtext" id="q-1">Convert 5 L to ml.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 1 answer in ml" aria-describedby="q-1"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>5 × 1,000 = 5,000 ml.</div></details></article>
+<article class="card question" data-answer="7" data-q="2"><div class="question-header"><span class="qnum">2</span><p class="qtext" id="q-2">Convert 7,000 ml to L.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 2 answer in L" aria-describedby="q-2"><span class="suffix">L</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>7,000 ÷ 1,000 = 7 L.</div></details></article>
+<article class="card question" data-answer="2400" data-q="3"><div class="question-header"><span class="qnum">3</span><p class="qtext" id="q-3">Convert 2.4 L to ml.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 3 answer in ml" aria-describedby="q-3"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>2.4 × 1,000 = 2,400 ml.</div></details></article>
+<article class="card question" data-answer="0.65" data-q="4"><div class="question-header"><span class="qnum">4</span><p class="qtext" id="q-4">Convert 650 ml to L.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 4 answer in L" aria-describedby="q-4"><span class="suffix">L</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>650 ÷ 1,000 = 0.65 L.</div></details></article>
+</div></div>
+<div class="practice-group"><h3 class="group-name">Decimals and mixed units<span class="line" aria-hidden="true"></span></h3><div class="practice-grid">
+<article class="card question" data-answer="80" data-q="5"><div class="question-header"><span class="qnum">5</span><p class="qtext" id="q-5">Convert 0.08 L to ml.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 5 answer in ml" aria-describedby="q-5"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>0.08 × 1,000 = 80 ml.</div></details></article>
+<article class="card question" data-answer="3.75" data-q="6"><div class="question-header"><span class="qnum">6</span><p class="qtext" id="q-6">Convert 3,750 ml to L.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 6 answer in L" aria-describedby="q-6"><span class="suffix">L</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>3,750 ÷ 1,000 = 3.75 L.</div></details></article>
+<article class="card question" data-answer="1250" data-q="7"><div class="question-header"><span class="qnum">7</span><p class="qtext" id="q-7">Convert 1 L 250 ml to ml.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 7 answer in ml" aria-describedby="q-7"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>1 × 1,000 = 1,000 ml; 1,000 + 250 = 1,250 ml.</div></details></article>
+<article class="card question" data-answer="2.035" data-q="8"><div class="question-header"><span class="qnum">8</span><p class="qtext" id="q-8">Convert 2 L 35 ml to L.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 8 answer in L" aria-describedby="q-8"><span class="suffix">L</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>35 ÷ 1,000 = 0.035 L; 2 + 0.035 = 2.035 L.</div></details></article>
+</div></div>
+<div class="practice-group"><h3 class="group-name">Reasoning and application<span class="line" aria-hidden="true"></span></h3><div class="practice-grid">
+<article class="card question" data-answer="6" data-q="9"><div class="question-header"><span class="qnum">9</span><p class="qtext" id="q-9">Convert 0.006 L to ml.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 9 answer in ml" aria-describedby="q-9"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>0.006 × 1,000 = 6 ml.</div></details></article>
+<article class="card question" data-answer="1.25" data-q="10"><div class="question-header"><span class="qnum">10</span><p class="qtext" id="q-10">A bottle contains 1,250 ml. Write its capacity in litres.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 10 answer in L" aria-describedby="q-10"><span class="suffix">L</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>1,250 ÷ 1,000 = 1.25 L.</div></details></article>
+<article class="card question" data-answer="2.25" data-q="11"><div class="question-header"><span class="qnum">11</span><p class="qtext" id="q-11">Three bottles each contain 750 ml. Find the total amount in litres.</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 11 answer in L" aria-describedby="q-11"><span class="suffix">L</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>3 × 750 = 2,250 ml; 2,250 ÷ 1,000 = 2.25 L.</div></details></article>
+<article class="card question" data-answer="1650" data-q="12"><div class="question-header"><span class="qnum">12</span><p class="qtext" id="q-12">A jug holds 2.5 L of water. 850 ml is poured out. How many millilitres remain?</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question 12 answer in ml" aria-describedby="q-12"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>2.5 × 1,000 = 2,500 ml; 2,500 − 850 = 1,650 ml.</div></details></article>
+</div></div>
+ </div>
+</section>
+<section id="challenge">
+ <div class="section-heading"><h2>Thinking hard</h2></div>
+ <article class="card challenge question" data-answer="750" data-q="challenge">
+  <h3>A jug contains 3.2 L of water. Four identical bottles are filled from it. When all four are full, 200 ml of water is left in the jug. What is the capacity of each bottle in millilitres?</h3>
+  <form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Capacity of each bottle in millilitres"><span class="suffix">ml</span></label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p>
+  <details class="solution"><summary>Worked solution</summary><div>Convert to millilitres: 3.2 × 1,000 = 3,200 ml.<br>Find the amount used: 3,200 − 200 = 3,000 ml.<br>Share equally between 4 bottles: 3,000 ÷ 4 = <strong>750 ml</strong>.<br>Check: 4 × 750 + 200 = 3,200 ml = 3.2 L.</div></details>
+ </article>
+</section>
+<section id="related">
+ <div class="section-heading"><h2>Related skills</h2></div>
+ <div class="related">
+  <div class="card"><div class="cat">Prerequisite</div><h3>Multiplying and Dividing by Powers of Ten</h3><p class="under">Practise multiplying and dividing by 1,000 to move between units confidently.</p><a href="#prerequisite">Review prerequisite knowledge</a></div>
+  <div class="card"><div class="cat">Next skill</div><h3>Comparing Measurements in Different Units</h3><p class="under">First convert both measurements to the same unit. For example, 1.2 L = 1,200 ml, so 1.2 L is greater than 950 ml.</p></div>
+ </div>
+ <p class="integration-note">Curriculum integration: link the prerequisite and next-skill titles to their corresponding njacksonmaths pages when those pages are available. Other related skills in this group: Converting Length Units and Converting Mass Units.</p>
+</section>
+<footer><span>njacksonmaths · Measures and Units</span><a href="#top">Back to top ↑</a></footer>
+</main>
+</div>
+<script>
+'use strict';
+const quiz = [
+ {correct:2, feedback:['Multiply by 1,000, not 10. Try again.','Multiply by 1,000, not 100. Try again.','Correct: 0.7 × 1,000 = 700 ml.','You multiplied by 10,000. Try multiplying by 1,000.']},
+ {correct:0, feedback:['Correct: 65 ÷ 1,000 = 0.065 L.','You divided by 100. Divide by 1,000 instead.','You divided by 10. Divide by 1,000 instead.','Litres are larger than millilitres: divide rather than multiply.']},
+ {correct:2, feedback:['1 L equals 1,000 ml, not 100 ml.','30 ml is not 300 ml. Add 30 to 1,000.','Correct: 1,000 + 30 = 1,030 ml.','Convert the litre first, then add 30 ml: do not multiply both by 1,000.']}
+];
+for (const group of document.querySelectorAll('.options')) {
+ const model=quiz[Number(group.dataset.quiz)];
+ for (const opt of group.querySelectorAll('button')) {
+  opt.setAttribute('aria-pressed','false');
+  opt.addEventListener('click',()=>{
+   for (const other of group.querySelectorAll('button')) {other.classList.remove('correct','wrong');other.setAttribute('aria-pressed','false');}
+   const idx=Number(opt.dataset.index),good=idx===model.correct;
+   opt.classList.add(good?'correct':'wrong');opt.setAttribute('aria-pressed','true');
+   const out=group.parentElement.querySelector('.feedback');
+   out.textContent=model.feedback[idx];out.className='feedback '+(good?'correct-text':'wrong-text');
+  });
+ }
+}
+const practice=[...document.querySelectorAll('#practice .question')];
+const all=[...document.querySelectorAll('.question')];
+const count=new Set();
+function updateProgress(){
+ const n=count.size;
+ document.getElementById('side-count').textContent=n+'/12';
+ document.getElementById('main-count').textContent=n+' of 12 correct'+(n===12?' — excellent work!':'');
+ document.getElementById('progress-bar').style.width=(n/12*100)+'%';
+ document.querySelector('.meter').setAttribute('aria-valuenow',String(n));
+}
+function parseAnswer(input){
+ let str=input.trim().replace(/[\s,]/g,'');
+ if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)$/.test(str))return NaN;
+ return Number(str);
+}
+for(const card of all){
+ const form=card.querySelector('form'),input=card.querySelector('input'),output=card.querySelector('.feedback');
+ const id=card.dataset.q,isPractice=id!=='challenge';
+ input.addEventListener('input',()=>{
+  if(isPractice&&count.delete(id))updateProgress();
+  output.textContent='';output.className='feedback';
+  input.removeAttribute('aria-invalid');
+ });
+ form.addEventListener('submit',e=>{
+  e.preventDefault();const value=parseAnswer(input.value),expected=Number(card.dataset.answer);
+  if(!Number.isFinite(value)){
+   output.textContent='Enter a number only (the unit is already shown).';output.className='feedback wrong-text';input.setAttribute('aria-invalid','true');return;
+  }
+  const good=Math.abs(value-expected)<1e-8;
+  if(good){
+   output.textContent='Correct!';output.className='feedback correct-text';input.removeAttribute('aria-invalid');if(isPractice)count.add(id);
+  }else{
+   output.textContent='Not quite. Check the units and your calculation, then try again.';output.className='feedback wrong-text';input.setAttribute('aria-invalid','true');if(isPractice)count.delete(id);
+  }
+  updateProgress();
+ });
+}
+let toggle=document.getElementById('toggle-solutions');
+const solutions=practice.map(c=>c.querySelector('details'));
+function updateToggle(){toggle.textContent=solutions.every(d=>d.open)?'Hide all solutions':'Show all solutions';}
+solutions.forEach(d=>d.addEventListener('toggle',updateToggle));
+toggle.addEventListener('click',()=>{const shouldOpen=!solutions.every(d=>d.open);solutions.forEach(d=>d.open=shouldOpen);updateToggle();});
+document.getElementById('reset').addEventListener('click',()=>{
+ for(const card of practice){card.querySelector('form').reset();card.querySelector('input').removeAttribute('aria-invalid');const out=card.querySelector('.feedback');out.textContent='';out.className='feedback';card.querySelector('details').open=false;}
+ count.clear();updateToggle();updateProgress();
+});
+if('IntersectionObserver' in window){
+ const links=[...document.querySelectorAll('.side-links a')];
+ const obs=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){for(const a of links)a.classList.toggle('active',a.hash==='#'+e.target.id);}}},{rootMargin:'-8% 0px -75% 0px',threshold:0});
+ document.querySelectorAll('main section').forEach(s=>obs.observe(s));
+}
+</script>
+</body>
+</html>
