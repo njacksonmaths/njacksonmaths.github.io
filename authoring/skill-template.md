@@ -60,4 +60,4 @@ related:
     description: "Recall how to multiply and divide by 1,000."
 ---
 
-See graphical-answer-guide.md for drawing and marking diagrams. See answer-type-guide.md for supported response types, algebraic forms, multipart fields, misconception feedback and diagram inputs. Replace this Markdown body with a full explanation, mathematical representations, and common misconceptions. Replace all example questions and ensure the answers and feedback match the new skill.
+See advanced-graphical-guide.md for v4 controls and graphical-answer-guide.md for drawing and marking diagrams. See answer-type-guide.md for supported response types, algebraic forms, multipart fields, misconception feedback and diagram inputs. Replace this Markdown body with a full explanation, mathematical representations, and common misconceptions. Replace all example questions and ensure the answers and feedback match the new skill.

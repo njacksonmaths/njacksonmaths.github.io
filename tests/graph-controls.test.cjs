@@ -132,4 +132,56 @@ function centralTickAssertions(can,x,y,px,py){
  click(can,px(-2),py(1));click(can,px(3),py(-2));f.fire('submit');assert(out.className.includes('status-correct'),'original point plotting still marks correctly');
  pass++;
 }
+// Advanced components: validate models, per-question reset, and event handlers.
+const advanced=require('./advanced-graph-examples.json'),findAdvanced=t=>advanced.find(s=>s.answer_type===t);
+for(const spec of advanced){
+ const c=G.create(spec,'Advanced',()=>{});c.setResponse(spec.model_answer||spec.answer);assert.equal(E.check(c.read(),spec).status,'correct',spec.prompt);
+ const model=G.model(spec);assert(model.classList.contains('graph-model'));assert(model.querySelectorAll('input').every(f=>f.disabled));
+ c.reset();assert.notEqual(E.check(c.read(),spec).status,'correct',spec.prompt);pass++;
+}
+{
+ const s=findAdvanced('axis_setup'),c=G.create(s,'Axes',()=>{}),groups=c.node.querySelectorAll('fieldset');
+ ['x','y'].forEach((n,i)=>{const group=groups[i],select=group.querySelector('select'),f=group.querySelectorAll('input');select.value=s.answer[n].label;select.fire('change');['min','max','tick'].forEach((k,j)=>setField(f[j],s.answer[n][k]))});
+ assert.equal(E.check(c.read(),s).status,'correct');assert(c.node.querySelector('canvas').ops.some(o=>o[0]==='fillText'&&o[1]===s.answer.x.label));pass++;
+}
+{
+ const s=findAdvanced('best_fit_line'),c=G.create(s,'Best fit',()=>{}),can=c.node.querySelector('canvas');
+ for(const p of [[1,22],[8,81]])click(can,...graphPx(can,...p,s.graph.x,s.graph.y));assert.equal(E.check(c.read(),s).status,'correct');assert(c.read().length===2);pass++;
+}
+{
+ const s=findAdvanced('comparative_bar_chart'),c=G.create(s,'Comparative',()=>{}),can=c.node.querySelector('canvas');
+ for(let i=0;i<s.answer.length;i++)for(let j=0;j<s.series.length;j++)click(can,...graphPx(can,i+.1+.8*(j+.5)/s.series.length,s.answer[i][j],s.graph.x,s.graph.y));
+ assert.equal(E.check(c.read(),s).status,'correct');pass++;
+}
+{
+ const s=findAdvanced('stacked_bar_chart'),c=G.create(s,'Stacked',()=>{}),can=c.node.querySelector('canvas'),select=c.node.querySelector('select');
+ for(let j=0;j<s.series.length;j++){select.value=String(j);for(let i=0;i<s.answer.length;i++)click(can,...graphPx(can,i+.5,s.answer[i].slice(0,j+1).reduce((a,b)=>a+b,0),s.graph.x,s.graph.y))}
+ assert.equal(E.check(c.read(),s).status,'correct');pass++;
+}
+{
+ const s=findAdvanced('back_to_back_stem_leaf'),c=G.create(s,'Stems',()=>{}),f=c.node.querySelectorAll('input');s.answer.flat().forEach((r,i)=>setField(f[i],r.join(' ')));assert.equal(E.check(c.read(),s).status,'correct');pass++;
+}
+{
+ const s=advanced.find(s=>s.breaks),c=G.create(s,'Reciprocal',()=>{}),can=c.node.querySelector('canvas');
+ for(const p of s.answer)click(can,...graphPx(can,...p,s.graph.x,s.graph.y));
+ assert.equal(E.check(c.read(),s).status,'correct');
+ const last=can.ops.slice(can.ops.map(o=>o[0]).lastIndexOf('fillRect'));
+ assert.equal(last.filter(o=>o[0]==='bezierCurveTo').length,s.answer.length-2);
+ click(can,...graphPx(can,0,0,s.graph.x,s.graph.y));assert.equal(c.read().length,s.answer.length,'undefined point is rejected');pass++;
+}
+{
+ const s=findAdvanced('transformation'),c=G.create(s,'Transformation',()=>{}),can=c.node.querySelector('canvas'),g=G.geometryLayout(can.width,can.height,s.graph.x,s.graph.y);assert.equal(g.px(1)-g.px(0),g.py(0)-g.py(1));
+ for(const p of s.answer)click(can,g.px(p[0]),g.py(p[1]));assert.equal(E.check(c.read(),s).status,'correct');pass++;
+}
+{
+ const s=findAdvanced('construction'),c=G.create(s,'Compass',()=>{}),can=c.node.querySelector('canvas'),select=c.node.querySelector('select'),g=G.geometryLayout(can.width,can.height,s.graph.x,s.graph.y);
+ for(const o of s.model_answer){select.value=o.kind;select.fire('change');for(const p of [o.a,o.b])click(can,g.px(p[0]),g.py(p[1]))}
+ assert.equal(E.check(c.read(),s).status,'correct');assert(c.read().some(o=>o.kind==='circle'));pass++;
+}
+
+{
+ const s=advanced.find(s=>s.answer_type==='axis_setup'&&s.answer.points),c=G.create(s,'Axes and plotting',()=>{}),can=c.node.querySelector('canvas'),a=JSON.parse(JSON.stringify(s.answer));a.points=[];c.setResponse(a);
+ for(const p of s.answer.points)click(can,...graphPx(can,...p,s.answer.x,s.answer.y));
+ assert.deepEqual(c.read().points,s.answer.points);assert.equal(E.check(c.read(),s).status,'correct');pass++;
+}
 console.log(pass+' graphical UI control, model, axis-placement and integration scenarios passed in a DOM/canvas test double.');

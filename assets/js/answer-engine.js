@@ -466,6 +466,139 @@ function stemLeafCheck(input,spec){
  if(a.every((r,i)=>same([...r].sort(),b[i])))return form('All leaves are correct. Put the leaves in ascending order within each row.');
  return result(good?'partial':'incorrect',good+' of '+b.length+' rows correct. Include repeated values and order the leaves.');
 }
+// Advanced graphical marking. Student canvas interactions provide mathematical values,
+// not image pixels. Tolerances are author-configured in mathematical units.
+const advancedNum=x=>x!==null&&x!==undefined&&String(x).trim()!==''&&Number.isFinite(Number(x))?Number(x):NaN;
+const advancedPoint=p=>Array.isArray(p)&&p.length===2&&p.every(v=>Number.isFinite(advancedNum(v)))?p.map(advancedNum):null;
+const dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+const vsub=(p,q)=>[p[0]-q[0],p[1]-q[1]];
+const cross=(a,b)=>a[0]*b[1]-a[1]*b[0];
+const dotProduct=(a,b)=>a[0]*b[0]+a[1]*b[1];
+const closePoint=(p,q,t)=>dist(p,q)<=t+1e-9;
+const numericClose=(p,q,t)=>Math.abs(p-q)<=t+1e-9;
+const toleranceFor=(spec,fallback=0)=>{const v=advancedNum(spec.tolerance??fallback);if(!Number.isFinite(v)||v<0)fail('Invalid tolerance.','unable');return v};
+const feedbackCount=(good,total,noun)=>good===total?ok():result(good?'partial':'incorrect',good+' of '+total+' '+noun+' correct. Check the remaining entries.');
+function axisSetupCheck(input,spec){
+ if(!input||typeof input!=='object')return result('invalid','Choose and label both axes first.');
+ const normalizeLabel=v=>String(v??'').toLowerCase().trim().replace(/\s+/g,' ').replace(/\s*([()])\s*/g,'$1');
+ let good=0,any=false;const details=[];
+ for(const name of ['x','y']){
+  const ref=spec.answer?.[name],rule=spec.axis_rules?.[name]||{},a=input[name]||{};
+  if(!ref)return unable('Each axis needs an authored model.');
+  if(Object.values(a).some(v=>String(v??'').trim()))any=true;
+  const labels=rule.labels||[ref.label];
+  if(labels.map(normalizeLabel).includes(normalizeLabel(a.label)))good++;else details.push(name+'-axis label');
+  const min=advancedNum(a.min),max=advancedNum(a.max),tick=advancedNum(a.tick);
+  const vals=rule.values||[ref.min,ref.max],lo=Math.min(...vals),hi=Math.max(...vals),width=max-min,intervals=width/tick;
+  const valid=Number.isFinite(min)&&Number.isFinite(max)&&Number.isFinite(tick)&&tick>0&&max>min;
+  const cover=valid&&min<=lo+1e-8&&max>=hi-1e-8&&(!rule.start_at_zero||numericClose(min,0,1e-8));
+  if(cover)good++;else details.push(name+'-axis range');
+  const count=intervals>=Number(rule.min_intervals??3)-1e-8&&intervals<=Number(rule.max_intervals??15)+1e-8;
+  const nice=!rule.allowed_ticks||rule.allowed_ticks.some(v=>numericClose(tick,Number(v),1e-8));
+  const util=(hi-lo)/width;
+  if(valid&&numericClose(intervals,Math.round(intervals),1e-8)&&count&&nice&&util>=Number(rule.min_utilisation??.5)-1e-8)good++;else details.push(name+'-axis scale');
+ }
+ if(!any)return result('invalid','Choose axis labels and enter their scales.');
+ const axisResult=good===6?ok():result(good?'partial':'incorrect',good+' of 6 axis requirements correct. Review '+details.join(', ')+'.');
+ if(!Array.isArray(spec.answer.points))return axisResult;
+ const points=chartPointsCheck(input.points||[],{...spec,answer_type:spec.plot_kind==='line_graph'?'line_graph':'scatter_plot',answer:spec.answer.points});
+ if(axisResult.status==='correct'&&points.status==='correct')return ok();
+ return result(good>0||points.status==='correct'||points.status==='partial'?'partial':'incorrect',(good===6?'Axes correct. ':axisResult.message+' ')+points.message);
+}
+function bestFitCheck(input,spec){
+ const p=Array.isArray(input)?input.map(advancedPoint):[],ref=Array.isArray(spec.answer)?spec.answer.map(advancedPoint):[];
+ if(ref.length!==2||ref.some(x=>!x)||numericClose(ref[0][0],ref[1][0],1e-10))return unable('The reference line needs two different x-values.');
+ if(p.length!==2||p.some(x=>!x)||dist(p[0],p[1])<1e-9)return result('invalid','Select two distinct points to draw the line.');
+ const dx=p[1][0]-p[0][0];if(Math.abs(dx)<1e-9)return wrong();
+ const m=(p[1][1]-p[0][1])/dx,b=p[0][1]-m*p[0][0];
+ const mr=(ref[1][1]-ref[0][1])/(ref[1][0]-ref[0][0]),br=ref[0][1]-mr*ref[0][0];
+ const anchors=spec.fit_anchors||ref.map(a=>a[0]),tol=toleranceFor(spec,1),span=Number(spec.minimum_span??0);
+ if(!Array.isArray(anchors)||anchors.length!==2||anchors.some(x=>!Number.isFinite(advancedNum(x)))||anchors[0]===anchors[1]||!Number.isFinite(span)||span<0)return unable('Invalid line-of-best-fit marking criteria.');
+ if(Math.abs(dx)+1e-9<span)return result('invalid','Choose two points farther apart along your line.');
+ const good=anchors.filter(x=>numericClose(m*x+b,mr*x+br,tol)).length;
+ return good===2?ok():result(good?'partial':'incorrect',good?'The line fits one end of the data well. Adjust its gradient or position.':'Aim for a line that follows the trend through the middle of the data.');
+}
+function multiSeriesCheck(input,spec){
+ const expected=spec.answer;if(!Array.isArray(expected)||!expected.length||!Array.isArray(spec.series)||!spec.series.length||expected.some(r=>!Array.isArray(r)||r.length!==spec.series.length||r.some(v=>!Number.isFinite(advancedNum(v))||Number(v)<0)))return unable('Invalid multi-series reference values.');
+ if(!Array.isArray(input)||input.length!==expected.length||input.some((r,i)=>!Array.isArray(r)||r.length!==expected[i].length))return result('invalid','Complete the chart values.');
+ const t=toleranceFor(spec),flat=input.flat();if(flat.every(v=>v===null||v===undefined||String(v).trim()===''))return result('invalid','Draw or enter at least one bar.');
+ if(flat.some(v=>v!==null&&v!==undefined&&String(v).trim()!==''&&(!Number.isFinite(advancedNum(v))||Number(v)<0)))return result('invalid','Use non-negative numerical bar values.');
+ const good=expected.reduce((sum,row,i)=>sum+row.filter((v,j)=>numericClose(advancedNum(input[i][j]),Number(v),t)).length,0);
+ return feedbackCount(good,expected.length*spec.series.length,'series values');
+}
+function backToBackCheck(input,spec){
+ const a=input,b=spec.answer;if(!Array.isArray(a)||!Array.isArray(b)||!b.length||a.length!==b.length||b.some(r=>!Array.isArray(r)||r.length!==2)||a.some(r=>!Array.isArray(r)||r.length!==2))return result('invalid','Complete both sides of the stem-and-leaf diagram.');
+ const leaves=v=>Array.isArray(v)?v.map(String):String(v??'').trim()?String(v).trim().split(/[\s,]+/):[];
+ const actual=a.map(r=>r.map(leaves)),expected=b.map(r=>r.map(leaves));
+ if(actual.flat(2).some(v=>!/^\d$/.test(v)))return result('invalid','Use single-digit leaves separated by spaces.');
+ if(expected.flat(2).some(v=>!/^\d$/.test(v)))return unable('Invalid reference leaves.');
+ if(actual.flat(2).length===0&&expected.flat(2).length)return result('invalid','Enter the leaves first.');
+ const same=(x,y)=>x.join(' ')===y.join(' ');let good=0,unordered=0;
+ for(let i=0;i<b.length;i++)for(let j=0;j<2;j++){const ar=actual[i][j],br=expected[i][j];if(same(ar,br))good++;if(same([...ar].sort(),[...br].sort()))unordered++}
+ if(good===2*b.length)return ok();if(unordered===2*b.length)return form('The leaves are correct. Put the left leaves in descending order and right leaves in ascending order, so the smallest are nearest the stem.');
+ return feedbackCount(good,2*b.length,'sides of rows');
+}
+function polygonCheck(input,spec){
+ const expected=Array.isArray(spec.answer)?spec.answer.map(advancedPoint):[],actual=Array.isArray(input)?input.map(advancedPoint):[],t=toleranceFor(spec);
+ if(expected.length<3||expected.some(p=>!p))return unable('A reference polygon needs at least three vertices.');
+ if(!actual.length)return result('invalid','Plot the transformed vertices in boundary order.');
+ if(actual.some(p=>!p))return result('invalid','Use valid coordinates.');
+ if(actual.some((p,i)=>actual.slice(0,i).some(q=>closePoint(p,q,t/10))))return wrong();
+ if(actual.length===expected.length){
+  for(let i=0;i<expected.length;i++)for(const dir of [1,-1])if(actual.every((p,j)=>closePoint(p,expected[(i+dir*j+expected.length)%expected.length],t)))return ok();
+ }
+ // Partial credit for correctly placed vertices, matched once each.
+ const used=new Set();let good=0;
+ for(const p of actual){const at=expected.findIndex((q,i)=>!used.has(i)&&closePoint(p,q,t));if(at>=0){used.add(at);good++}}
+ if(good===expected.length&&actual.length===expected.length)return form('All vertices are correct. Join them in the correct boundary order.');
+ return result(good?'partial':'incorrect',good+' of '+expected.length+' vertices correctly positioned. Check the shape and order.');
+}
+function primitive(o){
+ if(!o||!['point','segment','line','ray','circle'].includes(o.kind))return null;
+ const a=advancedPoint(o.a),b=o.kind==='point'?null:advancedPoint(o.b);
+ if(!a||o.kind!=='point'&&(!b||dist(a,b)<1e-9))return null;
+ return {kind:o.kind,a,b};
+}
+function primitiveMatches(p,q,t,angleTol){
+ if(!p||!q||p.kind!==q.kind)return false;
+ if(p.kind==='point')return closePoint(p.a,q.a,t);
+ if(p.kind==='circle')return closePoint(p.a,q.a,t)&&numericClose(dist(p.a,p.b),dist(q.a,q.b),t);
+ if(p.kind==='segment')return closePoint(p.a,q.a,t)&&closePoint(p.b,q.b,t)||closePoint(p.a,q.b,t)&&closePoint(p.b,q.a,t);
+ const u=vsub(p.b,p.a),v=vsub(q.b,q.a),ul=Math.hypot(...u),vl=Math.hypot(...v);
+ const sine=Math.abs(cross(u,v))/(ul*vl),nearLine=Math.abs(cross(v,vsub(p.a,q.a)))/vl<=t+1e-9;
+ if(sine>Math.sin(angleTol*Math.PI/180)+1e-9||!nearLine)return false;
+ if(p.kind==='ray')return closePoint(p.a,q.a,t)&&dotProduct(u,v)>0;
+ return true;
+}
+function constructionCheck(input,spec){
+ if(!Array.isArray(input)||!input.length)return result('invalid','Construct the required objects first.');
+ const got=input.map(primitive),ref=Array.isArray(spec.answer)?spec.answer.map(primitive):[],t=toleranceFor(spec,.12),angle=Number(spec.angle_tolerance??3);
+ if(!ref.length||ref.some(p=>!p)||!Number.isFinite(angle)||angle<0||angle>20)return unable('Invalid construction marking criteria.');
+ if(got.some(p=>!p))return result('invalid','Use distinct, valid construction points.');
+ const targets=[ref,...(spec.alternatives||[]).map(a=>a.map(primitive))].filter(a=>a.length&&!a.some(p=>!p));
+ const countMatch=wanted=>{const matching=new Array(got.length).fill(-1);function augment(i,seen){for(let j=0;j<got.length;j++)if(!seen[j]&&primitiveMatches(got[j],wanted[i],t,angle)){seen[j]=true;if(matching[j]===-1||augment(matching[j],seen)){matching[j]=i;return true}}return false}let good=0;for(let i=0;i<wanted.length;i++)if(augment(i,new Array(got.length).fill(false)))good++;return [good,wanted.length]};
+ // A reference solution may use any valid congruent orientation in alternatives.
+ const results=targets.map(countMatch),best=results.reduce((a,b)=>b[0]/b[1]>a[0]/a[1]?b:a);
+ const complete=results.some(([n,total])=>n===total&&(spec.allow_extra!==false||got.length===total));
+ if(!complete)return result(best[0]?'partial':'incorrect',best[0]+' of '+best[1]+' required construction objects correct.');
+ const rule=spec.compass_evidence;
+ if(rule?.kind==='perpendicular_bisector'){
+  const a=advancedPoint(rule.a),b=advancedPoint(rule.b);if(!a||!b||dist(a,b)<=1e-9)return unable('Invalid compass evidence anchors.');
+  const circles=got.filter(p=>p.kind==='circle');
+  const has=circles.some(p=>closePoint(p.a,a,t)&&circles.some(q=>p!==q&&closePoint(q.a,b,t)&&numericClose(dist(p.a,p.b),dist(q.a,q.b),t)&&dist(p.a,p.b)>dist(a,b)/2+t/2));
+  if(!has)return result('partial','The final construction is correct. Include two equal-radius compass circles centred on the endpoints, with radius greater than half the segment.');
+ }
+ if(rule?.kind==='angle_bisector'){
+  const o=advancedPoint(rule.vertex),a=advancedPoint(rule.arm1),b=advancedPoint(rule.arm2);
+  if(!o||!a||!b||dist(o,a)<1e-9||dist(o,b)<1e-9)return unable('Invalid angle-bisector compass evidence.');
+  const dirs=[vsub(a,o),vsub(b,o)],circles=got.filter(p=>p.kind==='circle'),radius=p=>dist(p.a,p.b);
+  const onRay=(q,d)=>dotProduct(vsub(q,o),d)>0&&Math.abs(cross(vsub(q,o),d))/Math.hypot(...d)<=t+1e-9;
+  const has=circles.some(start=>closePoint(start.a,o,t)&&circles.some(p=>p!==start&&onRay(p.a,dirs[0])&&numericClose(dist(p.a,o),radius(start),t)&&circles.some(q=>q!==start&&q!==p&&onRay(q.a,dirs[1])&&numericClose(dist(q.a,o),radius(start),t)&&numericClose(radius(p),radius(q),t)&&radius(p)>dist(p.a,q.a)/2+t/2)));
+  if(!has)return result('partial','The bisector is correct. Include a circle centred on the angle vertex, then equal-radius circles centred on its two intersections with the arms.');
+ }
+ return ok();
+}
+
 function multiCheck(input,spec){if(!Array.isArray(input))fail('Complete the answer fields.');const fields=spec.parts||[];
  if(!fields.length)fail('This question has no configured parts.','unable');
  const parts=fields.map((f,i)=>check(input[i],f)),good=parts.filter(x=>x.status==='correct').length;
@@ -490,7 +623,13 @@ function core(input,spec){
  case 'bearing':return bearingCheck(input,spec);
  case 'coordinate_plot':return pointSetCheck(input,spec);
  case 'straight_line':return straightLineCheck(input,spec);
- case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':return chartPointsCheck(input,spec);
+ case 'axis_setup':return axisSetupCheck(input,spec);
+ case 'best_fit_line':return bestFitCheck(input,spec);
+ case 'comparative_bar_chart':case 'stacked_bar_chart':return multiSeriesCheck(input,spec);
+ case 'back_to_back_stem_leaf':return backToBackCheck(input,spec);
+ case 'transformation':return polygonCheck(input,spec);
+ case 'construction':return constructionCheck(input,spec);
+ case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':case 'nonlinear_graph':return chartPointsCheck(input,spec);
  case 'bar_chart':case 'histogram':case 'pie_chart':case 'box_plot':return chartValuesCheck(input,spec);
  case 'stem_leaf':return stemLeafCheck(input,spec);
  case 'multi_part':case 'table':return multiCheck(input,spec);

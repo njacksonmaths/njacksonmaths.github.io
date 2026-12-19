@@ -5,7 +5,7 @@
  const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.NJGraphs=api;
 })(typeof globalThis!=='undefined'?globalThis:this,function(){
 'use strict';
-const types=new Set(['straight_line','scatter_plot','line_graph','frequency_polygon','cumulative_frequency','bar_chart','histogram','pie_chart','box_plot','stem_leaf']);
+const types=new Set(['straight_line','scatter_plot','line_graph','frequency_polygon','cumulative_frequency','bar_chart','histogram','pie_chart','box_plot','stem_leaf','axis_setup','best_fit_line','comparative_bar_chart','stacked_bar_chart','back_to_back_stem_leaf','nonlinear_graph','transformation','construction']);
 const el=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node};
 const btn=(label,cls='reset-btn')=>{const b=el('button',cls,label);b.type='button';return b};
 const finite=x=>x!==null&&x!==undefined&&String(x).trim()!==''&&Number.isFinite(Number(x));
@@ -97,7 +97,7 @@ function drawFourQuadrantAxes(c,w,h,x,y,g){
  return true;
 }
 function axes(c,w,h,x,y,opts={}){
- const g=layout(w,h,x,y),{L,R,T,B,px,py}=g;
+ const g=opts.geometry||layout(w,h,x,y),{L,R,T,B,px,py}=g;
  if(!opts.categories&&drawFourQuadrantAxes(c,w,h,x,y,g))return g;
  clear(c,w,h);
  const xt=ticks(x),yt=ticks(y),skipX=Math.max(1,Math.ceil(xt.length/Math.max(3,Math.floor((R-L)/38)))),skipY=Math.max(1,Math.ceil(yt.length/Math.max(3,Math.floor((B-T)/23))));
@@ -109,20 +109,24 @@ function axes(c,w,h,x,y,opts={}){
  return g;
 }
 function chartTool(spec,label,onChange){
- const type=spec.answer_type||spec.type,graph=spec.graph||{},straight=type==='straight_line',connected=type!=='scatter_plot'&&!straight;
+ const type=spec.answer_type||spec.type,graph=spec.graph||{},bestFit=type==='best_fit_line',nonlinear=type==='nonlinear_graph',straight=type==='straight_line'||bestFit,connected=type!=='scatter_plot'&&!straight;
  const x=axisConfig(graph.x,straight?{min:-5,max:5,step:1,label:'x'}:{min:0,max:10,step:1,label:'x'}),y=axisConfig(graph.y,straight?{min:-5,max:5,step:1,label:'y'}:{min:0,max:10,step:1,label:'y'});
- const box=shell(spec,straight?'Select two distinct points on the line. The line extends across the grid. Select a point again to remove it.':connected?'Click grid intersections or enter coordinates. The points are joined from left to right.':'Click grid intersections or enter coordinates. Select an existing point to remove it.');
+ const box=shell(spec,bestFit?'The scatter points are provided. Choose two points to draw a line that follows the trend, with points reasonably balanced above and below.':nonlinear?'Plot the required points. The tool joins points in each branch with a smooth interpolating curve.':straight?'Select two distinct points on the line. The line extends across the grid. Select a point again to remove it.':connected?'Click grid intersections or enter coordinates. The points are joined from left to right.':'Click grid intersections or enter coordinates. Select an existing point to remove it.');
  const view=canvasFor(box,straight?'Straight line drawing grid; keyboard coordinate controls follow.':'Statistical plotting grid; keyboard coordinate controls follow.');
  const points=[],maxPoints=straight?2:100;let g;
  const fields=el('div','graph-coordinate-fields'),xf=numeric(x.label||'x-coordinate','x'),yf=numeric(y.label||'y-coordinate','y'),add=btn('Add / remove point'),undo=btn('Remove last point'),resetBtn=btn('Clear graph');
  const status=el('p','plot-status','No points plotted.');status.setAttribute('aria-live','polite');
  const draw=()=>view.draw((c,w,h)=>{g=axes(c,w,h,x,y);let path=straight&&points.length===2?clipLine(points[0],points[1],x,y):connected?[...points].sort((a,b)=>a[0]-b[0]||a[1]-b[1]):[];
-  c.save();c.beginPath();c.rect(g.L,g.T,g.R-g.L,g.B-g.T);c.clip();for(let i=1;i<path.length;i++)line(c,g.px(path[i-1][0]),g.py(path[i-1][1]),g.px(path[i][0]),g.py(path[i][1]),blue,2.7);c.restore();for(const p of points)dot(c,g.px(p[0]),g.py(p[1]));
+  c.save();c.beginPath();c.rect(g.L,g.T,g.R-g.L,g.B-g.T);c.clip();
+  if(bestFit)for(const p of (spec.scatter_points||[]))dot(c,g.px(p[0]),g.py(p[1]),'#73859a',4.5);
+  if(nonlinear)drawCurve(c,path,g,spec.breaks||[]);
+  else for(let i=1;i<path.length;i++)line(c,g.px(path[i-1][0]),g.py(path[i-1][1]),g.px(path[i][0]),g.py(path[i][1]),blue,2.7);
+  c.restore();for(const p of points)dot(c,g.px(p[0]),g.py(p[1]));
  });
  function refresh(notify=true){draw();status.textContent=points.length?points.map(p=>'('+p.join(', ')+')').join(' · '):'No points plotted.';if(notify)onChange()}
  function toggle(X,Y){
   if(!onAxis(X,x)||!onAxis(Y,y)){status.textContent='Choose coordinates within the grid at the marked intervals.';return}
-  X=snap(X,x);Y=snap(Y,y);const i=points.findIndex(p=>near(p[0],X)&&near(p[1],Y));
+  X=snap(X,x);Y=snap(Y,y);if(nonlinear&&(spec.breaks||[]).some(v=>near(X,Number(v)))){status.textContent='The function is undefined at this horizontal value.';return}const i=points.findIndex(p=>near(p[0],X)&&near(p[1],Y));
   if(i>=0)points.splice(i,1);
   else if(straight&&points.length===2){status.textContent='Remove one of the two points first, or clear the graph.';return}
   else if(connected&&points.some(p=>near(p[0],X))){status.textContent='Remove the existing point at this horizontal value first.';return}
@@ -220,19 +224,166 @@ function stemLeafControl(spec,label,onChange){
  const reset=()=>inputs.forEach(f=>f.value='');resetButton(box,()=>{reset();onChange()});
  return {node:box,read:()=>inputs.map(f=>f.value),setResponse:a=>{inputs.forEach((f,i)=>f.value=Array.isArray(a[i])?a[i].join(' '):String(a[i]??''))},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
 }
+// Monotone piecewise cubic interpolation of pupil-selected points. This is a
+// visual guide, not an automatic function solver; explicit discontinuities
+// prevent the renderer joining separate branches.
+function drawCurve(c,points,g,breaks){
+ const branches=[[]];for(const p of points){const prev=branches.at(-1).at(-1);if(prev&&breaks.some(b=>prev[0]<b&&p[0]>=b))branches.push([]);branches.at(-1).push(p)}
+ c.strokeStyle=blue;c.lineWidth=2.7;
+ for(const branch of branches){if(branch.length<2)continue;const h=[],d=[],m=[];
+  for(let i=1;i<branch.length;i++){h.push(branch[i][0]-branch[i-1][0]);d.push((branch[i][1]-branch[i-1][1])/h.at(-1))}
+  m[0]=d[0];for(let i=1;i<branch.length-1;i++){const a=d[i-1],b=d[i];m[i]=a*b<=0?0:(3*(h[i-1]+h[i]))/((2*h[i]+h[i-1])/a+(h[i]+2*h[i-1])/b)}
+  m[branch.length-1]=d.at(-1);
+  c.beginPath();c.moveTo(g.px(branch[0][0]),g.py(branch[0][1]));
+  for(let i=0;i<h.length;i++){const [x0,y0]=branch[i],[x1,y1]=branch[i+1],dx=h[i]/3;c.bezierCurveTo(g.px(x0+dx),g.py(y0+dx*m[i]),g.px(x1-dx),g.py(y1-dx*m[i+1]),g.px(x1),g.py(y1))}
+  c.stroke();
+ }
+}
+function axisSetupControl(spec,label,onChange){
+ const box=shell(spec,'Choose a label, minimum, maximum and numbered interval for each axis. Check that the scales fit the data and use the grid efficiently.');
+ const groups={},fields=el('div','axis-setup-fields'),status=el('p','plot-status','Complete both axes.');status.setAttribute('aria-live','polite');
+ for(const name of ['x','y']){
+  const group=el('fieldset','axis-setup-fieldset');group.append(el('legend','part-label',name==='x'?'Horizontal axis (x)':'Vertical axis (y)'));
+  let lab;
+  if(Array.isArray(spec.label_options)){lab=el('select','answer-select');lab.setAttribute('aria-label',name+'-axis label');const blank=el('option','','Choose a label');blank.value='';lab.append(blank);for(const l of spec.label_options){const o=el('option','',l);o.value=l;lab.append(o)}group.append(lab)}
+  else{const f=numeric('Axis label','Quantity (unit)');f.input.inputMode='text';lab=f.input;group.append(f.wrap)}
+  const children={label:lab};for(const k of ['min','max','tick']){const f=numeric({min:'Minimum',max:'Maximum',tick:'Numbered interval'}[k]);children[k]=f.input;group.append(f.wrap)}
+  groups[name]=children;fields.append(group);
+ }
+ box.append(fields);const view=canvasFor(box,'Preview of the axes and scales you select.');
+ const plot=Array.isArray(spec.answer?.points);let points=[],current=null;
+ const read=()=>({...Object.fromEntries(['x','y'].map(n=>[n,Object.fromEntries(Object.entries(groups[n]).map(([k,f])=>[k,f.value]))])),...(plot?{points:points.map(p=>[...p])}:{})});
+ let xf=null,yf=null;
+ if(plot){
+  const inputs=el('div','graph-coordinate-fields');xf=numeric('Plot x-coordinate','x');yf=numeric('Plot y-coordinate','y');const add=btn('Add / remove point'),clear=btn('Clear plotted points');inputs.append(xf.wrap,yf.wrap,add,clear);box.append(inputs);
+  add.addEventListener('click',()=>{const X=val(xf.input.value),Y=val(yf.input.value);if(X===null||Y===null){status.textContent='Enter both coordinates.';return}toggle(X,Y);xf.input.value=yf.input.value=''});clear.addEventListener('click',()=>{points=[];draw()});
+  view.canvas.addEventListener('pointerdown',e=>{if(!current)return;const {g,x,y}=current,[X,Y]=view.point(e);if(X>=g.L-4&&X<=g.R+4&&Y>=g.T-4&&Y<=g.B+4)toggle(snap(g.vx(X),x),snap(g.vy(Y),y))});
+ }
+ function toggle(X,Y){if(!current||!onAxis(X,current.x)||!onAxis(Y,current.y)){status.textContent='Set valid axes, then plot coordinates within the grid at the permitted intervals.';return}const i=points.findIndex(p=>near(p[0],X)&&near(p[1],Y));if(i>=0)points.splice(i,1);else if(points.length<100){if(spec.plot_kind==='line_graph'&&points.some(p=>near(p[0],X))){status.textContent='Remove the point already at this horizontal value first.';return}points.push([snap(X,current.x),snap(Y,current.y)])}draw()}
+ function draw(notify=true){let a=read();try{for(const n of ['x','y'])if(!['min','max','tick'].every(k=>finite(a[n][k])))throw Error();
+  const sx=plot?Number(spec.plot_steps?.x??a.x.tick):a.x.tick,sy=plot?Number(spec.plot_steps?.y??a.y.tick):a.y.tick;
+  const x=axisConfig({...a.x,step:sx}),y=axisConfig({...a.y,step:sy});view.draw((c,w,h)=>{const g=axes(c,w,h,x,y);current={g,x,y};c.save();c.beginPath();c.rect(g.L,g.T,g.R-g.L,g.B-g.T);c.clip();if(plot&&spec.plot_kind==='line_graph'){const p=[...points].sort((a,b)=>a[0]-b[0]);for(let i=1;i<p.length;i++)line(c,g.px(p[i-1][0]),g.py(p[i-1][1]),g.px(p[i][0]),g.py(p[i][1]),blue,2.4)}for(const p of points)dot(c,g.px(p[0]),g.py(p[1]));c.restore()});status.textContent=plot?points.length+' points plotted. Choose valid axes and plot each data pair.':'Preview ready. Check the labels, range and spacing.';
+ }catch{current=null;view.draw((c,w,h)=>{clear(c,w,h);text(c,'Choose valid increasing scales to preview the axes.',w/2,h/2,{font:'13px system-ui'})});status.textContent='Enter valid increasing ranges and positive intervals.'}if(notify)onChange()}
+ for(const group of Object.values(groups))for(const f of Object.values(group)){f.addEventListener('input',()=>draw());f.addEventListener('change',()=>draw())}
+ const reset=()=>{for(const group of Object.values(groups))for(const f of Object.values(group))f.value='';points=[];if(xf)xf.input.value=yf.input.value='';draw(false)};
+ resetButton(box,()=>{reset();onChange()});box.append(status);draw(false);
+ return {node:box,read,setResponse:a=>{for(const name of ['x','y'])for(const [k,f] of Object.entries(groups[name]))f.value=String(a[name]?.[k]??'');points=(a.points||[]).map(p=>p.map(Number));draw(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function chartLegend(box,series){const legend=el('div','graph-pie-key');series.forEach((s,i)=>{const item=el('span','graph-key-item'),sw=el('span','graph-swatch');sw.style.background=palette[i%palette.length];item.append(sw,el('span','',String(s)));legend.append(item)});box.append(legend);return legend}
+function multiSeriesControl(spec,label,onChange){
+ const stacked=(spec.answer_type||spec.type)==='stacked_bar_chart',cats=spec.categories,series=spec.series;
+ if(!Array.isArray(cats)||!cats.length||cats.length>18||!Array.isArray(series)||series.length<2||series.length>6)throw Error('Provide categories and two to six named series.');
+ const x=axisConfig({min:0,max:cats.length,step:1,label:spec.graph?.x?.label||'Category'}),y=axisConfig(spec.graph?.y,{min:0,max:20,step:1,label:'Frequency'});
+ if(y.min!==0)throw Error('Bar charts must start at zero.');
+ const box=shell(spec,stacked?'Select a series and click or drag the top of its layer. Build each stack from the bottom up; or enter each segment height.':'Click or drag each coloured bar to its height, or enter each series value.');chartLegend(box,series);
+ let which=null;if(stacked){which=el('select','answer-select');which.setAttribute('aria-label','Stack layer to set');series.forEach((s,i)=>{const o=el('option','',s);o.value=String(i);which.append(o)});box.append(which)}
+ const view=canvasFor(box,stacked?'Stacked bar chart; each colour represents a series.':'Comparative bar chart; adjacent colours represent series.');
+ const status=el('p','plot-status','Set every series value.');status.setAttribute('aria-live','polite');const fields=el('div','multi-series-fields'),inputs=[];
+ cats.forEach((cat,i)=>{const group=el('fieldset','axis-setup-fieldset');group.append(el('legend','part-label',cat));inputs[i]=series.map(s=>{const f=numeric(cat+' — '+s);group.append(f.wrap);f.input.addEventListener('input',()=>update());return f.input});fields.append(group)});box.append(fields);
+ const read=()=>inputs.map(row=>row.map(f=>val(f.value)));
+ let g,active=null;
+ function draw(){view.draw((c,w,h)=>{g=axes(c,w,h,x,y,{categories:true});const values=read(),groupWidth=(g.R-g.L)/cats.length;
+  cats.forEach((cat,i)=>{const centre=g.px(i+.5),catLabel=String(cat);text(c,catLabel.length>Math.max(3,Math.floor(groupWidth/6.5))?catLabel.slice(0,Math.max(2,Math.floor(groupWidth/6.5)-1))+'…':catLabel,centre,g.B+16,{font:'11px system-ui'});
+   let base=0;
+   for(let j=0;j<series.length;j++){
+    const v=values[i][j],left=stacked?g.px(i+.17):g.px(i+.10+.80*j/series.length),right=stacked?g.px(i+.83):g.px(i+.10+.80*(j+1)/series.length);
+    if(v===null||!onAxis(v,y)){if(stacked)break;continue}
+    const upper=stacked?base+v:v,bottom=stacked?base:0;
+    if(upper>y.max+1e-8)break;
+    const top=g.py(upper),bt=g.py(bottom);c.fillStyle=palette[j%palette.length];c.fillRect(left,top,right-left,bt-top);c.strokeStyle='#fff';c.lineWidth=1.2;c.strokeRect(left,top,right-left,bt-top);if(v===0)dot(c,(left+right)/2,bt,palette[j%palette.length],3);if(stacked)base=upper;
+   }
+  });
+ })}
+ function update(notify=true){draw();const v=read(),bad=inputs.flat().some(f=>f.value.trim()&&val(f.value)===null)||v.flat().some(n=>n!==null&&!onAxis(n,y))||stacked&&v.some(row=>row.reduce((a,b)=>a+(b??0),0)>y.max+1e-8);status.textContent=bad?'Check numerical values, permitted scale increments and total stack heights.':v.flat().filter(n=>n!==null).length+' of '+cats.length*series.length+' series values set.';if(notify)onChange()}
+ function at(e,choose){if(!g)return;const [X,Y]=view.point(e);if(choose){if(X<g.L||X>g.R||Y<g.T-4||Y>g.B+7)return;const coordinate=g.vx(X),i=clamp(Math.floor(coordinate),0,cats.length-1),j=stacked?Number(which.value):clamp(Math.floor((coordinate-i-.10)/.80*series.length),0,series.length-1);if(stacked&&read()[i].slice(0,j).some(v=>v===null)){status.textContent='Set the lower layers first.';return}active=[i,j];view.canvas.setPointerCapture?.(e.pointerId)}if(!active)return;
+  const [i,j]=active,base=stacked?read()[i].slice(0,j).reduce((a,b)=>a+(b??0),0):0;const top=snap(g.vy(Y),y);inputs[i][j].value=String(round(Math.max(0,top-base)));update();
+ }
+ view.canvas.addEventListener('pointerdown',e=>at(e,true));view.canvas.addEventListener('pointermove',e=>{if(active)at(e,false)});for(const e of ['pointerup','pointercancel','lostpointercapture'])view.canvas.addEventListener(e,()=>active=null);
+ const reset=()=>{inputs.flat().forEach(f=>f.value='');active=null;if(which)which.value='0';update(false)};resetButton(box,()=>{reset();onChange()});box.append(status);draw();
+ return {node:box,read:()=>{const v=read();return inputs.flat().some(f=>f.value.trim()&&val(f.value)===null)||v.flat().some(n=>n!==null&&!onAxis(n,y))||stacked&&v.some(row=>row.reduce((a,b)=>a+(b??0),0)>y.max+1e-8)?null:v},setResponse:a=>{inputs.forEach((row,i)=>row.forEach((f,j)=>f.value=String(a[i]?.[j]??'')));update(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function backToBackControl(spec,label,onChange){
+ const stems=spec.stems,sides=spec.sides||['Group A','Group B'];if(!Array.isArray(stems)||!stems.length||stems.length>30||sides.length!==2)throw Error('Provide stems and two sides.');
+ const box=shell(spec,'Enter leaves separated by spaces. The smallest leaves are nearest the stem: descending order on the left, ascending on the right. Include repeated values.'),table=el('table','stem-leaf-table back-to-back-table'),head=el('thead'),hr=el('tr');hr.append(el('th','',sides[0]),el('th','','Stem'),el('th','',sides[1]));head.append(hr);table.append(head);
+ const body=el('tbody'),inputs=[];
+ stems.forEach(stem=>{const r=el('tr'),l=el('td'),mid=el('th','',stem),right=el('td');mid.scope='row';const ff=sides.map((name,i)=>{const f=el('input','graph-number');f.type='text';f.autocomplete='off';f.setAttribute('aria-label',name+' leaves for stem '+stem);f.addEventListener('input',onChange);(i?right:l).append(f);return f});inputs.push(ff);r.append(l,mid,right);body.append(r)});table.append(body);box.append(table);
+ if(spec.key)box.append(el('p','answer-hint','Key: '+spec.key));const reset=()=>inputs.flat().forEach(f=>f.value='');resetButton(box,()=>{reset();onChange()});
+ return {node:box,read:()=>inputs.map(r=>r.map(f=>f.value)),setResponse:a=>inputs.forEach((r,i)=>r.forEach((f,j)=>f.value=Array.isArray(a[i]?.[j])?a[i][j].join(' '):String(a[i]?.[j]??''))),reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function geometryLayout(w,h,x,y){
+ const margin={L:55,R:w-24,T:22,B:h-45},unit=Math.min((margin.R-margin.L)/(x.max-x.min),(margin.B-margin.T)/(y.max-y.min)),ww=unit*(x.max-x.min),hh=unit*(y.max-y.min),L=(margin.L+margin.R-ww)/2,R=L+ww,T=(margin.T+margin.B-hh)/2,B=T+hh;
+ return {L,R,T,B,unit,px:v=>L+(v-x.min)*unit,py:v=>B-(v-y.min)*unit,vx:p=>x.min+(p-L)/unit,vy:p=>y.min+(B-p)/unit};
+}
+function geometryGrid(c,w,h,x,y,spec){
+ const g=geometryLayout(w,h,x,y);if(spec.show_axes!==false)return axes(c,w,h,x,y,{geometry:g});
+ clear(c,w,h);
+ if(spec.show_grid!==false){ticks(x).forEach(v=>line(c,g.px(v),g.T,g.px(v),g.B,gridColor));ticks(y).forEach(v=>line(c,g.L,g.py(v),g.R,g.py(v),gridColor))}
+ // A reference ruler in mathematical units, not physical centimetres on a display.
+ const span=Math.min(x.max-x.min,Math.max(x.tick,Math.ceil((x.max-x.min)/6))),units=spec.units||'units',start=g.L;
+ line(c,start,h-22,start+span*g.unit,h-22,ink,2);line(c,start,h-26,start,h-18,ink);line(c,start+span*g.unit,h-26,start+span*g.unit,h-18,ink);text(c,span+' '+units,start+span*g.unit/2,h-10,{font:'11px system-ui'});
+ return g;
+}
+function shapePath(c,points,g,color,closed=true){
+ if(!points.length)return;const xp=p=>g.px(p[0]),yp=p=>g.py(p[1]);
+ c.beginPath();c.moveTo(xp(points[0]),yp(points[0]));for(const p of points.slice(1))c.lineTo(xp(p),yp(p));if(closed&&points.length>=3){c.closePath();c.fillStyle=color+'26';c.fill()}c.strokeStyle=color;c.lineWidth=2.4;c.stroke();
+ for(const p of points)dot(c,xp(p),yp(p),color,4.4);
+}
+function transformControl(spec,label,onChange){
+ const raw=spec.graph||{},x=axisConfig(raw.x,{min:-6,max:6,step:1,label:'x'}),y=axisConfig(raw.y,{min:-6,max:6,step:1,label:'y'}),original=spec.source_polygon;
+ if(!Array.isArray(original)||original.length<3)throw Error('A source polygon is required.');
+ const box=shell(spec,'Plot the vertices of the image in boundary order. Start at any vertex and go clockwise or anticlockwise. The shape is closed automatically.');const view=canvasFor(box,'Equal-unit geometry grid with the original polygon in grey.',400);
+ let g,points=[];const status=el('p','plot-status','No image vertices plotted.');status.setAttribute('aria-live','polite');
+ const fields=el('div','graph-coordinate-fields'),xf=numeric('x-coordinate','x'),yf=numeric('y-coordinate','y'),add=btn('Add image vertex'),undo=btn('Undo last vertex'),clearBtn=btn('Clear image');fields.append(xf.wrap,yf.wrap,add);const actions=el('div','graph-actions');actions.append(undo,clearBtn);box.append(fields,actions,status);
+ function draw(notify=true){view.draw((c,w,h)=>{g=geometryGrid(c,w,h,x,y,spec);c.save();c.beginPath();c.rect(g.L,g.T,g.R-g.L,g.B-g.T);c.clip();
+  shapePath(c,original,g,'#73859a');original.forEach((p,i)=>text(c,(spec.vertex_labels||[])[i]||String.fromCharCode(65+i),g.px(p[0])+12,g.py(p[1])-12,{font:'600 12px system-ui',color:ink}));
+  shapePath(c,points,g,blue);if(Array.isArray(spec.guide_objects))for(const o of spec.guide_objects)drawPrimitive(c,o,g,x,y,'#bd8151');c.restore();
+ });status.textContent=points.length?points.map(p=>'('+p.join(', ')+')').join(' · '):'No image vertices plotted.';if(notify)onChange()}
+ function push(X,Y){if(!onAxis(X,x)||!onAxis(Y,y)){status.textContent='Choose vertices within the grid at the permitted intervals.';return}const p=[snap(X,x),snap(Y,y)];if(points.some(a=>near(a[0],p[0])&&near(a[1],p[1]))){status.textContent='This vertex already exists. Use Undo to correct the order.';return}if(points.length>=30)return;points.push(p);draw()}
+ view.canvas.addEventListener('pointerdown',e=>{if(!g)return;const [X,Y]=view.point(e);if(X>=g.L-4&&X<=g.R+4&&Y>=g.T-4&&Y<=g.B+4)push(snap(g.vx(X),x),snap(g.vy(Y),y))});add.addEventListener('click',()=>{if(val(xf.input.value)!==null&&val(yf.input.value)!==null){push(val(xf.input.value),val(yf.input.value));xf.input.value=yf.input.value=''}else status.textContent='Enter both coordinates.'});undo.addEventListener('click',()=>{points.pop();draw()});clearBtn.addEventListener('click',()=>{points=[];draw()});
+ const reset=()=>{points=[];xf.input.value=yf.input.value='';draw(false)};draw(false);
+ return {node:box,read:()=>points.map(p=>p.slice()),setResponse:a=>{points=a.map(p=>p.map(Number));draw(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+function drawPrimitive(c,o,g,x,y,color=blue){
+ if(!o?.a)return;const a=o.a,b=o.b,ax=g.px(a[0]),ay=g.py(a[1]);
+ if(o.kind==='point'){dot(c,ax,ay,color);if(o.label)text(c,o.label,ax+13,ay-12,{color});return}
+ if(!b)return;const bx=g.px(b[0]),by=g.py(b[1]);
+ if(o.kind==='circle'){const r=Math.hypot(bx-ax,by-ay);if(r>0){c.strokeStyle=color;c.lineWidth=1.8;c.beginPath();c.arc(ax,ay,r,0,Math.PI*2);c.stroke();dot(c,ax,ay,color,3)}}
+ else if(o.kind==='segment')line(c,ax,ay,bx,by,color,2.1);
+ else {const ends=clipLine(a,b,x,y);if(ends.length===2){if(o.kind==='ray'){const d=[b[0]-a[0],b[1]-a[1]],forward=ends.sort((p,q)=>(q[0]-a[0])*d[0]+(q[1]-a[1])*d[1]-(p[0]-a[0])*d[0]-(p[1]-a[1])*d[1])[0];line(c,ax,ay,g.px(forward[0]),g.py(forward[1]),color,2.1)}else line(c,g.px(ends[0][0]),g.py(ends[0][1]),g.px(ends[1][0]),g.py(ends[1][1]),color,2.1)}}
+ if(o.labels){text(c,o.labels[0]||'',ax+10,ay-12,{color:ink});text(c,o.labels[1]||'',bx+10,by-12,{color:ink})}
+}
+function constructionControl(spec,label,onChange){
+ const raw=spec.graph||{},x=axisConfig(raw.x,{min:0,max:12,step:.25,tick:1,label:'x'}),y=axisConfig(raw.y,{min:0,max:10,step:.25,tick:1,label:'y'});
+ const allowed=spec.tools||['segment','line','ray','circle','point'],names={segment:'Straightedge: segment',line:'Straightedge: full line',ray:'Straightedge: ray',circle:'Compass: circle',point:'Point'};
+ if(!allowed.length||allowed.some(k=>!names[k]))throw Error('Select valid construction tools.');
+ const box=shell(spec,'Choose a tool. Click a first point, then a second point; for a compass circle, click its centre and then a point on its circumference. Use the coordinate fields as an alternative.');const tool=el('select','answer-select');tool.setAttribute('aria-label','Construction tool');allowed.forEach(k=>{const o=el('option','',names[k]);o.value=k;tool.append(o)});box.append(tool);
+ const view=canvasFor(box,'Equal-unit construction area with straightedge and compass tools.',420);
+ const fields=el('div','graph-coordinate-fields'),xf=numeric('x-coordinate','x'),yf=numeric('y-coordinate','y'),add=btn('Place point'),undo=btn('Undo last object'),cancel=btn('Cancel first point'),clearBtn=btn('Clear construction');fields.append(xf.wrap,yf.wrap,add);const actions=el('div','graph-actions');actions.append(undo,cancel,clearBtn);const status=el('p','plot-status','Choose a tool and place a point.');status.setAttribute('aria-live','polite');box.append(fields,actions,status);
+ let objects=[],first=null,g;
+ function draw(notify=true){view.draw((c,w,h)=>{g=geometryGrid(c,w,h,x,y,spec);c.save();c.beginPath();c.rect(g.L,g.T,g.R-g.L,g.B-g.T);c.clip();for(const o of spec.givens||[])drawPrimitive(c,o,g,x,y,'#74869a');for(const o of objects)drawPrimitive(c,o,g,x,y,o.kind==='circle'?'#45998b':blue);if(first)dot(c,g.px(first[0]),g.py(first[1]),'#ea9945',5);c.restore()});status.textContent=first?'First point: ('+first.join(', ')+'). Place the second point.':objects.length+' construction object'+(objects.length===1?'':'s')+' drawn.';if(notify)onChange()}
+ function place(X,Y){if(!onAxis(X,x)||!onAxis(Y,y)){status.textContent='Choose a point within the grid at the permitted intervals.';return}const p=[snap(X,x),snap(Y,y)],k=tool.value||allowed[0];
+  if(objects.length>=60){status.textContent='Construction object limit reached.';return}
+  if(k==='point'){objects.push({kind:'point',a:p});first=null}else if(!first)first=p;else if(near(first[0],p[0])&&near(first[1],p[1])){status.textContent='Choose a distinct second point.';return}else{objects.push({kind:k,a:first,b:p});first=null}draw();
+ }
+ view.canvas.addEventListener('pointerdown',e=>{if(!g)return;const [X,Y]=view.point(e);if(X>=g.L-4&&X<=g.R+4&&Y>=g.T-4&&Y<=g.B+4)place(snap(g.vx(X),x),snap(g.vy(Y),y))});tool.addEventListener('change',()=>{first=null;draw()});
+ add.addEventListener('click',()=>{const X=val(xf.input.value),Y=val(yf.input.value);if(X===null||Y===null){status.textContent='Enter both coordinates.';return}place(X,Y);xf.input.value=yf.input.value=''});undo.addEventListener('click',()=>{if(first)first=null;else objects.pop();draw()});cancel.addEventListener('click',()=>{first=null;draw()});clearBtn.addEventListener('click',()=>{objects=[];first=null;draw()});
+ const reset=()=>{objects=[];first=null;tool.value=allowed[0];xf.input.value=yf.input.value='';draw(false)};draw(false);
+ return {node:box,read:()=>first?null:objects.map(o=>({kind:o.kind,a:[...o.a],...(o.b?{b:[...o.b]}:{})})),setResponse:a=>{objects=a.map(o=>({kind:o.kind,a:o.a.map(Number),...(o.b?{b:o.b.map(Number)}:{})}));first=null;draw(false)},reset,invalid:v=>box.toggleAttribute('data-invalid',Boolean(v))};
+}
+
 function create(spec,label,onChange){
  const type=spec.answer_type||spec.type;
- switch(type){case 'straight_line':case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':return chartTool(spec,label,onChange);case 'bar_chart':case 'histogram':return heightsControl(spec,label,onChange);case 'pie_chart':return pieControl(spec,label,onChange);case 'box_plot':return boxPlotControl(spec,label,onChange);case 'stem_leaf':return stemLeafControl(spec,label,onChange);default:return null}
+ switch(type){case 'straight_line':case 'scatter_plot':case 'line_graph':case 'frequency_polygon':case 'cumulative_frequency':case 'nonlinear_graph':case 'best_fit_line':return chartTool(spec,label,onChange);case 'bar_chart':case 'histogram':return heightsControl(spec,label,onChange);case 'pie_chart':return pieControl(spec,label,onChange);case 'box_plot':return boxPlotControl(spec,label,onChange);case 'stem_leaf':return stemLeafControl(spec,label,onChange);case 'axis_setup':return axisSetupControl(spec,label,onChange);case 'comparative_bar_chart':case 'stacked_bar_chart':return multiSeriesControl(spec,label,onChange);case 'back_to_back_stem_leaf':return backToBackControl(spec,label,onChange);case 'transformation':return transformControl(spec,label,onChange);case 'construction':return constructionControl(spec,label,onChange);default:return null}
 }
 function model(spec){
  const control=create({...spec,data_table:undefined},'Model diagram',()=>{});if(!control||!control.setResponse)return null;
- control.node.classList.add('graph-model');control.setResponse(spec.answer);
+ control.node.classList.add('graph-model');control.setResponse(spec.model_answer||spec.answer);
  control.node.querySelectorAll('input,select,button').forEach(f=>{f.disabled=true;f.removeAttribute('placeholder')});
  if((spec.answer_type||spec.type)==='pie_chart'){
   const key=el('div','graph-pie-key');spec.categories.forEach((name,i)=>{const item=el('span','graph-key-item'),swatch=el('span','graph-swatch');swatch.style.background=palette[i%palette.length];item.append(swatch,el('span','',String(name)+' '+spec.answer[i]+'°'));key.append(item)});control.node.append(key);
  }
- const canvas=control.node.querySelector('canvas');if(canvas)canvas.setAttribute('aria-label','Correct model diagram: '+JSON.stringify(spec.answer));
+ const canvas=control.node.querySelector('canvas');if(canvas)canvas.setAttribute('aria-label','Correct model diagram: '+JSON.stringify(spec.model_answer||spec.answer));
  return control.node;
 }
-return Object.freeze({create,model,has:t=>types.has(t),axisConfig,snap,onAxis,clipLine,drawFourQuadrantAxes});
+return Object.freeze({create,model,has:t=>types.has(t),axisConfig,snap,onAxis,clipLine,drawFourQuadrantAxes,geometryLayout});
 });

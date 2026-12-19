@@ -1,0 +1,1680 @@
+[
+  {
+    "prompt": "Choose and label axes for a scatter graph of revision time against test score. Put revision time on the horizontal axis.",
+    "answer_type": "axis_setup",
+    "answer": {
+      "x": {
+        "min": 0,
+        "max": 5,
+        "step": 1,
+        "tick": 1,
+        "label": "Revision time (hours)"
+      },
+      "y": {
+        "min": 0,
+        "max": 100,
+        "step": 10,
+        "tick": 10,
+        "label": "Test score (%)"
+      }
+    },
+    "solution": "A suitable horizontal scale is 0–5 hours in steps of 1. A suitable vertical scale is 0–100% in steps of 10. Other efficient scales are accepted.",
+    "label_options": [
+      "Test score (%)",
+      "Revision time (hours)",
+      "Time (minutes)",
+      "Frequency"
+    ],
+    "axis_rules": {
+      "x": {
+        "labels": [
+          "Revision time (hours)"
+        ],
+        "values": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "allowed_ticks": [
+          0.5,
+          1,
+          2
+        ],
+        "min_intervals": 3,
+        "max_intervals": 12,
+        "min_utilisation": 0.55
+      },
+      "y": {
+        "labels": [
+          "Test score (%)"
+        ],
+        "values": [
+          25,
+          38,
+          49,
+          67,
+          81
+        ],
+        "allowed_ticks": [
+          10,
+          20
+        ],
+        "min_intervals": 3,
+        "max_intervals": 12,
+        "min_utilisation": 0.55
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Revision time (hours)",
+        "Test score (%)"
+      ],
+      "rows": [
+        [
+          1,
+          25
+        ],
+        [
+          2,
+          38
+        ],
+        [
+          3,
+          49
+        ],
+        [
+          4,
+          67
+        ],
+        [
+          5,
+          81
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Choose suitable axes for a graph of a plant’s height over time. Use days on the horizontal axis.",
+    "answer_type": "axis_setup",
+    "answer": {
+      "x": {
+        "min": 0,
+        "max": 10,
+        "step": 2,
+        "tick": 2,
+        "label": "Time (days)"
+      },
+      "y": {
+        "min": 0,
+        "max": 20,
+        "step": 2,
+        "tick": 2,
+        "label": "Height (cm)"
+      }
+    },
+    "solution": "Use time on the horizontal axis and height on the vertical axis. The model uses steps of 2; other efficient permitted scales are accepted.",
+    "label_options": [
+      "Time (days)",
+      "Height (cm)",
+      "Height (m)",
+      "Frequency"
+    ],
+    "axis_rules": {
+      "x": {
+        "labels": [
+          "Time (days)"
+        ],
+        "values": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "allowed_ticks": [
+          1,
+          2,
+          5
+        ],
+        "min_intervals": 3,
+        "max_intervals": 12,
+        "min_utilisation": 0.55
+      },
+      "y": {
+        "labels": [
+          "Height (cm)"
+        ],
+        "values": [
+          4,
+          6,
+          9,
+          12,
+          16,
+          18
+        ],
+        "allowed_ticks": [
+          2,
+          5
+        ],
+        "min_intervals": 3,
+        "max_intervals": 12,
+        "min_utilisation": 0.55
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Time (days)",
+        "Height (cm)"
+      ],
+      "rows": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Choose and label the axes, then plot and join the plant height data.",
+    "answer_type": "axis_setup",
+    "answer": {
+      "x": {
+        "min": 0,
+        "max": 10,
+        "step": 2,
+        "tick": 2,
+        "label": "Time (days)"
+      },
+      "y": {
+        "min": 0,
+        "max": 20,
+        "step": 2,
+        "tick": 2,
+        "label": "Height (cm)"
+      },
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          18
+        ]
+      ]
+    },
+    "solution": "One efficient scale uses time from 0 to 10 days in steps of 2 and height from 0 to 20 cm in steps of 2. Plot each of the six data pairs and join them in time order.",
+    "label_options": [
+      "Time (days)",
+      "Height (cm)",
+      "Height (m)",
+      "Frequency"
+    ],
+    "axis_rules": {
+      "x": {
+        "labels": [
+          "Time (days)"
+        ],
+        "values": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10
+        ],
+        "allowed_ticks": [
+          1,
+          2,
+          5
+        ],
+        "min_intervals": 3,
+        "max_intervals": 12,
+        "min_utilisation": 0.55
+      },
+      "y": {
+        "labels": [
+          "Height (cm)"
+        ],
+        "values": [
+          4,
+          6,
+          9,
+          12,
+          16,
+          18
+        ],
+        "allowed_ticks": [
+          2,
+          5
+        ],
+        "min_intervals": 3,
+        "max_intervals": 12,
+        "min_utilisation": 0.55
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Time (days)",
+        "Height (cm)"
+      ],
+      "rows": [
+        [
+          0,
+          4
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          12
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          10,
+          18
+        ]
+      ]
+    },
+    "plot_steps": {
+      "x": 1,
+      "y": 1
+    },
+    "plot_kind": "line_graph"
+  },
+  {
+    "prompt": "Draw a reasonable line of best fit for the scatter graph. Select two points on your proposed line.",
+    "answer_type": "best_fit_line",
+    "answer": [
+      [
+        1,
+        19
+      ],
+      [
+        8,
+        79
+      ]
+    ],
+    "solution": "A reasonable line increases by about 60 percentage points over seven hours. It follows the trend through the middle of the points. The marking accepts nearby lines.",
+    "scatter_points": [
+      [
+        1,
+        22
+      ],
+      [
+        2,
+        31
+      ],
+      [
+        3,
+        36
+      ],
+      [
+        4,
+        49
+      ],
+      [
+        5,
+        55
+      ],
+      [
+        6,
+        64
+      ],
+      [
+        7,
+        66
+      ],
+      [
+        8,
+        83
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 9,
+        "step": 1,
+        "tick": 1,
+        "label": "Revision time (hours)"
+      },
+      "y": {
+        "min": 0,
+        "max": 90,
+        "step": 1,
+        "tick": 10,
+        "label": "Test score (%)"
+      }
+    },
+    "fit_anchors": [
+      1,
+      8
+    ],
+    "tolerance": 7,
+    "minimum_span": 4
+  },
+  {
+    "prompt": "Draw a reasonable line of best fit for the negative correlation.",
+    "answer_type": "best_fit_line",
+    "answer": [
+      [
+        1,
+        78
+      ],
+      [
+        8,
+        24
+      ]
+    ],
+    "solution": "The line slopes down from approximately (1, 78) to (8, 24); other nearby lines following the trend are acceptable.",
+    "scatter_points": [
+      [
+        1,
+        77
+      ],
+      [
+        2,
+        72
+      ],
+      [
+        3,
+        61
+      ],
+      [
+        4,
+        58
+      ],
+      [
+        5,
+        44
+      ],
+      [
+        6,
+        39
+      ],
+      [
+        7,
+        31
+      ],
+      [
+        8,
+        23
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 9,
+        "step": 1,
+        "tick": 1,
+        "label": "Age (years)"
+      },
+      "y": {
+        "min": 0,
+        "max": 90,
+        "step": 1,
+        "tick": 10,
+        "label": "Value (£)"
+      }
+    },
+    "fit_anchors": [
+      1,
+      8
+    ],
+    "tolerance": 6,
+    "minimum_span": 4
+  },
+  {
+    "prompt": "Draw a comparative bar chart for the survey.",
+    "answer_type": "comparative_bar_chart",
+    "answer": [
+      [
+        8,
+        6
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        6,
+        9
+      ]
+    ],
+    "solution": "For each sport, draw two adjacent bars using the two frequencies. Keep the two series distinct.",
+    "categories": [
+      "Football",
+      "Tennis",
+      "Swimming"
+    ],
+    "series": [
+      "Year 7",
+      "Year 8"
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 3,
+        "step": 1,
+        "tick": 1,
+        "label": "Category"
+      },
+      "y": {
+        "min": 0,
+        "max": 12,
+        "step": 1,
+        "tick": 1,
+        "label": "Frequency"
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Category",
+        "Year 7",
+        "Year 8"
+      ],
+      "rows": [
+        [
+          "Football",
+          8,
+          6
+        ],
+        [
+          "Tennis",
+          4,
+          7
+        ],
+        [
+          "Swimming",
+          6,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw a stacked bar chart of the transport survey.",
+    "answer_type": "stacked_bar_chart",
+    "answer": [
+      [
+        5,
+        3,
+        2
+      ],
+      [
+        4,
+        5,
+        3
+      ],
+      [
+        6,
+        2,
+        4
+      ]
+    ],
+    "solution": "The coloured segment heights are the individual frequencies; the complete stacks reach 10, 12 and 12.",
+    "categories": [
+      "Monday",
+      "Tuesday",
+      "Wednesday"
+    ],
+    "series": [
+      "Bus",
+      "Walk",
+      "Car"
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 3,
+        "step": 1,
+        "tick": 1,
+        "label": "Category"
+      },
+      "y": {
+        "min": 0,
+        "max": 14,
+        "step": 1,
+        "tick": 1,
+        "label": "Frequency"
+      }
+    },
+    "data_table": {
+      "headers": [
+        "Category",
+        "Bus",
+        "Walk",
+        "Car"
+      ],
+      "rows": [
+        [
+          "Monday",
+          5,
+          3,
+          2
+        ],
+        [
+          "Tuesday",
+          4,
+          5,
+          3
+        ],
+        [
+          "Wednesday",
+          6,
+          2,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "prompt": "Draw a back-to-back stem-and-leaf diagram. Group A: 12, 17, 20, 22, 22, 31. Group B: 11, 15, 23, 28, 31, 36.",
+    "answer_type": "back_to_back_stem_leaf",
+    "answer": [
+      [
+        [
+          7,
+          2
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      [
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          3,
+          8
+        ]
+      ],
+      [
+        [
+          1
+        ],
+        [
+          1,
+          6
+        ]
+      ]
+    ],
+    "solution": "Keep repeated values. Left leaves descend towards the stem; right leaves increase away from the stem.",
+    "stems": [
+      1,
+      2,
+      3
+    ],
+    "sides": [
+      "Group A",
+      "Group B"
+    ],
+    "key": "2 | 1 | 5 represents 12 in A and 15 in B"
+  },
+  {
+    "prompt": "Plot y = x² − 1 for x = −3, −2, −1, 0, 1, 2, 3.",
+    "answer_type": "nonlinear_graph",
+    "answer": [
+      [
+        -3,
+        8
+      ],
+      [
+        -2,
+        3
+      ],
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "solution": "Substitute each x. The vertex is (0, −1); the graph is symmetric about the y-axis.",
+    "graph": {
+      "x": {
+        "min": -4,
+        "max": 4,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -2,
+        "max": 10,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Plot y = −x² + 4 for integer x from −3 to 3.",
+    "answer_type": "nonlinear_graph",
+    "answer": [
+      [
+        -3,
+        -5
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        -1,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        -5
+      ]
+    ],
+    "solution": "The graph opens downwards, with maximum at (0, 4) and roots x = −2 and x = 2.",
+    "graph": {
+      "x": {
+        "min": -4,
+        "max": 4,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -6,
+        "max": 6,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Plot y = x³ for x = −2, −1, 0, 1, 2.",
+    "answer_type": "nonlinear_graph",
+    "answer": [
+      [
+        -2,
+        -8
+      ],
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        8
+      ]
+    ],
+    "solution": "The points are (−2, −8), (−1, −1), (0, 0), (1, 1) and (2, 8).",
+    "graph": {
+      "x": {
+        "min": -3,
+        "max": 3,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -9,
+        "max": 9,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Plot y = 4/x for x = −4, −2, −1, 1, 2, 4. Do not join across x = 0.",
+    "answer_type": "nonlinear_graph",
+    "answer": [
+      [
+        -4,
+        -1
+      ],
+      [
+        -2,
+        -2
+      ],
+      [
+        -1,
+        -4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "solution": "The reciprocal graph has two separate branches; x = 0 is undefined.",
+    "graph": {
+      "x": {
+        "min": -5,
+        "max": 5,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -5,
+        "max": 5,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "breaks": [
+      0
+    ]
+  },
+  {
+    "prompt": "Plot y = 2ˣ for x = −2, −1, 0, 1, 2, 3.",
+    "answer_type": "nonlinear_graph",
+    "answer": [
+      [
+        -2,
+        0.25
+      ],
+      [
+        -1,
+        0.5
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        8
+      ]
+    ],
+    "solution": "Values are 0.25, 0.5, 1, 2, 4 and 8. The curve increases.",
+    "graph": {
+      "x": {
+        "min": -3,
+        "max": 4,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": 0,
+        "max": 9,
+        "step": 0.25,
+        "tick": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Plot y = sin x for x = 0°, 30°, 60°, ..., 360°. Use values rounded to 2 decimal places.",
+    "answer_type": "nonlinear_graph",
+    "answer": [
+      [
+        0,
+        0.0
+      ],
+      [
+        30,
+        0.5
+      ],
+      [
+        60,
+        0.87
+      ],
+      [
+        90,
+        1.0
+      ],
+      [
+        120,
+        0.87
+      ],
+      [
+        150,
+        0.5
+      ],
+      [
+        180,
+        0.0
+      ],
+      [
+        210,
+        -0.5
+      ],
+      [
+        240,
+        -0.87
+      ],
+      [
+        270,
+        -1.0
+      ],
+      [
+        300,
+        -0.87
+      ],
+      [
+        330,
+        -0.5
+      ],
+      [
+        360,
+        -0.0
+      ]
+    ],
+    "solution": "The curve has turning points at (90°, 1) and (270°, −1), and crosses the horizontal axis at 0°, 180° and 360°.",
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 360,
+        "step": 30,
+        "tick": 60,
+        "label": "Angle (°)"
+      },
+      "y": {
+        "min": -1.2,
+        "max": 1.2,
+        "step": 0.01,
+        "tick": 0.4,
+        "label": "y"
+      }
+    },
+    "tolerance": 0.05
+  },
+  {
+    "prompt": "Translate triangle ABC by the vector (5, −2).",
+    "answer_type": "transformation",
+    "answer": [
+      [
+        1,
+        -1
+      ],
+      [
+        3,
+        -1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "solution": "Add 5 to every x-coordinate and subtract 2 from every y-coordinate.",
+    "source_polygon": [
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -4,
+        3
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    }
+  },
+  {
+    "prompt": "Reflect triangle ABC in the y-axis.",
+    "answer_type": "transformation",
+    "answer": [
+      [
+        4,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        4,
+        3
+      ]
+    ],
+    "solution": "The x-coordinates change sign while y-coordinates stay unchanged.",
+    "source_polygon": [
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -4,
+        3
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "guide_objects": [
+      {
+        "kind": "line",
+        "a": [
+          0,
+          -8
+        ],
+        "b": [
+          0,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Rotate triangle ABC 90° clockwise about the origin.",
+    "answer_type": "transformation",
+    "answer": [
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "solution": "Under a 90° clockwise rotation about the origin, (x, y) becomes (y, −x).",
+    "source_polygon": [
+      [
+        -4,
+        1
+      ],
+      [
+        -2,
+        1
+      ],
+      [
+        -4,
+        3
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "guide_objects": [
+      {
+        "kind": "point",
+        "a": [
+          0,
+          0
+        ],
+        "label": "Centre"
+      }
+    ]
+  },
+  {
+    "prompt": "Enlarge triangle ABC by scale factor −2 about the origin.",
+    "answer_type": "transformation",
+    "answer": [
+      [
+        4,
+        -2
+      ],
+      [
+        2,
+        -2
+      ],
+      [
+        4,
+        -4
+      ]
+    ],
+    "solution": "Multiply both coordinates by −2; the image lies on the opposite side of the centre and doubles in size.",
+    "source_polygon": [
+      [
+        -2,
+        1
+      ],
+      [
+        -1,
+        1
+      ],
+      [
+        -2,
+        2
+      ]
+    ],
+    "graph": {
+      "x": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": -8,
+        "max": 8,
+        "step": 1,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "guide_objects": [
+      {
+        "kind": "point",
+        "a": [
+          0,
+          0
+        ],
+        "label": "Centre"
+      }
+    ]
+  },
+  {
+    "prompt": "Construct the perpendicular bisector of AB. Use the compass tool and then the straightedge.",
+    "answer_type": "construction",
+    "answer": [
+      {
+        "kind": "line",
+        "a": [
+          6,
+          1
+        ],
+        "b": [
+          6,
+          8
+        ]
+      }
+    ],
+    "solution": "Use compass circles of equal radius greater than 3 cm, centred at A and B. Join their intersections. The bisector is the vertical line x = 6.",
+    "givens": [
+      {
+        "kind": "segment",
+        "a": [
+          3,
+          4
+        ],
+        "b": [
+          9,
+          4
+        ],
+        "labels": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 12,
+        "step": 0.25,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": 0,
+        "max": 10,
+        "step": 0.25,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "show_axes": false,
+    "units": "cm",
+    "tools": [
+      "circle",
+      "line",
+      "segment",
+      "point"
+    ],
+    "tolerance": 0.15,
+    "angle_tolerance": 3,
+    "compass_evidence": {
+      "kind": "perpendicular_bisector",
+      "a": [
+        3,
+        4
+      ],
+      "b": [
+        9,
+        4
+      ]
+    },
+    "model_answer": [
+      {
+        "kind": "circle",
+        "a": [
+          3,
+          4
+        ],
+        "b": [
+          3,
+          8
+        ]
+      },
+      {
+        "kind": "circle",
+        "a": [
+          9,
+          4
+        ],
+        "b": [
+          9,
+          8
+        ]
+      },
+      {
+        "kind": "line",
+        "a": [
+          6,
+          1
+        ],
+        "b": [
+          6,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Construct the perpendicular bisector of vertical segment AB.",
+    "answer_type": "construction",
+    "answer": [
+      {
+        "kind": "line",
+        "a": [
+          1,
+          5
+        ],
+        "b": [
+          11,
+          5
+        ]
+      }
+    ],
+    "solution": "Draw equal-radius circles centred at A and B, then join their intersections. The bisector is y = 5.",
+    "givens": [
+      {
+        "kind": "segment",
+        "a": [
+          6,
+          2
+        ],
+        "b": [
+          6,
+          8
+        ],
+        "labels": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 12,
+        "step": 0.25,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": 0,
+        "max": 10,
+        "step": 0.25,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "show_axes": false,
+    "units": "cm",
+    "tools": [
+      "circle",
+      "line",
+      "segment",
+      "point"
+    ],
+    "tolerance": 0.15,
+    "angle_tolerance": 3,
+    "compass_evidence": {
+      "kind": "perpendicular_bisector",
+      "a": [
+        6,
+        2
+      ],
+      "b": [
+        6,
+        8
+      ]
+    },
+    "model_answer": [
+      {
+        "kind": "circle",
+        "a": [
+          6,
+          2
+        ],
+        "b": [
+          6,
+          6
+        ]
+      },
+      {
+        "kind": "circle",
+        "a": [
+          6,
+          8
+        ],
+        "b": [
+          6,
+          12
+        ]
+      },
+      {
+        "kind": "line",
+        "a": [
+          1,
+          5
+        ],
+        "b": [
+          11,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Construct the bisector of the right angle at O. Include your compass evidence.",
+    "answer_type": "construction",
+    "answer": [
+      {
+        "kind": "ray",
+        "a": [
+          2,
+          2
+        ],
+        "b": [
+          5,
+          5
+        ]
+      }
+    ],
+    "solution": "Draw a circle of radius 3 cm around O, then equal circles at its intersections with the arms. Draw the ray from O through the other intersection.",
+    "givens": [
+      {
+        "kind": "ray",
+        "a": [
+          2,
+          2
+        ],
+        "b": [
+          9,
+          2
+        ],
+        "labels": [
+          "O",
+          "A"
+        ]
+      },
+      {
+        "kind": "ray",
+        "a": [
+          2,
+          2
+        ],
+        "b": [
+          2,
+          9
+        ],
+        "labels": [
+          "",
+          "B"
+        ]
+      }
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 12,
+        "step": 0.25,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": 0,
+        "max": 10,
+        "step": 0.25,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "show_axes": false,
+    "units": "cm",
+    "tools": [
+      "circle",
+      "ray",
+      "line",
+      "point"
+    ],
+    "tolerance": 0.15,
+    "angle_tolerance": 3,
+    "compass_evidence": {
+      "kind": "angle_bisector",
+      "vertex": [
+        2,
+        2
+      ],
+      "arm1": [
+        9,
+        2
+      ],
+      "arm2": [
+        2,
+        9
+      ]
+    },
+    "model_answer": [
+      {
+        "kind": "circle",
+        "a": [
+          2,
+          2
+        ],
+        "b": [
+          5,
+          2
+        ]
+      },
+      {
+        "kind": "circle",
+        "a": [
+          5,
+          2
+        ],
+        "b": [
+          5,
+          5
+        ]
+      },
+      {
+        "kind": "circle",
+        "a": [
+          2,
+          5
+        ],
+        "b": [
+          5,
+          5
+        ]
+      },
+      {
+        "kind": "ray",
+        "a": [
+          2,
+          2
+        ],
+        "b": [
+          5,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "prompt": "Construct triangle ABC above AB, with AC = 3 cm and BC = 5 cm. AB is 4 cm.",
+    "answer_type": "construction",
+    "answer": [
+      {
+        "kind": "segment",
+        "a": [
+          3,
+          3
+        ],
+        "b": [
+          3,
+          6
+        ]
+      },
+      {
+        "kind": "segment",
+        "a": [
+          7,
+          3
+        ],
+        "b": [
+          3,
+          6
+        ]
+      }
+    ],
+    "solution": "Set the compass to 3 cm centred at A and 5 cm centred at B. Their upper intersection is C. Join A to C and B to C.",
+    "givens": [
+      {
+        "kind": "segment",
+        "a": [
+          3,
+          3
+        ],
+        "b": [
+          7,
+          3
+        ],
+        "labels": [
+          "A",
+          "B"
+        ]
+      }
+    ],
+    "graph": {
+      "x": {
+        "min": 0,
+        "max": 12,
+        "step": 0.25,
+        "tick": 1,
+        "label": "x"
+      },
+      "y": {
+        "min": 0,
+        "max": 10,
+        "step": 0.25,
+        "tick": 1,
+        "label": "y"
+      }
+    },
+    "show_axes": false,
+    "units": "cm",
+    "tools": [
+      "circle",
+      "segment",
+      "point"
+    ],
+    "tolerance": 0.15,
+    "model_answer": [
+      {
+        "kind": "circle",
+        "a": [
+          3,
+          3
+        ],
+        "b": [
+          3,
+          6
+        ]
+      },
+      {
+        "kind": "circle",
+        "a": [
+          7,
+          3
+        ],
+        "b": [
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "segment",
+        "a": [
+          3,
+          3
+        ],
+        "b": [
+          3,
+          6
+        ]
+      },
+      {
+        "kind": "segment",
+        "a": [
+          7,
+          3
+        ],
+        "b": [
+          3,
+          6
+        ]
+      }
+    ]
+  }
+]
