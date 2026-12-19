@@ -41,11 +41,13 @@ practice:
   - heading: "Fluency"
     items:
       - prompt: "Convert 5 kg to g."
+        answer_type: number
         answer: 5000
         unit: "g"
         solution: "5 × 1,000 = 5,000 g."
 challenge:
   prompt: "Three bags contain 600 g each. Find their total mass in kg."
+  answer_type: number
   answer: 1.8
   unit: "kg"
   solution: |
@@ -58,4 +60,4 @@ related:
     description: "Recall how to multiply and divide by 1,000."
 ---
 
-Replace this Markdown body with a full explanation, mathematical representations, and common misconceptions. Replace all example questions and ensure the answers and feedback match the new skill.
+See answer-type-guide.md for supported response types, algebraic forms, multipart fields, misconception feedback and diagram inputs. Replace this Markdown body with a full explanation, mathematical representations, and common misconceptions. Replace all example questions and ensure the answers and feedback match the new skill.

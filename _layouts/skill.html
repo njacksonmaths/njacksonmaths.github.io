@@ -55,7 +55,7 @@
 </section>
 <section id="practice">
  <div class="section-heading"><h2>Independent practice</h2><p>{{ practice_total }} questions · increasing challenge</p></div>
- <p class="under" style="margin-bottom:12px">Try each question before checking your answer. You can reveal the worked solution if you get stuck. Enter the number only; any required unit is provided.</p>
+ <p class="under" style="margin-bottom:12px">Try each question before checking your answer. You can reveal the worked solution if you get stuck. Use the answer field or interactive controls provided. Any required numerical unit is shown beside the field.</p>
  <div class="practice-toolbar"><span class="toolbar-count" id="main-count" aria-live="polite">0 of {{ practice_total }} correct</span><div class="toolbar-actions"><button class="reset-btn" id="toggle-solutions" type="button">Show all solutions</button><button class="reset-btn" id="reset" type="button">Reset practice</button></div></div>
  <noscript><div class="noscript">Interactive answer checking requires JavaScript. You can still use the questions and reveal each worked solution.</div></noscript>
  <div id="practice-list" class="practice-list">
@@ -64,7 +64,7 @@
  <div class="practice-group"><h3 class="group-name">{{ group.heading | escape }}<span class="line" aria-hidden="true"></span></h3><div class="practice-grid">
  {% for question in group.items %}
  {% assign question_number = question_number | plus: 1 %}
- <article class="card question" data-answer="{{ question.answer }}" data-q="{{ question_number }}"><div class="question-header"><span class="qnum">{{ question_number }}</span><p class="qtext" id="q-{{ question_number }}">{{ question.prompt | escape }}</p></div><form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Question {{ question_number }} answer" aria-describedby="q-{{ question_number }}">{% if question.unit and question.unit != "" %}<span class="suffix">{{ question.unit | escape }}</span>{% endif %}</label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>{{ question.solution | escape }}</div></details></article>
+ <article class="card question" data-spec="{{ question | jsonify | escape }}" data-q="{{ question_number }}"><div class="question-header"><span class="qnum">{{ question_number }}</span><p class="qtext" id="q-{{ question_number }}">{{ question.prompt | escape }}</p></div><form class="response typed-response"><div class="answer-fields"></div><button type="submit" class="check-btn">Check answer</button></form><p class="feedback" aria-live="polite"></p><details class="solution"><summary>Worked solution</summary><div>{{ question.solution | escape }}</div></details></article>
  {% endfor %}
  </div></div>
  {% endfor %}
@@ -72,9 +72,9 @@
 </section>
 <section id="challenge">
  <div class="section-heading"><h2>Thinking hard</h2></div>
- <article class="card challenge question" data-answer="{{ page.challenge.answer }}" data-q="challenge">
+ <article class="card challenge question" data-spec="{{ page.challenge | jsonify | escape }}" data-q="challenge">
  <h3>{{ page.challenge.prompt | escape }}</h3>
- <form class="response"><label class="input-wrap"><input type="text" inputmode="decimal" autocomplete="off" placeholder="Answer" aria-label="Thinking hard answer">{% if page.challenge.unit and page.challenge.unit != "" %}<span class="suffix">{{ page.challenge.unit | escape }}</span>{% endif %}</label><button type="submit" class="check-btn">Check</button></form><p class="feedback" aria-live="polite"></p>
+ <form class="response typed-response"><div class="answer-fields"></div><button type="submit" class="check-btn">Check answer</button></form><p class="feedback" aria-live="polite"></p>
  <details class="solution"><summary>Worked solution</summary><div>{{ page.challenge.solution | escape }}</div></details>
  </article>
 </section>
@@ -92,6 +92,7 @@
 <footer><span>njacksonmaths · {{ curriculum_entry.path[1] | escape }}</span><a href="{{ '/' | relative_url }}">Back to homepage</a><a href="#top">Back to top ↑</a></footer>
 </main>
 </div>
+<script src="{{ '/assets/js/answer-engine.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/skill.js' | relative_url }}"></script>
 </body>
 </html>
