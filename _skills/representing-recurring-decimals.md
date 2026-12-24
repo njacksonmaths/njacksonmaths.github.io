@@ -277,24 +277,95 @@ related:
 .rp-help{font-size:.9rem;color:#526877;margin:6px 0}
 .rp-result{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
 @media(max-width:480px){.rp-explorer{padding:10px}.rp-panel{padding:10px}.rp-btn{font-size:.87rem}.rp-digit{min-width:38px;min-height:52px}}
+/* Explicit recurring decimal dots — independent of the font's combining-mark placement. */
+.nj-recurring{
+ display:inline-block!important;
+ white-space:nowrap;
+ vertical-align:baseline;
+ font-variant-numeric:tabular-nums;
+ letter-spacing:normal;
+ line-height:inherit!important;
+}
+.nj-recurring-digit{
+ display:inline-block!important;
+ position:relative!important;
+ vertical-align:baseline;
+ line-height:1.05!important;
+ padding-top:.24em;
+ text-align:center;
+ white-space:nowrap;
+}
+.nj-recurring-digit::before{
+ content:"";
+ position:absolute;
+ left:50%;
+ top:.035em;
+ width:.135em;
+ height:.135em;
+ transform:translateX(-50%);
+ background:currentColor;
+ border-radius:50%;
+ pointer-events:none;
+}
+/* The dot-placement activity buttons use a centred CSS circle too. */
+.rp-marker,.frd-marker{
+ display:grid!important;
+ place-items:center;
+ align-self:stretch;
+ width:100%;
+ height:16px;
+ font-size:0!important;
+ line-height:1!important;
+}
+.rp-digit[aria-pressed="true"] .rp-marker::before,
+.frd-digit[aria-pressed="true"] .frd-marker::before{
+ content:"";
+ width:.19rem;
+ height:.19rem;
+ border-radius:50%;
+ background:currentColor;
+}
+/* Native option elements cannot reliably display centred, custom-styled digits.
+   The actual select remains the value source for the shared marking engine. */
+.nj-dot-choice-source{display:none!important}
+.nj-dot-choice-list{display:grid;gap:7px;margin:5px 0}
+.nj-dot-choice{
+ display:flex;
+ gap:9px;
+ align-items:center;
+ border:1px solid #c6d7e1;
+ border-radius:8px;
+ padding:8px 10px;
+ background:#fff;
+ color:inherit;
+ cursor:pointer;
+ min-width:0;
+}
+.nj-dot-choice:hover{background:#f2f8fb}
+.nj-dot-choice:has(input:checked){background:#e7f5f2;border-color:#168578}
+.nj-dot-choice:focus-within{outline:3px solid #278a83;outline-offset:2px}
+.nj-dot-choice input{accent-color:#08786f;width:1rem;height:1rem;flex:0 0 1rem;margin:0}
+.nj-dot-choice-text{min-width:0}
+.nj-dot-choice-list[aria-invalid="true"]{outline:2px solid #a63b25;outline-offset:3px;border-radius:8px}
+
 </style>
 
 <div class="knowledge-text">
 <h3>One dot or two dots?</h3>
 <p>Recurring decimals contain a digit or a block of digits that repeats forever. Dot notation communicates the exact value without writing infinitely many digits.</p>
 <div class="rp-compare">
- <div class="rp-example"><h4>One repeating digit</h4><p class="rp-number">0.777777… = 0.7̇</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span>…</span></div><p>Write the digit once, then place one dot above it.</p></div>
- <div class="rp-example"><h4>Two or more repeating digits</h4><p class="rp-number">0.363636… = 0.3̇6̇</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">36</span><span class="rp-block recurring">36</span><span class="rp-block recurring">36</span><span>…</span></div><p>Write the block once. Place dots above the first and last digits of the block.</p></div>
- <div class="rp-example"><h4>More than two digits in a block</h4><p class="rp-number">0.407407… = 0.4̇07̇</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">407</span><span class="rp-block recurring">407</span><span class="rp-block recurring">407</span><span>…</span></div><p>All digits between and including the dots recur. Keep the zero in the repeating block, even though it is not dotted.</p></div>
+ <div class="rp-example"><h4>One repeating digit</h4><p class="rp-number">0.777777… = <span class="nj-recurring" role="math" aria-label="0 point 7 recurring" data-nj-recurring="0.7̇">0.<span class="nj-recurring-digit">7</span></span></p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span class="rp-block recurring">7</span><span>…</span></div><p>Write the digit once, then place one dot above it.</p></div>
+ <div class="rp-example"><h4>Two or more repeating digits</h4><p class="rp-number">0.363636… = <span class="nj-recurring" role="math" aria-label="0 point 3 6 recurring" data-nj-recurring="0.3̇6̇">0.<span class="nj-recurring-digit">3</span><span class="nj-recurring-digit">6</span></span></p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">36</span><span class="rp-block recurring">36</span><span class="rp-block recurring">36</span><span>…</span></div><p>Write the block once. Place dots above the first and last digits of the block.</p></div>
+ <div class="rp-example"><h4>More than two digits in a block</h4><p class="rp-number">0.407407… = <span class="nj-recurring" role="math" aria-label="0 point 4 0 7 recurring" data-nj-recurring="0.4̇07̇">0.<span class="nj-recurring-digit">4</span>0<span class="nj-recurring-digit">7</span></span></p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">407</span><span class="rp-block recurring">407</span><span class="rp-block recurring">407</span><span>…</span></div><p>All digits between and including the dots recur. Keep the zero in the repeating block, even though it is not dotted.</p></div>
 </div>
 <h3>Some digits may not recur</h3>
 <p>The digits before the repeating block are called the non-repeating prefix. Write them once, without dots. A recurring block can start immediately after the decimal point or after some non-repeating digits.</p>
 <div class="rp-compare">
- <div class="rp-example"><h4>Pure recurring decimal</h4><p class="rp-number">0.2̇7̇ = 0.272727…</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span>…</span></div><p>There are no non-repeating decimal digits.</p></div>
- <div class="rp-example"><h4>Mixed recurring decimal</h4><p class="rp-number">0.042̇7̇ = 0.04272727…</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block">0</span><span class="rp-block">4</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span>…</span></div><p>Write 04 once. Then repeat the block 27.</p></div>
+ <div class="rp-example"><h4>Pure recurring decimal</h4><p class="rp-number"><span class="nj-recurring" role="math" aria-label="0 point 2 7 recurring" data-nj-recurring="0.2̇7̇">0.<span class="nj-recurring-digit">2</span><span class="nj-recurring-digit">7</span></span> = 0.272727…</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span>…</span></div><p>There are no non-repeating decimal digits.</p></div>
+ <div class="rp-example"><h4>Mixed recurring decimal</h4><p class="rp-number"><span class="nj-recurring" role="math" aria-label="0 point 0 4 then 2 7 recurring" data-nj-recurring="0.042̇7̇">0.04<span class="nj-recurring-digit">2</span><span class="nj-recurring-digit">7</span></span> = 0.04272727…</p><div class="rp-seq" aria-hidden="true"><span>0.</span><span class="rp-block">0</span><span class="rp-block">4</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span class="rp-block recurring">27</span><span>…</span></div><p>Write 04 once. Then repeat the block 27.</p></div>
 </div>
 <h3>Use the shortest notation</h3>
-<div class="mx-model"><p class="rp-number">0.1̇212̇ = 0.121̇2̇ = 0.1̇2̇</p><p>All three represent 0.12121212… exactly. The last notation is shortest because the recurring block begins at the first decimal digit and consists of just 12. Avoid writing unnecessary repeated digits.</p></div>
+<div class="mx-model"><p class="rp-number"><span class="nj-recurring" role="math" aria-label="0 point 1 2 1 2 recurring" data-nj-recurring="0.1̇212̇">0.<span class="nj-recurring-digit">1</span>21<span class="nj-recurring-digit">2</span></span> = <span class="nj-recurring" role="math" aria-label="0 point 1 2 then 1 2 recurring" data-nj-recurring="0.121̇2̇">0.12<span class="nj-recurring-digit">1</span><span class="nj-recurring-digit">2</span></span> = <span class="nj-recurring" role="math" aria-label="0 point 1 2 recurring" data-nj-recurring="0.1̇2̇">0.<span class="nj-recurring-digit">1</span><span class="nj-recurring-digit">2</span></span></p><p>All three represent 0.12121212… exactly. The last notation is shortest because the recurring block begins at the first decimal digit and consists of just 12. Avoid writing unnecessary repeated digits.</p></div>
 <h3>Build a recurring decimal</h3>
 <p>For each example, assume the displayed pattern continues forever. Select how many decimal digits to keep, then select the digit or digits that should have dots above them. Aim for the shortest exact notation.</p>
 <div class="rp-explorer" id="rp-explorer">
@@ -304,7 +375,7 @@ related:
  <div class="rp-panel"><h4>3. Review your answer</h4><div class="rp-controls"><button type="button" class="rp-btn secondary" id="rp-hint">Get a hint</button><button type="button" class="rp-btn secondary" id="rp-reveal">Reveal answer</button></div><p class="rp-help" id="rp-help" aria-live="polite"></p><div class="rp-result" id="rp-result" aria-live="polite"></div></div>
  <noscript><p>The activity requires JavaScript. Use the worked examples and independent practice below.</p></noscript>
 </div>
-<div class="warning"><strong>Common mistake:</strong> putting dots above every digit of a long recurring block. For 0.123123…, the correct notation is 0.1̇23̇. Only the first and last digits need a dot. Also remember a leading zero inside a repeating block must remain, for example 0.0̇9̇ = 0.090909….</div>
+<div class="warning"><strong>Common mistake:</strong> putting dots above every digit of a long recurring block. For 0.123123…, the correct notation is <span class="nj-recurring" role="math" aria-label="0 point 1 2 3 recurring" data-nj-recurring="0.1̇23̇">0.<span class="nj-recurring-digit">1</span>2<span class="nj-recurring-digit">3</span></span>. Only the first and last digits need a dot. Also remember a leading zero inside a repeating block must remain, for example <span class="nj-recurring" role="math" aria-label="0 point 0 9 recurring" data-nj-recurring="0.0̇9̇">0.<span class="nj-recurring-digit">0</span><span class="nj-recurring-digit">9</span></span> = 0.090909….</div>
 <div class="recap" id="prerequisite"><strong>Before you begin</strong><p>Recall that a terminating decimal ends, whereas a recurring decimal has a non-zero repeating block that continues indefinitely.</p></div>
 </div>
 <script>
@@ -408,6 +479,114 @@ function setup(){
  round.addEventListener('change',load);next.addEventListener('click',()=>{round.value=String((Number(round.value)+1)%rounds.length);load();});reset.addEventListener('click',load);load();
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+})();
+
+</script>
+
+
+<script>
+/* Render dot notation as visual marks without altering the original answer strings. */
+(function(){
+'use strict';
+const DOT='\u0307';
+const pattern=/[0-9]+\.(?:[0-9]\u0307?)+/g;
+const skip='script,style,textarea,select,option,input,noscript,pre,code,math,svg,[contenteditable],.nj-recurring';
+const choices=new Map();
+let serial=0;
+function notationParts(value){
+ const [whole,decimal]=String(value).split('.');
+ if(!whole||!decimal||!/^(?:[0-9]\u0307?)+$/.test(decimal)||!decimal.includes(DOT))return null;
+ const digits=[];for(const ch of decimal){if(ch===DOT){if(!digits.length)return null;digits.at(-1).dotted=true;}else digits.push({value:ch,dotted:false});}
+ const indices=digits.map((v,i)=>v.dotted?i:-1).filter(i=>i>=0);
+ const first=indices[0],last=indices.at(-1);
+ const spoken=whole+' point '+digits.slice(0,first).map(x=>x.value).join(' ')+(first?' then ':'')+digits.slice(first,last+1).map(x=>x.value).join(' ')+' recurring'+(last<digits.length-1?' followed by '+digits.slice(last+1).map(x=>x.value).join(' '):'');
+ return {whole,digits,spoken:spoken.replace(/\s+/g,' ').trim()};
+}
+function splitText(text){
+ const chunks=[];let pos=0;
+ for(const match of String(text).matchAll(pattern)){if(!match[0].includes(DOT))continue;if(match.index>pos)chunks.push({text:text.slice(pos,match.index)});chunks.push({notation:match[0]});pos=match.index+match[0].length;}
+ if(pos<text.length)chunks.push({text:text.slice(pos)});
+ return chunks;
+}
+function makeNotation(value){
+ const p=notationParts(value);
+ if(!p)return document.createTextNode(value);
+ const span=document.createElement('span');span.className='nj-recurring';span.setAttribute('role','math');span.setAttribute('aria-label',p.spoken);span.dataset.njRecurring=value;
+ span.append(document.createTextNode(p.whole+'.'));
+ for(const digit of p.digits){
+  if(!digit.dotted){span.append(document.createTextNode(digit.value));continue;}
+  const mark=document.createElement('span');mark.className='nj-recurring-digit';mark.textContent=digit.value;span.append(mark);
+ }
+ return span;
+}
+function renderText(node){
+ if(!node.nodeValue||!node.nodeValue.includes(DOT)||node.parentElement?.closest(skip))return;
+ const chunks=splitText(node.nodeValue);
+ if(!chunks.some(v=>v.notation))return;
+ const fragment=document.createDocumentFragment();
+ for(const piece of chunks)fragment.append(piece.notation?makeNotation(piece.notation):document.createTextNode(piece.text));
+ node.replaceWith(fragment);
+}
+function renderTree(node){
+ if(!node)return;
+ if(node.nodeType===3){renderText(node);return;}
+ if(node.nodeType!==1&&node.nodeType!==11)return;
+ if(node.nodeType===1&&node.closest(skip))return;
+ const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+ const pending=[];while(walker.nextNode())pending.push(walker.currentNode);
+ for(const textNode of pending)renderText(textNode);
+}
+function syncChoice(select,entry){
+ for(const r of entry.radios){r.checked=r.value===select.value;r.disabled=select.disabled;}
+ const invalid=select.getAttribute('aria-invalid')==='true';
+ if(invalid&&entry.list.getAttribute('aria-invalid')!=='true')entry.list.setAttribute('aria-invalid','true');
+ if(!invalid&&entry.list.hasAttribute('aria-invalid'))entry.list.removeAttribute('aria-invalid');
+}
+function enhanceChoice(select){
+ if(choices.has(select)||![...select.options].some(o=>o.textContent.includes(DOT)))return;
+ const list=document.createElement('div');list.className='nj-dot-choice-list';list.setAttribute('role','radiogroup');list.setAttribute('aria-label',select.getAttribute('aria-label')||'Choose an answer');
+ const name='nj-dot-choice-'+(++serial),radios=[];
+ for(const option of select.options){
+  if(!option.value)continue;
+  const label=document.createElement('label');label.className='nj-dot-choice';
+  const radio=document.createElement('input');radio.type='radio';radio.name=name;radio.value=option.value;radio.disabled=select.disabled||option.disabled;
+  const text=document.createElement('span');text.className='nj-dot-choice-text';text.textContent=option.textContent;
+  radio.addEventListener('change',()=>{if(radio.checked){select.value=radio.value;select.dispatchEvent(new Event('change',{bubbles:true}));}});
+  label.append(radio,text);list.append(label);radios.push(radio);
+ }
+ const entry={list,radios};choices.set(select,entry);
+ select.classList.add('nj-dot-choice-source');select.hidden=true;select.setAttribute('aria-hidden','true');select.tabIndex=-1;
+ select.after(list);
+ select.addEventListener('change',()=>syncChoice(select,entry));
+ syncChoice(select,entry);renderTree(list);
+}
+function updateChoices(){
+ for(const select of document.querySelectorAll('select.answer-select'))enhanceChoice(select);
+ for(const [select,entry] of choices){if(!select.isConnected){choices.delete(select);continue;}syncChoice(select,entry);}
+}
+function start(){
+ if(!document.body)return;
+ renderTree(document.body);updateChoices();
+ if(typeof MutationObserver==='function'){
+  const observer=new MutationObserver(records=>{
+   for(const change of records){
+    if(change.type==='characterData')renderText(change.target);
+    else if(change.type==='childList')for(const node of change.addedNodes)renderTree(node);
+   }
+   updateChoices();
+  });
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-invalid','disabled']});
+ }
+ // The skill layout resets the hidden original select; synchronise the visible radios
+ // after its existing click/reset handlers have run.
+ document.addEventListener('click',event=>{
+  if(event.target.closest?.('#reset'))Promise.resolve().then(updateChoices);
+ });
+ document.addEventListener('reset',()=>Promise.resolve().then(updateChoices));
+}
+if(typeof module==='object'&&module.exports)module.exports={notationParts,splitText,makeNotation,renderText,renderTree,enhanceChoice,syncChoice,updateChoices};
+if(typeof document==='undefined')return;
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 
 </script>

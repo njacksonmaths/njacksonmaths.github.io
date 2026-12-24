@@ -263,17 +263,88 @@ related:
 .pc-result,.pc-raw{display:flex;align-items:center;flex-wrap:wrap;gap:9px;font-weight:750;font-size:1.25rem;color:#075d55;line-height:1.8}
 .pc-raw{font-size:1.1rem;color:#23445e;margin:10px 0}
 @media(max-width:480px){.pc-explorer{padding:10px}.pc-panel{padding:10px}.pc-btn{font-size:.87rem}.pc-equations{font-size:.92rem}}
+/* Explicit recurring decimal dots — independent of the font's combining-mark placement. */
+.nj-recurring{
+ display:inline-block!important;
+ white-space:nowrap;
+ vertical-align:baseline;
+ font-variant-numeric:tabular-nums;
+ letter-spacing:normal;
+ line-height:inherit!important;
+}
+.nj-recurring-digit{
+ display:inline-block!important;
+ position:relative!important;
+ vertical-align:baseline;
+ line-height:1.05!important;
+ padding-top:.24em;
+ text-align:center;
+ white-space:nowrap;
+}
+.nj-recurring-digit::before{
+ content:"";
+ position:absolute;
+ left:50%;
+ top:.035em;
+ width:.135em;
+ height:.135em;
+ transform:translateX(-50%);
+ background:currentColor;
+ border-radius:50%;
+ pointer-events:none;
+}
+/* The dot-placement activity buttons use a centred CSS circle too. */
+.rp-marker,.frd-marker{
+ display:grid!important;
+ place-items:center;
+ align-self:stretch;
+ width:100%;
+ height:16px;
+ font-size:0!important;
+ line-height:1!important;
+}
+.rp-digit[aria-pressed="true"] .rp-marker::before,
+.frd-digit[aria-pressed="true"] .frd-marker::before{
+ content:"";
+ width:.19rem;
+ height:.19rem;
+ border-radius:50%;
+ background:currentColor;
+}
+/* Native option elements cannot reliably display centred, custom-styled digits.
+   The actual select remains the value source for the shared marking engine. */
+.nj-dot-choice-source{display:none!important}
+.nj-dot-choice-list{display:grid;gap:7px;margin:5px 0}
+.nj-dot-choice{
+ display:flex;
+ gap:9px;
+ align-items:center;
+ border:1px solid #c6d7e1;
+ border-radius:8px;
+ padding:8px 10px;
+ background:#fff;
+ color:inherit;
+ cursor:pointer;
+ min-width:0;
+}
+.nj-dot-choice:hover{background:#f2f8fb}
+.nj-dot-choice:has(input:checked){background:#e7f5f2;border-color:#168578}
+.nj-dot-choice:focus-within{outline:3px solid #278a83;outline-offset:2px}
+.nj-dot-choice input{accent-color:#08786f;width:1rem;height:1rem;flex:0 0 1rem;margin:0}
+.nj-dot-choice-text{min-width:0}
+.nj-dot-choice-list[aria-invalid="true"]{outline:2px solid #a63b25;outline-offset:3px;border-radius:8px}
+
 </style>
 
 <div class="knowledge-text">
 <h3>What is a pure recurring decimal?</h3>
-<p>The repeating block begins immediately after the decimal point. For example, 0.6̇ and 0.2̇7̇ are pure recurring decimals. In contrast, 0.16̇ has a non-repeating 1 before the repeating 6: this is a mixed recurring decimal.</p>
+<p>The repeating block begins immediately after the decimal point. For example, <span class="nj-recurring" role="math" aria-label="0 point 6 recurring" data-nj-recurring="0.6̇">0.<span class="nj-recurring-digit">6</span></span> and <span class="nj-recurring" role="math" aria-label="0 point 2 7 recurring" data-nj-recurring="0.2̇7̇">0.<span class="nj-recurring-digit">2</span><span class="nj-recurring-digit">7</span></span> are pure recurring decimals. In contrast, <span class="nj-recurring" role="math" aria-label="0 point 1 then 6 recurring" data-nj-recurring="0.16̇">0.1<span class="nj-recurring-digit">6</span></span> has a non-repeating 1 before the repeating 6: this is a mixed recurring decimal.</p>
 <h3>The algebraic subtraction method</h3>
 <p>Let x equal the recurring decimal. Multiply by a power of ten to move exactly one complete repeating block to the left of the decimal point. The repeating tails will then match exactly, so subtracting the original equation eliminates them.</p>
-<div class="pc-grid"><div class="pc-example"><h4>One-digit block</h4><p>Let x = 0.6̇. Multiply by 10.</p><div class="pc-scroll"><div class="pc-equations" aria-label="10 x equals 6 point 6 recurring. Subtract x equals 0 point 6 recurring. Result 9 x equals 6."><div class="pc-row"><span class="pc-lhs">10x</span><span class="pc-equals">=</span><span class="pc-integer">6.</span><span class="pc-tail">666…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">0.</span><span class="pc-tail">666…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">9x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">6</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="6 over 9"><span class="mx-top" aria-hidden="true">6</span><span class="mx-bottom" aria-hidden="true">9</span></span> = <span class="mx-fraction" aria-label="2 over 3"><span class="mx-top" aria-hidden="true">2</span><span class="mx-bottom" aria-hidden="true">3</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div><div class="pc-example"><h4>Two-digit block</h4><p>Let x = 0.2̇7̇. Multiply by 100.</p><div class="pc-scroll"><div class="pc-equations" aria-label="100 x equals 27 point 27 recurring. Subtract x equals 0 point 27 recurring. Result 99 x equals 27."><div class="pc-row"><span class="pc-lhs">100x</span><span class="pc-equals">=</span><span class="pc-integer">27.</span><span class="pc-tail">272727…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">0.</span><span class="pc-tail">272727…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">99x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">27</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="27 over 99"><span class="mx-top" aria-hidden="true">27</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="3 over 11"><span class="mx-top" aria-hidden="true">3</span><span class="mx-bottom" aria-hidden="true">11</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div></div>
+<div class="pc-grid"><div class="pc-example"><h4>One-digit block</h4><p>Let x = <span class="nj-recurring" role="math" aria-label="0 point 6 recurring" data-nj-recurring="0.6̇">0.<span class="nj-recurring-digit">6</span></span>. Multiply by 10.</p><div class="pc-scroll"><div class="pc-equations" aria-label="10 x equals 6 point 6 recurring. Subtract x equals 0 point 6 recurring. Result 9 x equals 6."><div class="pc-row"><span class="pc-lhs">10x</span><span class="pc-equals">=</span><span class="pc-integer">6.</span><span class="pc-tail">666…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">0.</span><span class="pc-tail">666…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">9x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">6</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="6 over 9"><span class="mx-top" aria-hidden="true">6</span><span class="mx-bottom" aria-hidden="true">9</span></span> = <span class="mx-fraction" aria-label="2 over 3"><span class="mx-top" aria-hidden="true">2</span><span class="mx-bottom" aria-hidden="true">3</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div><div class="pc-example"><h4>Two-digit block</h4><p>Let x = <span class="nj-recurring" role="math" aria-label="0 point 2 7 recurring" data-nj-recurring="0.2̇7̇">0.<span class="nj-recurring-digit">2</span><span class="nj-recurring-digit">7</span></span>. Multiply by 100.</p><div class="pc-scroll"><div class="pc-equations" aria-label="100 x equals 27 point 27 recurring. Subtract x equals 0 point 27 recurring. Result 99 x equals 27."><div class="pc-row"><span class="pc-lhs">100x</span><span class="pc-equals">=</span><span class="pc-integer">27.</span><span class="pc-tail">272727…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">0.</span><span class="pc-tail">272727…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">99x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">27</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="27 over 99"><span class="mx-top" aria-hidden="true">27</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="3 over 11"><span class="mx-top" aria-hidden="true">3</span><span class="mx-bottom" aria-hidden="true">11</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div></div>
 <div class="mx-model"><p><strong>Choose the multiplier from the number of recurring digits.</strong></p><div class="pc-scroll"><table style="border-collapse:collapse;width:100%;text-align:center;font-size:.95rem"><thead><tr><th scope="col">Block length</th><th scope="col">Multiply x by</th><th scope="col">Coefficient after subtracting x</th></tr></thead><tbody><tr><td>1</td><td>10</td><td>9</td></tr><tr><td>2</td><td>100</td><td>99</td></tr><tr><td>3</td><td>1000</td><td>999</td></tr><tr><td>4</td><td>10000</td><td>9999</td></tr></tbody></table></div><p>For a pure recurring decimal between 0 and 1, the unsimplified numerator is the recurring block as a whole number and the denominator consists of the same number of 9s. This follows from the subtraction method; it is not a rounding rule.</p></div>
 <h3>Keep leading zeros and the whole-number part</h3>
-<div class="pc-grid"><div class="pc-example"><h4>Two-digit block with a zero</h4><p>Let x = 0.0̇9̇. Multiply by 100.</p><div class="pc-scroll"><div class="pc-equations" aria-label="100 x equals 9 point 09 recurring. Subtract x equals 0 point 09 recurring. Result 99 x equals 9."><div class="pc-row"><span class="pc-lhs">100x</span><span class="pc-equals">=</span><span class="pc-integer">9.</span><span class="pc-tail">090909…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">0.</span><span class="pc-tail">090909…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">99x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">9</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="9 over 99"><span class="mx-top" aria-hidden="true">9</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="1 over 11"><span class="mx-top" aria-hidden="true">1</span><span class="mx-bottom" aria-hidden="true">11</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div><div class="pc-example"><h4>A decimal greater than one</h4><p>Let x = 2.3̇6̇. Multiply by 100.</p><div class="pc-scroll"><div class="pc-equations" aria-label="100 x equals 236 point 36 recurring. Subtract x equals 2 point 36 recurring. Result 99 x equals 234."><div class="pc-row"><span class="pc-lhs">100x</span><span class="pc-equals">=</span><span class="pc-integer">236.</span><span class="pc-tail">363636…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">2.</span><span class="pc-tail">363636…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">99x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">234</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="234 over 99"><span class="mx-top" aria-hidden="true">234</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="26 over 11"><span class="mx-top" aria-hidden="true">26</span><span class="mx-bottom" aria-hidden="true">11</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div></div>
+<div class="pc-grid"><div class="pc-example"><h4>Two-digit block with a zero</h4><p>Let x = <span class="nj-recurring" role="math" aria-label="0 point 0 9 recurring" data-nj-recurring="0.0̇9̇">0.<span class="nj-recurring-digit">0</span><span class="nj-recurring-digit">9</span></span>. Multiply by 100.</p><div class="pc-scroll"><div class="pc-equations" aria-label="100 x equals 9 point 09 recurring. Subtract x equals 0 point 09 recurring. Result 99 x equals 9."><div class="pc-row"><span class="pc-lhs">100x</span><span class="pc-equals">=</span><span class="pc-integer">9.</span><span class="pc-tail">090909…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">0.</span><span class="pc-tail">090909…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">99x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">9</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="9 over 99"><span class="mx-top" aria-hidden="true">9</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="1 over 11"><span class="mx-top" aria-hidden="true">1</span><span class="mx-bottom" aria-hidden="true">11</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div><div class="pc-example"><h4>A decimal greater than one</h4><p>Let x = <span class="nj-recurring" role="math" aria-label="2 point 3 6 recurring" data-nj-recurring="2.3̇6̇">2.<span class="nj-recurring-digit">3</span><span class="nj-recurring-digit">6</span></span>. Multiply by 100.</p><div class="pc-scroll"><div class="pc-equations" aria-label="100 x equals 236 point 36 recurring. Subtract x equals 2 point 36 recurring. Result 99 x equals 234."><div class="pc-row"><span class="pc-lhs">100x</span><span class="pc-equals">=</span><span class="pc-integer">236.</span><span class="pc-tail">363636…</span></div><div class="pc-row"><span class="pc-lhs">− x</span><span class="pc-equals">=</span><span class="pc-integer">2.</span><span class="pc-tail">363636…</span></div><div class="pc-line"></div><div class="pc-row"><span class="pc-lhs pc-difference">99x</span><span class="pc-equals">=</span><span class="pc-integer pc-difference">234</span><span></span></div></div></div><p class="pc-number">x = <span class="mx-fraction" aria-label="234 over 99"><span class="mx-top" aria-hidden="true">234</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="26 over 11"><span class="mx-top" aria-hidden="true">26</span><span class="mx-bottom" aria-hidden="true">11</span></span></p><p class="pc-small">The shaded recurring tails are identical and cancel.</p></div></div>
 <p>In the first example, the block 09 has two digits even though its value as an integer is 9. In the second, the whole-number parts must also be subtracted: 236 − 2 = 234.</p>
 <h3>Practise the subtraction method</h3>
 <p>Choose a pure recurring decimal. Enter the multiplier, subtract the two equations, and then give the resulting fraction in lowest terms.</p>
@@ -284,7 +355,7 @@ related:
  <div class="pc-panel" id="pc-frac-panel" hidden><h4>3. Find the fraction in lowest terms</h4><div id="pc-raw" class="pc-raw"></div><p class="pc-small">Divide the numerator and denominator by their highest common factor, where possible.</p><form id="pc-frac-form" novalidate><div class="pc-controls"><div class="pc-frac-box"><label for="pc-simple-n">Numerator<input id="pc-simple-n" type="text" inputmode="numeric" autocomplete="off" maxlength="8"></label><div class="pc-frac-rule"></div><label for="pc-simple-d">Denominator<input id="pc-simple-d" type="text" inputmode="numeric" autocomplete="off" maxlength="8"></label></div><button class="pc-btn" type="submit">Check fraction</button><button class="pc-btn secondary" id="pc-frac-hint" type="button">Hint</button><button class="pc-btn secondary" id="pc-frac-reveal" type="button">Reveal answer</button></div></form><p id="pc-frac-feedback" class="pc-feedback" role="status"></p><div id="pc-result" class="pc-result" aria-live="polite"></div></div>
  <noscript><p>The interactive activity requires JavaScript. Follow the worked examples above.</p></noscript>
 </div>
-<div class="warning"><strong>Common mistake:</strong> using denominator 100 for a two-digit pure recurring decimal. <span class="mx-fraction" aria-label="27 over 100"><span class="mx-top" aria-hidden="true">27</span><span class="mx-bottom" aria-hidden="true">100</span></span> = 0.27, which terminates, but 0.2̇7̇ = <span class="mx-fraction" aria-label="27 over 99"><span class="mx-top" aria-hidden="true">27</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="3 over 11"><span class="mx-top" aria-hidden="true">3</span><span class="mx-bottom" aria-hidden="true">11</span></span>. Multiplying by 100 and subtracting x leaves 99x, not 100x.</div>
+<div class="warning"><strong>Common mistake:</strong> using denominator 100 for a two-digit pure recurring decimal. <span class="mx-fraction" aria-label="27 over 100"><span class="mx-top" aria-hidden="true">27</span><span class="mx-bottom" aria-hidden="true">100</span></span> = 0.27, which terminates, but <span class="nj-recurring" role="math" aria-label="0 point 2 7 recurring" data-nj-recurring="0.2̇7̇">0.<span class="nj-recurring-digit">2</span><span class="nj-recurring-digit">7</span></span> = <span class="mx-fraction" aria-label="27 over 99"><span class="mx-top" aria-hidden="true">27</span><span class="mx-bottom" aria-hidden="true">99</span></span> = <span class="mx-fraction" aria-label="3 over 11"><span class="mx-top" aria-hidden="true">3</span><span class="mx-bottom" aria-hidden="true">11</span></span>. Multiplying by 100 and subtracting x leaves 99x, not 100x.</div>
 <div class="recap" id="prerequisite"><strong>Before you begin</strong><p>Recall recurring decimal notation, solving linear equations and simplifying fractions to their lowest terms.</p></div>
 </div>
 <script>
@@ -423,6 +494,114 @@ function setup(){
  round.addEventListener('change',load);next.addEventListener('click',()=>{round.value=String((Number(round.value)+1)%rounds.length);load();});reset.addEventListener('click',load);load();
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+})();
+
+</script>
+
+
+<script>
+/* Render dot notation as visual marks without altering the original answer strings. */
+(function(){
+'use strict';
+const DOT='\u0307';
+const pattern=/[0-9]+\.(?:[0-9]\u0307?)+/g;
+const skip='script,style,textarea,select,option,input,noscript,pre,code,math,svg,[contenteditable],.nj-recurring';
+const choices=new Map();
+let serial=0;
+function notationParts(value){
+ const [whole,decimal]=String(value).split('.');
+ if(!whole||!decimal||!/^(?:[0-9]\u0307?)+$/.test(decimal)||!decimal.includes(DOT))return null;
+ const digits=[];for(const ch of decimal){if(ch===DOT){if(!digits.length)return null;digits.at(-1).dotted=true;}else digits.push({value:ch,dotted:false});}
+ const indices=digits.map((v,i)=>v.dotted?i:-1).filter(i=>i>=0);
+ const first=indices[0],last=indices.at(-1);
+ const spoken=whole+' point '+digits.slice(0,first).map(x=>x.value).join(' ')+(first?' then ':'')+digits.slice(first,last+1).map(x=>x.value).join(' ')+' recurring'+(last<digits.length-1?' followed by '+digits.slice(last+1).map(x=>x.value).join(' '):'');
+ return {whole,digits,spoken:spoken.replace(/\s+/g,' ').trim()};
+}
+function splitText(text){
+ const chunks=[];let pos=0;
+ for(const match of String(text).matchAll(pattern)){if(!match[0].includes(DOT))continue;if(match.index>pos)chunks.push({text:text.slice(pos,match.index)});chunks.push({notation:match[0]});pos=match.index+match[0].length;}
+ if(pos<text.length)chunks.push({text:text.slice(pos)});
+ return chunks;
+}
+function makeNotation(value){
+ const p=notationParts(value);
+ if(!p)return document.createTextNode(value);
+ const span=document.createElement('span');span.className='nj-recurring';span.setAttribute('role','math');span.setAttribute('aria-label',p.spoken);span.dataset.njRecurring=value;
+ span.append(document.createTextNode(p.whole+'.'));
+ for(const digit of p.digits){
+  if(!digit.dotted){span.append(document.createTextNode(digit.value));continue;}
+  const mark=document.createElement('span');mark.className='nj-recurring-digit';mark.textContent=digit.value;span.append(mark);
+ }
+ return span;
+}
+function renderText(node){
+ if(!node.nodeValue||!node.nodeValue.includes(DOT)||node.parentElement?.closest(skip))return;
+ const chunks=splitText(node.nodeValue);
+ if(!chunks.some(v=>v.notation))return;
+ const fragment=document.createDocumentFragment();
+ for(const piece of chunks)fragment.append(piece.notation?makeNotation(piece.notation):document.createTextNode(piece.text));
+ node.replaceWith(fragment);
+}
+function renderTree(node){
+ if(!node)return;
+ if(node.nodeType===3){renderText(node);return;}
+ if(node.nodeType!==1&&node.nodeType!==11)return;
+ if(node.nodeType===1&&node.closest(skip))return;
+ const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+ const pending=[];while(walker.nextNode())pending.push(walker.currentNode);
+ for(const textNode of pending)renderText(textNode);
+}
+function syncChoice(select,entry){
+ for(const r of entry.radios){r.checked=r.value===select.value;r.disabled=select.disabled;}
+ const invalid=select.getAttribute('aria-invalid')==='true';
+ if(invalid&&entry.list.getAttribute('aria-invalid')!=='true')entry.list.setAttribute('aria-invalid','true');
+ if(!invalid&&entry.list.hasAttribute('aria-invalid'))entry.list.removeAttribute('aria-invalid');
+}
+function enhanceChoice(select){
+ if(choices.has(select)||![...select.options].some(o=>o.textContent.includes(DOT)))return;
+ const list=document.createElement('div');list.className='nj-dot-choice-list';list.setAttribute('role','radiogroup');list.setAttribute('aria-label',select.getAttribute('aria-label')||'Choose an answer');
+ const name='nj-dot-choice-'+(++serial),radios=[];
+ for(const option of select.options){
+  if(!option.value)continue;
+  const label=document.createElement('label');label.className='nj-dot-choice';
+  const radio=document.createElement('input');radio.type='radio';radio.name=name;radio.value=option.value;radio.disabled=select.disabled||option.disabled;
+  const text=document.createElement('span');text.className='nj-dot-choice-text';text.textContent=option.textContent;
+  radio.addEventListener('change',()=>{if(radio.checked){select.value=radio.value;select.dispatchEvent(new Event('change',{bubbles:true}));}});
+  label.append(radio,text);list.append(label);radios.push(radio);
+ }
+ const entry={list,radios};choices.set(select,entry);
+ select.classList.add('nj-dot-choice-source');select.hidden=true;select.setAttribute('aria-hidden','true');select.tabIndex=-1;
+ select.after(list);
+ select.addEventListener('change',()=>syncChoice(select,entry));
+ syncChoice(select,entry);renderTree(list);
+}
+function updateChoices(){
+ for(const select of document.querySelectorAll('select.answer-select'))enhanceChoice(select);
+ for(const [select,entry] of choices){if(!select.isConnected){choices.delete(select);continue;}syncChoice(select,entry);}
+}
+function start(){
+ if(!document.body)return;
+ renderTree(document.body);updateChoices();
+ if(typeof MutationObserver==='function'){
+  const observer=new MutationObserver(records=>{
+   for(const change of records){
+    if(change.type==='characterData')renderText(change.target);
+    else if(change.type==='childList')for(const node of change.addedNodes)renderTree(node);
+   }
+   updateChoices();
+  });
+  observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-invalid','disabled']});
+ }
+ // The skill layout resets the hidden original select; synchronise the visible radios
+ // after its existing click/reset handlers have run.
+ document.addEventListener('click',event=>{
+  if(event.target.closest?.('#reset'))Promise.resolve().then(updateChoices);
+ });
+ document.addEventListener('reset',()=>Promise.resolve().then(updateChoices));
+}
+if(typeof module==='object'&&module.exports)module.exports={notationParts,splitText,makeNotation,renderText,renderTree,enhanceChoice,syncChoice,updateChoices};
+if(typeof document==='undefined')return;
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 
 </script>
