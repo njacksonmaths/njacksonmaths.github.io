@@ -4,9 +4,9 @@ title: Writing Powers in Algebraic Notation
 skill_id: skill-algebra--algebraic-notation-and-expressions--using-algebraic-notation--writing-powers-in-algebraic-notation
 objective: Represent repeated multiplication of the same variable using powers, and interpret a positive whole-number index as the number of repeated factors.
 hero:
-  left: ⟦x*x*x⟧
-  right: ⟦x^3⟧
-  caption: 'Three factors of x: base x, index 3.'
+  left: <math class=nj-algebra-math data-nj-expression=x%2Ax%2Ax><mrow><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow></math>
+  right: <math class=nj-algebra-math data-nj-expression=x%5E3><msup><mi>x</mi><mn>3</mn></msup></math>
+  caption: 'Three factors of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>: base <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>, index 3.'
 video_id: ''
 video_title: Writing powers in algebraic notation
 video_plan:
@@ -14,112 +14,112 @@ video_plan:
 - 'Identify the base and index: the index counts the factors of the base.'
 - Convert repeated letter factors to index notation; distinguish powers from repeated addition.
 - Group different variables separately and multiply numerical factors to form the coefficient.
-- Read powers back into expanded multiplication and distinguish 2x³ from (2x)³.
+- Read powers back into expanded multiplication and distinguish <math class=nj-algebra-math data-nj-expression=2x%C2%B3><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math> from <math class=nj-algebra-math data-nj-expression=%282x%29%C2%B3><msup><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow><mn>3</mn></msup></math>.
 examples:
 - heading: One repeated variable
-  prompt: Write ⟦a*a*a*a⟧ using index notation.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=a%2Aa%2Aa%2Aa><mrow><mrow><mrow><mi>a</mi><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow></math> using index notation.
   steps:
-  - The same base a is multiplied by itself.
-  - 'Count the copies of a: there are four factors.'
-  - Write the index 4 above and to the right of a.
-  answer: ⟦a^4⟧
+  - The same base <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> is multiplied by itself.
+  - 'Count the copies of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>: there are four factors.'
+  - Write the index 4 above and to the right of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>.
+  answer: <math class=nj-algebra-math data-nj-expression=a%5E4><msup><mi>a</mi><mn>4</mn></msup></math>
   note: The index counts factors, not multiplication signs. Four factors have three multiplication signs.
 - heading: Group different variables
-  prompt: Write ⟦x*y*x*y*x⟧ using index notation.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=x%2Ay%2Ax%2Ay%2Ax><mrow><mrow><mrow><mrow><mi>x</mi><mo>×</mo><mi>y</mi></mrow><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>y</mi></mrow><mo>×</mo><mi>x</mi></mrow></math> using index notation.
   steps:
-  - There are three factors of x and two factors of y.
-  - 'Group matching factors: ⟦x*x*x*y*y⟧.'
+  - There are three factors of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> and two factors of <math class=nj-algebra-math data-nj-expression=y><mi>y</mi></math>.
+  - 'Group matching factors: <math class=nj-algebra-math data-nj-expression=x%2Ax%2Ax%2Ay%2Ay><mrow><mrow><mrow><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>y</mi></mrow><mo>×</mo><mi>y</mi></mrow></math>.'
   - Write a power for each letter.
-  answer: ⟦x^3y^2⟧
+  answer: <math class=nj-algebra-math data-nj-expression=x%5E3y%5E2><mrow><msup><mi>x</mi><mn>3</mn></msup><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>
   note: The indices belong to separate bases; do not combine them into one index.
 - heading: Keep a numerical coefficient
-  prompt: Write ⟦2*p*3*p*p⟧ in conventional index notation.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=2%2Ap%2A3%2Ap%2Ap><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mn>3</mn></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow></math> in conventional index notation.
   steps:
   - 'Multiply the numerical factors: 2 × 3 = 6.'
-  - There are three factors of p.
+  - There are three factors of <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math>.
   - Write 6 as the coefficient, then p cubed.
-  answer: ⟦6p^3⟧
-  note: The index applies only to p; it does not apply to the coefficient 6.
+  answer: <math class=nj-algebra-math data-nj-expression=6p%5E3><mrow><mn>6</mn><mo>⁢</mo><msup><mi>p</mi><mn>3</mn></msup></mrow></math>
+  note: The index applies only to <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math>; it does not apply to the coefficient 6.
 - heading: Read index notation
-  prompt: Write ⟦3m^2n^3⟧ as repeated multiplication.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=3m%5E2n%5E3><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow><mo>⁢</mo><msup><mi>n</mi><mn>3</mn></msup></mrow></math> as repeated multiplication.
   steps:
   - The coefficient is 3, so write it once.
-  - ⟦m^2⟧ means two factors of m.
-  - ⟦n^3⟧ means three factors of n.
-  answer: ⟦3*m*m*n*n*n⟧
+  - <math class=nj-algebra-math data-nj-expression=m%5E2><msup><mi>m</mi><mn>2</mn></msup></math> means two factors of <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math>.
+  - <math class=nj-algebra-math data-nj-expression=n%5E3><msup><mi>n</mi><mn>3</mn></msup></math> means three factors of <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math>.
+  answer: <math class=nj-algebra-math data-nj-expression=3%2Am%2Am%2An%2An%2An><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mi>m</mi></mrow><mo>×</mo><mi>m</mi></mrow><mo>×</mo><mi>n</mi></mrow><mo>×</mo><mi>n</mi></mrow><mo>×</mo><mi>n</mi></mrow></math>
   note: The index tells you the number of identical factors, not how many times to add the base.
 diagnostic:
-- prompt: Which expression is equal to ⟦x*x*x*x⟧?
+- prompt: Which expression is equal to <math class=nj-algebra-math data-nj-expression=x%2Ax%2Ax%2Ax><mrow><mrow><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow></math>?
   options:
-  - text: ⟦4x⟧
+  - text: <math class=nj-algebra-math data-nj-expression=4x><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></math>
     correct: false
     feedback: That means four lots of x added together, not four factors multiplied.
-  - text: ⟦x^4⟧
+  - text: <math class=nj-algebra-math data-nj-expression=x%5E4><msup><mi>x</mi><mn>4</mn></msup></math>
     correct: true
-    feedback: Correct. There are four factors of x.
-  - text: ⟦x^3⟧
+    feedback: Correct. There are four factors of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>.
+  - text: <math class=nj-algebra-math data-nj-expression=x%5E3><msup><mi>x</mi><mn>3</mn></msup></math>
     correct: false
     feedback: There are three multiplication signs but four factors.
-  - text: ⟦4^x⟧
+  - text: <math class=nj-algebra-math data-nj-expression=4%5Ex><msup><mn>4</mn><mi>x</mi></msup></math>
     correct: false
     feedback: The letter is the base and 4 is the index, not the reverse.
-- prompt: Write ⟦3*a*a⟧ in index notation.
+- prompt: Write <math class=nj-algebra-math data-nj-expression=3%2Aa%2Aa><mrow><mrow><mn>3</mn><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow></math> in index notation.
   options:
-  - text: ⟦3a^3⟧
+  - text: <math class=nj-algebra-math data-nj-expression=3a%5E3><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>3</mn></msup></mrow></math>
     correct: false
-    feedback: Only two factors are a. The factor 3 is the coefficient.
-  - text: ⟦(3a)^2⟧
+    feedback: Only two factors are <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>. The factor 3 is the coefficient.
+  - text: <math class=nj-algebra-math data-nj-expression=%283a%29%5E2><msup><mrow><mo>(</mo><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>)</mo></mrow><mn>2</mn></msup></math>
     correct: false
-    feedback: This repeats the entire product 3a twice, producing two factors of 3.
-  - text: ⟦3a^2⟧
+    feedback: This repeats the entire product <math class=nj-algebra-math data-nj-expression=3a><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></math> twice, producing two factors of 3.
+  - text: <math class=nj-algebra-math data-nj-expression=3a%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>
     correct: true
     feedback: Correct. The coefficient 3 stays outside the power.
-  - text: ⟦6a⟧
+  - text: <math class=nj-algebra-math data-nj-expression=6a><mrow><mn>6</mn><mo>⁢</mo><mi>a</mi></mrow></math>
     correct: false
-    feedback: This would not multiply the two factors of a.
-- prompt: What does ⟦p^3q^2⟧ mean?
+    feedback: This would not multiply the two factors of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>.
+- prompt: What does <math class=nj-algebra-math data-nj-expression=p%5E3q%5E2><mrow><msup><mi>p</mi><mn>3</mn></msup><mo>⁢</mo><msup><mi>q</mi><mn>2</mn></msup></mrow></math> mean?
   options:
-  - text: ⟦3p*2q⟧
+  - text: <math class=nj-algebra-math data-nj-expression=3p%2A2q><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>p</mi></mrow><mo>×</mo><mn>2</mn></mrow><mo>⁢</mo><mi>q</mi></mrow></math>
     correct: false
     feedback: Indices are not coefficients.
-  - text: ⟦p*p*q*q*q⟧
+  - text: <math class=nj-algebra-math data-nj-expression=p%2Ap%2Aq%2Aq%2Aq><mrow><mrow><mrow><mrow><mi>p</mi><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>q</mi></mrow><mo>×</mo><mi>q</mi></mrow><mo>×</mo><mi>q</mi></mrow></math>
     correct: false
     feedback: This swaps the number of factors of the two letters.
-  - text: ⟦p+ p+p+q+q⟧
+  - text: <math class=nj-algebra-math data-nj-expression=p%2B%20p%2Bp%2Bq%2Bq><mrow><mrow><mrow><mrow><mi>p</mi><mo>+</mo><mi>p</mi></mrow><mo>+</mo><mi>p</mi></mrow><mo>+</mo><mi>q</mi></mrow><mo>+</mo><mi>q</mi></mrow></math>
     correct: false
     feedback: Powers represent repeated multiplication, not addition.
-  - text: ⟦p*p*p*q*q⟧
+  - text: <math class=nj-algebra-math data-nj-expression=p%2Ap%2Ap%2Aq%2Aq><mrow><mrow><mrow><mrow><mi>p</mi><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>q</mi></mrow><mo>×</mo><mi>q</mi></mrow></math>
     correct: true
-    feedback: Correct. Three factors of p and two factors of q.
+    feedback: Correct. Three factors of <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math> and two factors of <math class=nj-algebra-math data-nj-expression=q><mi>q</mi></math>.
 practice:
 - heading: Write repeated factors using index notation
   items:
-  - prompt: Write ⟦x*x⟧ using index notation.
-    solution: Two factors of x give ⟦x^2⟧.
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=x%2Ax><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow></math> using index notation.
+    solution: Two factors of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> give <math class=nj-algebra-math data-nj-expression=x%5E2><msup><mi>x</mi><mn>2</mn></msup></math>.
     answer_type: algebra
     answer: x^2
     variables:
     - x
     notation_form: power_product
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
-  - prompt: Write ⟦a*a*a*a*a⟧ using index notation.
-    solution: There are five factors of a, so write ⟦a^5⟧.
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=a%2Aa%2Aa%2Aa%2Aa><mrow><mrow><mrow><mrow><mi>a</mi><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow></math> using index notation.
+    solution: There are five factors of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>, so write <math class=nj-algebra-math data-nj-expression=a%5E5><msup><mi>a</mi><mn>5</mn></msup></math>.
     answer_type: algebra
     answer: a^5
     variables:
     - a
     notation_form: power_product
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
-  - prompt: Write ⟦m*m*m⟧ using index notation.
-    solution: Three factors of m give ⟦m^3⟧.
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=m%2Am%2Am><mrow><mrow><mi>m</mi><mo>×</mo><mi>m</mi></mrow><mo>×</mo><mi>m</mi></mrow></math> using index notation.
+    solution: Three factors of <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math> give <math class=nj-algebra-math data-nj-expression=m%5E3><msup><mi>m</mi><mn>3</mn></msup></math>.
     answer_type: algebra
     answer: m^3
     variables:
     - m
     notation_form: power_product
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
-  - prompt: Write ⟦p*p*p*p*p*p⟧ using index notation.
-    solution: Six factors of p give ⟦p^6⟧.
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=p%2Ap%2Ap%2Ap%2Ap%2Ap><mrow><mrow><mrow><mrow><mrow><mi>p</mi><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow></math> using index notation.
+    solution: Six factors of <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math> give <math class=nj-algebra-math data-nj-expression=p%5E6><msup><mi>p</mi><mn>6</mn></msup></math>.
     answer_type: algebra
     answer: p^6
     variables:
@@ -128,8 +128,8 @@ practice:
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
 - heading: Use powers of different variables and coefficients
   items:
-  - prompt: Write ⟦a*b*a*b*a⟧ using index notation.
-    solution: 'Count the letters separately: three a factors and two b factors. Answer: ⟦a^3b^2⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=a%2Ab%2Aa%2Ab%2Aa><mrow><mrow><mrow><mrow><mi>a</mi><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>a</mi></mrow></math> using index notation.
+    solution: 'Count the letters separately: three a factors and two b factors. Answer: <math class=nj-algebra-math data-nj-expression=a%5E3b%5E2><mrow><msup><mi>a</mi><mn>3</mn></msup><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>.'
     answer_type: algebra
     answer: a^3b^2
     variables:
@@ -137,16 +137,16 @@ practice:
     - b
     notation_form: power_product
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
-  - prompt: Write ⟦4*y*y*y⟧ in index notation.
-    solution: '4 is the coefficient and y occurs three times. Answer: ⟦4y^3⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=4%2Ay%2Ay%2Ay><mrow><mrow><mrow><mn>4</mn><mo>×</mo><mi>y</mi></mrow><mo>×</mo><mi>y</mi></mrow><mo>×</mo><mi>y</mi></mrow></math> in index notation.
+    solution: '4 is the coefficient and y occurs three times. Answer: <math class=nj-algebra-math data-nj-expression=4y%5E3><mrow><mn>4</mn><mo>⁢</mo><msup><mi>y</mi><mn>3</mn></msup></mrow></math>.'
     answer_type: algebra
     answer: 4y^3
     variables:
     - y
     notation_form: power_product
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
-  - prompt: Write ⟦2*r*5*r*s*s⟧ in index notation.
-    solution: 'Multiply 2 and 5 to get 10. There are two r factors and two s factors. Answer: ⟦10r^2s^2⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=2%2Ar%2A5%2Ar%2As%2As><mrow><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mi>r</mi></mrow><mo>×</mo><mn>5</mn></mrow><mo>×</mo><mi>r</mi></mrow><mo>×</mo><mi>s</mi></mrow><mo>×</mo><mi>s</mi></mrow></math> in index notation.
+    solution: 'Multiply 2 and 5 to get 10. There are two r factors and two s factors. Answer: <math class=nj-algebra-math data-nj-expression=10r%5E2s%5E2><mrow><mrow><mn>10</mn><mo>⁢</mo><msup><mi>r</mi><mn>2</mn></msup></mrow><mo>⁢</mo><msup><mi>s</mi><mn>2</mn></msup></mrow></math>.'
     answer_type: algebra
     answer: 10r^2s^2
     variables:
@@ -154,8 +154,8 @@ practice:
     - s
     notation_form: power_product
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
-  - prompt: Write ⟦-3*k*l*k*k⟧ in index notation.
-    solution: 'Keep the coefficient −3, count three k factors and one l factor. Answer: ⟦-3k^3l⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=-3%2Ak%2Al%2Ak%2Ak><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>×</mo><mi>k</mi></mrow><mo>×</mo><mi>l</mi></mrow><mo>×</mo><mi>k</mi></mrow><mo>×</mo><mi>k</mi></mrow></math> in index notation.
+    solution: 'Keep the coefficient −3, count three k factors and one l factor. Answer: <math class=nj-algebra-math data-nj-expression=-3k%5E3l><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><msup><mi>k</mi><mn>3</mn></msup></mrow><mo>⁢</mo><mi>l</mi></mrow></math>.'
     answer_type: algebra
     answer: -3k^3l
     variables:
@@ -165,24 +165,24 @@ practice:
     input_hint: Type ^ for an index, e.g. x^3 or 2x^2y^3. You may also use superscript digits.
 - heading: Read powers as repeated multiplication
   items:
-  - prompt: Write ⟦b^4⟧ as repeated multiplication using × or * between factors.
-    solution: 'The index 4 means four factors: ⟦b*b*b*b⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=b%5E4><msup><mi>b</mi><mn>4</mn></msup></math> as repeated multiplication using × or * between factors.
+    solution: 'The index 4 means four factors: <math class=nj-algebra-math data-nj-expression=b%2Ab%2Ab%2Ab><mrow><mrow><mrow><mi>b</mi><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>b</mi></mrow></math>.'
     answer_type: algebra
     answer: b*b*b*b
     variables:
     - b
     notation_form: expanded_product
     input_hint: Type * or × between each repeated factor, e.g. x*x*x.
-  - prompt: Write ⟦3n^2⟧ as repeated multiplication using × or * between factors.
-    solution: 'Write the coefficient 3 once and two factors of n: ⟦3*n*n⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=3n%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>n</mi><mn>2</mn></msup></mrow></math> as repeated multiplication using × or * between factors.
+    solution: 'Write the coefficient 3 once and two factors of <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math>: <math class=nj-algebra-math data-nj-expression=3%2An%2An><mrow><mrow><mn>3</mn><mo>×</mo><mi>n</mi></mrow><mo>×</mo><mi>n</mi></mrow></math>.'
     answer_type: algebra
     answer: 3*n*n
     variables:
     - n
     notation_form: expanded_product
     input_hint: Type * or × between each repeated factor, e.g. x*x*x.
-  - prompt: Write ⟦a^2c^3⟧ as repeated multiplication using × or * between factors.
-    solution: 'There are two factors of a and three factors of c: ⟦a*a*c*c*c⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=a%5E2c%5E3><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><msup><mi>c</mi><mn>3</mn></msup></mrow></math> as repeated multiplication using × or * between factors.
+    solution: 'There are two factors of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and three factors of <math class=nj-algebra-math data-nj-expression=c><mi>c</mi></math>: <math class=nj-algebra-math data-nj-expression=a%2Aa%2Ac%2Ac%2Ac><mrow><mrow><mrow><mrow><mi>a</mi><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>c</mi></mrow><mo>×</mo><mi>c</mi></mrow><mo>×</mo><mi>c</mi></mrow></math>.'
     answer_type: algebra
     answer: a*a*c*c*c
     variables:
@@ -190,8 +190,8 @@ practice:
     - c
     notation_form: expanded_product
     input_hint: Type * or × between each repeated factor, e.g. x*x*x.
-  - prompt: Write ⟦-2p^3q⟧ as repeated multiplication using × or * between factors.
-    solution: 'Write −2 once, p three times, and q once: ⟦-2*p*p*p*q⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=-2p%5E3q><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>p</mi><mn>3</mn></msup></mrow><mo>⁢</mo><mi>q</mi></mrow></math> as repeated multiplication using × or * between factors.
+    solution: 'Write −2 once, p three times, and q once: <math class=nj-algebra-math data-nj-expression=-2%2Ap%2Ap%2Ap%2Aq><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>p</mi></mrow><mo>×</mo><mi>q</mi></mrow></math>.'
     answer_type: algebra
     answer: -2*p*p*p*q
     variables:
@@ -200,7 +200,8 @@ practice:
     notation_form: expanded_product
     input_hint: Type * or × between each repeated factor, e.g. x*x*x.
 challenge:
-  prompt: (a) Write ⟦2*a*a*3*b*a*b⟧ in conventional index notation. (b) Write ⟦3a^2b^3⟧ as repeated multiplication. (c) A pupil claims ⟦2x^3⟧ and ⟦(2x)^3⟧ are the same. Find the value of each when x = 2 and explain why they are generally different.
+  prompt: (a) Write <math class=nj-algebra-math data-nj-expression=2%2Aa%2Aa%2A3%2Ab%2Aa%2Ab><mrow><mrow><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mn>3</mn></mrow><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>b</mi></mrow></math> in conventional index notation. (b) Write <math class=nj-algebra-math data-nj-expression=3a%5E2b%5E3><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><msup><mi>b</mi><mn>3</mn></msup></mrow></math> as repeated multiplication. (c) A pupil claims <math class=nj-algebra-math data-nj-expression=2x%5E3><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math> and <math class=nj-algebra-math data-nj-expression=%282x%29%5E3><msup><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow><mn>3</mn></msup></math> are the same. Find the value of each when <math class=nj-algebra-math data-nj-expression=x%20%3D%202><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math>
+    and explain why they are generally different.
   answer_type: multi_part
   parts:
   - label: a) Index notation
@@ -219,13 +220,14 @@ challenge:
     - b
     notation_form: expanded_product
     input_hint: Type * or × between each repeated factor, e.g. x*x*x.
-  - label: c) Value of 2x³
+  - label: c) Value of <math class=nj-algebra-math data-nj-expression=2x%C2%B3><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math>
     answer_type: integer
     answer: '16'
-  - label: c) Value of (2x)³
+  - label: c) Value of <math class=nj-algebra-math data-nj-expression=%282x%29%C2%B3><msup><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow><mn>3</mn></msup></math>
     answer_type: integer
     answer: '64'
-  solution: '(a) Multiply the numerical factors: 2 × 3 = 6. There are three a factors and two b factors, giving ⟦6a^3b^2⟧. (b) ⟦3*a*a*b*b*b⟧. (c) When x=2, ⟦2x^3=2*2*2*2=16⟧. For the bracketed power, ⟦(2x)^3=4*4*4=64⟧. In the first expression the index applies only to x; in the second it applies to the whole bracketed product.'
+  solution: '(a) Multiply the numerical factors: 2 × 3 = 6. There are three a factors and two b factors, giving <math class=nj-algebra-math data-nj-expression=6a%5E3b%5E2><mrow><mrow><mn>6</mn><mo>⁢</mo><msup><mi>a</mi><mn>3</mn></msup></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>. (b) <math class=nj-algebra-math data-nj-expression=3%2Aa%2Aa%2Ab%2Ab%2Ab><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>b</mi></mrow><mo>×</mo><mi>b</mi></mrow></math>. (c) When <math class=nj-algebra-math data-nj-expression=x%3D2><mrow><mi>x</mi><mo>=</mo><mn>2</mn></mrow></math>, <math class=nj-algebra-math data-nj-expression=2x%5E3%3D2%2A2%2A2%2A2%3D16><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow><mo>=</mo><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mn>2</mn></mrow><mo>×</mo><mn>2</mn></mrow><mo>×</mo><mn>2</mn></mrow></mrow><mo>=</mo><mn>16</mn></mrow></math>. For the bracketed
+    power, <math class=nj-algebra-math data-nj-expression=%282x%29%5E3%3D4%2A4%2A4%3D64><mrow><mrow><msup><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow><mn>3</mn></msup><mo>=</mo><mrow><mrow><mn>4</mn><mo>×</mo><mn>4</mn></mrow><mo>×</mo><mn>4</mn></mrow></mrow><mo>=</mo><mn>64</mn></mrow></math>. In the first expression the index applies only to <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>; in the second it applies to the whole bracketed product.'
 related:
 - kind: Prerequisite
   title: Coefficients Terms and Constants
@@ -289,13 +291,13 @@ related:
 <div class="knowledge-text">
 <h3>A power represents repeated multiplication</h3><p>When the same letter occurs as a factor several times, we can write it as a power rather than writing it repeatedly.</p>
 <div class="wpa-transform"><div class="wpa-card"><div class="wpa-label">Repeated multiplication</div><div class="wpa-factor-row" aria-label="three factors of x"><span class="wpa-factor-tile"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math></span><span class="wpa-op">×</span><span class="wpa-factor-tile"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math></span><span class="wpa-op">×</span><span class="wpa-factor-tile"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math></span></div></div><span class="wpa-transform-arrow" aria-hidden="true">→</span><div class="wpa-detail" style="margin:0"><div class="wpa-label">Index notation</div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^3"><msup><mi>x</mi><mn>3</mn></msup></math></div></div></div>
-<div class="wpa-index-key"><div class="wpa-power-large" aria-label="x cubed">x<sup>3</sup></div><div class="wpa-label-pair"><span class="wpa-base-label">Base:</span> x is the factor that is repeated.<br><span class="wpa-exp-label">Index (exponent):</span> 3 means three identical factors.</div></div>
+<div class="wpa-index-key"><div class="wpa-power-large" aria-label="x cubed">x<sup>3</sup></div><div class="wpa-label-pair"><span class="wpa-base-label">Base:</span> <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> is the factor that is repeated.<br><span class="wpa-exp-label">Index (exponent):</span> 3 means three identical factors.</div></div>
 <p>An index of 2 is read as <strong>squared</strong>; an index of 3 is read as <strong>cubed</strong>. A letter occurring once is usually written without an index: <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^1=x"><mrow><msup><mi>x</mi><mn>1</mn></msup><mo>=</mo><mi>x</mi></mrow></math>. Count factors, not the number of multiplication signs.</p>
 <div class="wpa-grid"><div class="wpa-card"><h4>Repeated addition</h4><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x+x+x=3x"><mrow><mrow><mrow><mi>x</mi><mo>+</mo><mi>x</mi></mrow><mo>+</mo><mi>x</mi></mrow><mo>=</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math></div><p>3 is the coefficient.</p></div><div class="wpa-card"><h4>Repeated multiplication</h4><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x*x*x=x^3"><mrow><mrow><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow><mo>=</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math></div><p>3 is the index.</p></div></div>
 <h3>Count the factors of each variable separately</h3><p>Multiplication is commutative, so matching letters can be grouped together. Each different letter has its own index.</p>
 <div class="wpa-factor-row" aria-label="a times b times a times a times b"><span class="wpa-factor-tile"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a"><mi>a</mi></math></span><span class="wpa-op">×</span><span class="wpa-factor-tile var-1"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b"><mi>b</mi></math></span><span class="wpa-op">×</span><span class="wpa-factor-tile"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a"><mi>a</mi></math></span><span class="wpa-op">×</span><span class="wpa-factor-tile"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a"><mi>a</mi></math></span><span class="wpa-op">×</span><span class="wpa-factor-tile var-1"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b"><mi>b</mi></math></span></div>
-<div class="wpa-group-row"><div class="wpa-group-card"><span class="wpa-label">3 factors of a</span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a*a*a"><mrow><mrow><mi>a</mi><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow></math></div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a^3"><msup><mi>a</mi><mn>3</mn></msup></math></div></div><div class="wpa-group-card var-1"><span class="wpa-label">2 factors of b</span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b*b"><mrow><mi>b</mi><mo>×</mo><mi>b</mi></mrow></math></div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b^2"><msup><mi>b</mi><mn>2</mn></msup></math></div></div></div><div class="wpa-detail"><div class="wpa-label">Combined product</div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a^3b^2"><mrow><msup><mi>a</mi><mn>3</mn></msup><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></div></div>
-<h3>Keep numerical coefficients separate</h3><p>Multiply the numerical factors together, and count the repeated letters.</p><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2*x*3*x*x"><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mn>3</mn></mrow><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow></math></div><div class="wpa-group-row"><div class="wpa-group-card coef"><span class="wpa-label">Numbers</span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2*3=6"><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mo>=</mo><mn>6</mn></mrow></math></div></div><div class="wpa-group-card"><span class="wpa-label">3 factors of x</span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^3"><msup><mi>x</mi><mn>3</mn></msup></math></div></div></div><div class="wpa-detail"><div class="wpa-label">Coefficient followed by power</div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="6x^3"><mrow><mn>6</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math></div></div>
+<div class="wpa-group-row"><div class="wpa-group-card"><span class="wpa-label">3 factors of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math></span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a*a*a"><mrow><mrow><mi>a</mi><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>a</mi></mrow></math></div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a^3"><msup><mi>a</mi><mn>3</mn></msup></math></div></div><div class="wpa-group-card var-1"><span class="wpa-label">2 factors of <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math></span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b*b"><mrow><mi>b</mi><mo>×</mo><mi>b</mi></mrow></math></div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b^2"><msup><mi>b</mi><mn>2</mn></msup></math></div></div></div><div class="wpa-detail"><div class="wpa-label">Combined product</div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a^3b^2"><mrow><msup><mi>a</mi><mn>3</mn></msup><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></div></div>
+<h3>Keep numerical coefficients separate</h3><p>Multiply the numerical factors together, and count the repeated letters.</p><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2*x*3*x*x"><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mn>3</mn></mrow><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow></math></div><div class="wpa-group-row"><div class="wpa-group-card coef"><span class="wpa-label">Numbers</span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2*3=6"><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mo>=</mo><mn>6</mn></mrow></math></div></div><div class="wpa-group-card"><span class="wpa-label">3 factors of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math></span><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^3"><msup><mi>x</mi><mn>3</mn></msup></math></div></div></div><div class="wpa-detail"><div class="wpa-label">Coefficient followed by power</div><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="6x^3"><mrow><mn>6</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math></div></div>
 <h3>What does the index apply to?</h3><div class="wpa-grid"><div class="wpa-card"><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2x^3"><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>3</mn></msup></mrow></math></div><p>Only x is cubed.</p><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2*x*x*x"><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow></math></div></div><div class="wpa-card"><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="(2x)^3"><msup><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow><mn>3</mn></msup></math></div><p>The whole bracketed product is cubed.</p><div class="wpa-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="(2x)*(2x)*(2x)"><mrow><mrow><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow><mo>×</mo><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>)</mo></mrow></mrow></math></div></div></div>
 <div class="wpa-builder"><h4>Interactive repeated-factor explorer</h4><p>Select an example and reveal the factor groups, then the conventional written notation. The colours identify matching variable factors and numerical factors.</p><div class="wpa-controls"><label class="wpa-field" for="wpa-preset">Example<select id="wpa-preset"><option value="0">One repeated letter</option><option value="1">Four equal factors</option><option value="2">Two different repeated letters</option><option value="3">A numerical coefficient</option><option value="4">Multiply numerical factors separately</option><option value="5">A negative coefficient</option><option value="6">One variable occurs only once</option><option value="7">Read a power as repeated factors</option><option value="8">Read a product of powers</option></select></label></div>
 <div class="wpa-stage"><div class="wpa-step" id="wpa-source-label">Original multiplication</div><div class="wpa-equation" id="wpa-source"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x*x*x"><mrow><mrow><mi>x</mi><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>x</mi></mrow></math></div></div><div class="wpa-controls"><button class="wpa-btn" type="button" id="wpa-next-step">Count the factors</button><button type="button" class="wpa-btn secondary" id="wpa-back" disabled>Back a step</button><button type="button" class="wpa-btn secondary" id="wpa-show-all">Show all steps</button></div>
@@ -307,6 +309,132 @@ related:
 <noscript><p>JavaScript is required for the explorer and trainer. The static worked examples and solutions remain available.</p></noscript>
 <div class="warning"><strong>Common mistakes:</strong> confusing repeated addition with repeated multiplication; counting the multiplication signs instead of the factors; using one index for different variables; and applying an index to a coefficient without brackets.</div>
 <div class="recap" id="prerequisite"><strong>Before you begin</strong><p>Recall how to identify a numerical coefficient, write products algebraically, and recognise squares as repeated multiplication.</p></div></div>
+<style>
+math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.25}
+</style>
+
+<script>
+/* Page-local algebra notation rendering and preview; original marking data is unchanged. */
+(function(){
+'use strict';
+const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
+function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+function parse(raw){
+ const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
+ while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
+ t.push({k:'end'});let i=0,depth=0;const peek=()=>t[i].k,take=k=>{if(peek()!==k)throw Error('Incomplete expression');return t[i++];};
+ function relation(){let a=expr();while(['=','≡','<','>','<=','>='].includes(peek()))a={k:take(peek()).k,a,b:expr()};return a;}
+ function expr(){let a=term();while(['+','-'].includes(peek()))a={k:take(peek()).k,a,b:term()};return a;}
+ function term(){let a=unary();while(true){let k=peek();if(k==='*'||k==='/'){take(k);a={k,a,b:unary(),explicit:true};}else if(['n','v','sqrt','('].includes(k)){if(a.k==='n'&&k==='n')throw Error('Separate numbers');a={k:'*',a,b:unary(),explicit:false};}else return a;}}
+ function unary(){if(++depth>60)throw Error('Too many operations');let a;if(peek()==='-'||peek()==='+'){let op=take(peek()).k;a={k:op==='-'?'neg':'pos',a:unary()};}else a=power();depth--;return a;}
+ function power(){let a=atom();if(peek()==='^'){take('^');a={k:'^',a,b:unary()};}return a;}
+ function atom(){let k=peek();if(k==='n'||k==='v')return take(k);if(k==='('){take('(');let a=expr();take(')');return {k:'group',a};}if(k==='sqrt'){take('sqrt');return {k:'sqrt',a:atom()};}throw Error('Incomplete expression');}
+ const a=relation();take('end');return a;
+}
+const row=(...p)=>'<mrow>'+p.join('')+'</mrow>',op=s=>'<mo>'+escape(s)+'</mo>',unGroup=a=>a.k==='group'?a.a:a;
+function render(a){
+ switch(a.k){
+ case 'n':return '<mn>'+escape(a.v)+'</mn>';
+ case 'v':return '<mi>'+escape(a.v==='pi'?'π':a.v)+'</mi>';
+ case 'group':return row(op('('),render(a.a),op(')'));
+ case 'sqrt':return '<msqrt>'+render(unGroup(a.a))+'</msqrt>';
+ case 'neg':case 'pos':return row(op(a.k==='neg'?'−':'+'),render(a.a));
+ case '/':return '<mfrac>'+render(unGroup(a.a))+render(unGroup(a.b))+'</mfrac>';
+ case '^':return '<msup>'+render(a.a)+render(unGroup(a.b))+'</msup>';
+ case '*':return row(render(a.a),op(a.explicit?'×':'\u2062'),render(a.b));
+ default:return row(render(a.a),op({'-':'−','<=':'≤','>=':'≥'}[a.k]||a.k),render(a.b));
+ }
+}
+function math(raw){const s=String(raw);return '<math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="'+escape(s)+'">'+render(parse(s))+'</math>';}
+function staticMath(raw){
+ const value=String(raw),encoded=encodeURIComponent(value).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
+ return '<math class=nj-algebra-math data-nj-expression='+encoded+'>'+render(parse(value))+'</math>';
+}
+// In Jekyll, display fields may be inserted as HTML or escaped as text,
+// and skill.js uses textContent for diagnostic feedback. Repair the latter
+// by decoding only our expression attribute and re-rendering the parsed AST.
+// Never insert the original HTML as executable markup.
+const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+function formatText(value){
+ const s=String(value);let last=0,out='';
+ for(const m of s.matchAll(displayToken)){
+  out+=escape(s.slice(last,m.index));let raw=m[2];
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
+  catch{out+=escape(raw??m[0]);}
+  last=m.index+m[0].length;
+ }
+ return out+escape(s.slice(last));
+}
+const api={parse,math,staticMath,formatText,normalize};
+if(typeof module==='object'&&module.exports)module.exports=api;
+if(typeof document==='undefined')return;
+if(window.NJAlgebraInput?.pageDisplayRevision)return;
+const existing=window.NJAlgebraInput;
+api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+const installed=new WeakMap();
+function attach(input,spec,control){
+ if(installed.has(input))return;
+ const preview=document.createElement('div');preview.className='nj-algebra-preview';preview.hidden=true;preview.setAttribute('aria-label','Notation preview');
+ const update=()=>{const value=input.value.trim();if(!value){preview.hidden=true;preview.replaceChildren();return;}preview.hidden=false;try{preview.innerHTML='<span class="nj-preview-label">As written</span>'+math(value);preview.dataset.valid='true';}catch{preview.textContent='Keep typing to complete the notation.';preview.dataset.valid='false';}};
+ const buttons=control.querySelector('.math-keys');if(buttons){
+  const vars=Array.isArray(spec.variables)?spec.variables.filter(v=>/^[a-zA-Z]$/.test(v)):['x','y'];
+  const existing=Array.from(buttons.querySelectorAll('.math-key'));for(const b of existing)if(['x','y','='].includes(b.textContent)&&(b.textContent!=='='||spec.answer_type==='algebra'))b.remove();
+  for(const token of [...new Set([...vars,'+','÷'])].reverse()){
+   if(Array.from(buttons.querySelectorAll('.math-key')).some(b=>b.textContent===token))continue;
+   const b=document.createElement('button');b.type='button';b.className='math-key';b.textContent=token;b.setAttribute('aria-label','Insert '+token);
+   b.addEventListener('click',()=>{input.setRangeText(token,input.selectionStart??input.value.length,input.selectionEnd??input.value.length,'end');input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));});buttons.prepend(b);
+  }
+  buttons.after(preview);
+ }else control.append(preview);
+ installed.set(input,update);input.addEventListener('input',update);update();
+}
+function scan(){
+ for(const card of document.querySelectorAll('.question[data-spec]')){
+  let spec;try{spec=JSON.parse(card.dataset.spec);}catch{continue;}
+  const forms=spec.answer_type==='multi_part'?(spec.parts||[]).map((p,i)=>[p,card.querySelectorAll('.multi-row')[i]]):[[spec,card]];
+  for(const [p,root] of forms){if(!root||!['algebra','equation','inequality'].includes(p.answer_type))continue;const input=root.querySelector('.answer-control input[type=text]');if(input)attach(input,p,input.closest('.answer-control'));}
+ }
+ for(const node of document.querySelectorAll('[data-nj-algebra-preview]')){const input=node.querySelector('input[type=text]');if(input)attach(input,{answer_type:'algebra',variables:(node.dataset.variables||'xy').split('')},node);}
+}
+const skip='script,style,math,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
+function upgrade(root){
+ if(!root||!document.createTreeWalker)return;
+ function convert(t){
+  if(t.parentElement?.closest(skip))return;
+  const value=t.nodeValue||'';
+  if(![...value.matchAll(displayToken)].length)return;
+  const wrapper=document.createElement('span');
+  wrapper.innerHTML=formatText(value);
+  t.replaceWith(...wrapper.childNodes);
+ }
+ if(root.nodeType===3){convert(root);return;}
+ if(root.nodeType===1&&root.closest(skip))return;
+ const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
+ while(tw.nextNode())nodes.push(tw.currentNode);
+ for(const t of nodes)convert(t);
+}
+const delegate=existing&&typeof existing.scan==='function'&&typeof existing.refresh==='function';
+function scanAll(){if(delegate)existing.scan();else scan();}
+function setup(){
+ if(!document.getElementById('nj-algebra-input-styles')){
+  const css=document.createElement('style');css.id='nj-algebra-input-styles';css.textContent='.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.22}.nj-algebra-preview{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#f5f9fb;border:1px solid #c9dce4;border-radius:7px;color:#23445e;padding:8px;min-height:34px;overflow:auto;margin-top:5px}.nj-algebra-preview[hidden]{display:none!important}.nj-preview-label{font-size:.75rem;color:#526877;font-weight:650}.nj-algebra-preview math{font-size:1.35em}.nj-algebra-preview[data-valid=false]{color:#795617;font-size:.82rem}';document.head.append(css);
+ }
+ scanAll();upgrade(document.body);
+ if(typeof MutationObserver==='function'){
+  const ob=new MutationObserver(records=>{let need=false;for(const r of records){
+   if(r.type==='characterData'){upgrade(r.target);continue;}
+   for(const node of r.addedNodes){upgrade(node);if(node.nodeType===1&&(node.matches?.('.answer-control,.question,[data-nj-algebra-preview]')||node.querySelector?.('.answer-control,[data-nj-algebra-preview]')))need=true;}
+  }if(need)scanAll();});ob.observe(document.body,{subtree:true,childList:true,characterData:true});
+ }
+ document.addEventListener('click',e=>{if(e.target.closest?.('#reset,[data-algebra-clear]'))queueMicrotask(()=>{for(const input of document.querySelectorAll('input[type=text]'))api.refresh(input);});});
+}
+api.scan=scanAll;api.refresh=input=>delegate?existing.refresh(input):installed.get(input)?.();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+})();
+
+</script>
+
 <script>
 (function(){
 'use strict';

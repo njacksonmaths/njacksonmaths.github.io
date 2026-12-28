@@ -4,7 +4,7 @@ title: Coefficients Terms and Constants
 skill_id: skill-algebra--algebraic-notation-and-expressions--using-algebraic-notation--coefficients-terms-and-constants
 objective: Identify signed terms, numerical coefficients, variable parts and constant terms in algebraic expressions.
 hero:
-  left: ⟦5x-3y+7⟧
+  left: <math class=nj-algebra-math data-nj-expression=5x-3y%2B7><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>+</mo><mn>7</mn></mrow></math>
   right: 3 terms
   caption: Coefficients 5 and −3; constant 7.
 video_id: ''
@@ -17,74 +17,74 @@ video_plan:
 - Use fractions and decimals as coefficients, and recognise expressions with no written constant term.
 examples:
 - heading: Identify the terms
-  prompt: List the terms in ⟦5x-3y+7⟧.
+  prompt: List the terms in <math class=nj-algebra-math data-nj-expression=5x-3y%2B7><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>+</mo><mn>7</mn></mrow></math>.
   steps:
-  - 'Read across the expression: the first term is ⟦5x⟧.'
-  - 'Keep the minus sign with the next term: ⟦-3y⟧.'
-  - The final term is ⟦7⟧, which contains no variable.
-  answer: ⟦5x⟧, ⟦-3y⟧, ⟦7⟧
+  - 'Read across the expression: the first term is <math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math>.'
+  - 'Keep the minus sign with the next term: <math class=nj-algebra-math data-nj-expression=-3y><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math>.'
+  - The final term is <math class=nj-algebra-math data-nj-expression=7><mn>7</mn></math>, which contains no variable.
+  answer: <math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-3y><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=7><mn>7</mn></math>
   note: There are three terms. Do not count the operation signs as extra terms.
 - heading: Read negative coefficients
-  prompt: What are the coefficients of a and b, and the constant in ⟦-4a+6b-9⟧?
+  prompt: What are the coefficients of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math>, and the constant in <math class=nj-algebra-math data-nj-expression=-4a%2B6b-9><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>+</mo><mrow><mn>6</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mn>9</mn></mrow></math>?
   steps:
-  - The term ⟦-4a⟧ has coefficient −4.
-  - The term ⟦6b⟧ has coefficient 6.
-  - The term ⟦-9⟧ has no variable, so it is the constant.
+  - The term <math class=nj-algebra-math data-nj-expression=-4a><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math> has coefficient −4.
+  - The term <math class=nj-algebra-math data-nj-expression=6b><mrow><mn>6</mn><mo>⁢</mo><mi>b</mi></mrow></math> has coefficient 6.
+  - The term <math class=nj-algebra-math data-nj-expression=-9><mrow><mo>−</mo><mn>9</mn></mrow></math> has no variable, so it is the constant.
   answer: 'Coefficients: −4 and 6. Constant: −9.'
   note: The sign belongs to the coefficient and to the constant.
 - heading: Implied coefficients
-  prompt: Identify the coefficients of m and n in ⟦m-n+8⟧.
+  prompt: Identify the coefficients of <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math> and <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math> in <math class=nj-algebra-math data-nj-expression=m-n%2B8><mrow><mrow><mi>m</mi><mo>−</mo><mi>n</mi></mrow><mo>+</mo><mn>8</mn></mrow></math>.
   steps:
-  - 'A letter on its own means one times that letter: ⟦m=1m⟧.'
-  - 'A negative letter means negative one times that letter: ⟦-n=-1n⟧.'
+  - 'A letter on its own means one times that letter: <math class=nj-algebra-math data-nj-expression=m%3D1m><mrow><mi>m</mi><mo>=</mo><mrow><mn>1</mn><mo>⁢</mo><mi>m</mi></mrow></mrow></math>.'
+  - 'A negative letter means negative one times that letter: <math class=nj-algebra-math data-nj-expression=-n%3D-1n><mrow><mrow><mo>−</mo><mi>n</mi></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>⁢</mo><mi>n</mi></mrow></mrow></math>.'
   - 8 is a constant and is not the coefficient of either variable.
-  answer: 'Coefficient of m: 1. Coefficient of n: −1.'
+  answer: 'Coefficient of <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math>: 1. Coefficient of <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math>: −1.'
   note: A missing written coefficient does not mean a coefficient of zero.
 - heading: A fractional coefficient
-  prompt: What are the coefficient of p and the constant in ⟦p/4-6⟧?
+  prompt: What are the coefficient of <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math> and the constant in <math class=nj-algebra-math data-nj-expression=p%2F4-6><mrow><mfrac><mi>p</mi><mn>4</mn></mfrac><mo>−</mo><mn>6</mn></mrow></math>?
   steps:
   - Dividing p by 4 is the same as multiplying p by one quarter.
-  - The coefficient of p is ⟦1/4⟧.
-  - The second term is ⟦-6⟧, which is the constant.
-  answer: 'Coefficient: ⟦1/4⟧. Constant: −6.'
+  - The coefficient of <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math> is <math class=nj-algebra-math data-nj-expression=1%2F4><mfrac><mn>1</mn><mn>4</mn></mfrac></math>.
+  - The second term is <math class=nj-algebra-math data-nj-expression=-6><mrow><mo>−</mo><mn>6</mn></mrow></math>, which is the constant.
+  answer: 'Coefficient: <math class=nj-algebra-math data-nj-expression=1%2F4><mfrac><mn>1</mn><mn>4</mn></mfrac></math>. Constant: −6.'
   note: Numerical coefficients can be fractions or decimals as well as integers.
 diagnostic:
-- prompt: How many terms are written in ⟦3x-2y+8⟧?
+- prompt: How many terms are written in <math class=nj-algebra-math data-nj-expression=3x-2y%2B8><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>+</mo><mn>8</mn></mrow></math>?
   options:
   - text: '2'
     correct: false
     feedback: Both variable terms and the constant count as terms.
   - text: '3'
     correct: true
-    feedback: Correct. The terms are ⟦3x⟧, ⟦-2y⟧ and ⟦8⟧.
+    feedback: Correct. The terms are <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-2y><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=8><mn>8</mn></math>.
   - text: '4'
     correct: false
     feedback: The operation signs are part of the terms, not separate terms.
   - text: '5'
     correct: false
     feedback: A number and its letter multiplied together form one term.
-- prompt: What is the coefficient of q in ⟦7p-q-5⟧?
+- prompt: What is the coefficient of <math class=nj-algebra-math data-nj-expression=q><mi>q</mi></math> in <math class=nj-algebra-math data-nj-expression=7p-q-5><mrow><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>p</mi></mrow><mo>−</mo><mi>q</mi></mrow><mo>−</mo><mn>5</mn></mrow></math>?
   options:
   - text: '1'
     correct: false
-    feedback: 'The sign is negative: −q means −1 times q.'
+    feedback: 'The sign is negative: <math class=nj-algebra-math data-nj-expression=%E2%88%92q><mrow><mo>−</mo><mi>q</mi></mrow></math> means −1 times <math class=nj-algebra-math data-nj-expression=q><mi>q</mi></math>.'
   - text: '0'
     correct: false
-    feedback: There is a q term, with an implied coefficient.
+    feedback: There is a <math class=nj-algebra-math data-nj-expression=q><mi>q</mi></math> term, with an implied coefficient.
   - text: −1
     correct: true
-    feedback: Correct. The term −q has an implied coefficient of −1.
+    feedback: Correct. The term <math class=nj-algebra-math data-nj-expression=%E2%88%92q><mrow><mo>−</mo><mi>q</mi></mrow></math> has an implied coefficient of −1.
   - text: −5
     correct: false
-    feedback: −5 is the constant, not the coefficient of q.
-- prompt: What is the constant term in ⟦4-3a+2b⟧?
+    feedback: −5 is the constant, not the coefficient of <math class=nj-algebra-math data-nj-expression=q><mi>q</mi></math>.
+- prompt: What is the constant term in <math class=nj-algebra-math data-nj-expression=4-3a%2B2b><mrow><mrow><mn>4</mn><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow></math>?
   options:
   - text: −3
     correct: false
-    feedback: −3 multiplies a, so it is a coefficient.
+    feedback: −3 multiplies <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>, so it is a coefficient.
   - text: '2'
     correct: false
-    feedback: 2 multiplies b.
+    feedback: 2 multiplies <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math>.
   - text: '0'
     correct: false
     feedback: A constant term is present, even though it is not last.
@@ -94,26 +94,26 @@ diagnostic:
 practice:
 - heading: Identify terms and count them
   items:
-  - prompt: How many terms are written in ⟦6x+9⟧?
-    solution: The two terms are ⟦6x⟧ and ⟦9⟧.
+  - prompt: How many terms are written in <math class=nj-algebra-math data-nj-expression=6x%2B9><mrow><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>9</mn></mrow></math>?
+    solution: The two terms are <math class=nj-algebra-math data-nj-expression=6x><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=9><mn>9</mn></math>.
     answer_type: integer
     answer: '2'
     input_hint: Include the negative sign if needed.
-  - prompt: Write the second term in ⟦8a-5b+3⟧, including its sign.
-    solution: The first term is ⟦8a⟧, the second is ⟦-5b⟧ and the third is ⟦3⟧.
+  - prompt: Write the second term in <math class=nj-algebra-math data-nj-expression=8a-5b%2B3><mrow><mrow><mrow><mn>8</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>+</mo><mn>3</mn></mrow></math>, including its sign.
+    solution: The first term is <math class=nj-algebra-math data-nj-expression=8a><mrow><mn>8</mn><mo>⁢</mo><mi>a</mi></mrow></math>, the second is <math class=nj-algebra-math data-nj-expression=-5b><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and the third is <math class=nj-algebra-math data-nj-expression=3><mn>3</mn></math>.
     answer_type: algebra
     answer: -5b
     variables:
     - b
     input_hint: Type the expression using letters; include its sign. Use / for fractions and ^ for powers.
     single_term: true
-  - prompt: How many terms are written in ⟦9-2p+3q-4r⟧?
-    solution: 'Count the signed terms: ⟦9⟧, ⟦-2p⟧, ⟦3q⟧, ⟦-4r⟧. There are 4.'
+  - prompt: How many terms are written in <math class=nj-algebra-math data-nj-expression=9-2p%2B3q-4r><mrow><mrow><mrow><mn>9</mn><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>r</mi></mrow></mrow></math>?
+    solution: 'Count the signed terms: <math class=nj-algebra-math data-nj-expression=9><mn>9</mn></math>, <math class=nj-algebra-math data-nj-expression=-2p><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>p</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=3q><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-4r><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>r</mi></mrow></math>. There are 4.'
     answer_type: integer
     answer: '4'
     input_hint: Include the negative sign if needed.
-  - prompt: Write the first term in ⟦-m+5n-2⟧, including its sign.
-    solution: The first term is ⟦-m⟧ (equivalently ⟦-1m⟧).
+  - prompt: Write the first term in <math class=nj-algebra-math data-nj-expression=-m%2B5n-2><mrow><mrow><mrow><mo>−</mo><mi>m</mi></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>n</mi></mrow></mrow><mo>−</mo><mn>2</mn></mrow></math>, including its sign.
+    solution: The first term is <math class=nj-algebra-math data-nj-expression=-m><mrow><mo>−</mo><mi>m</mi></mrow></math> (equivalently <math class=nj-algebra-math data-nj-expression=-1m><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>⁢</mo><mi>m</mi></mrow></math>).
     answer_type: algebra
     answer: -m
     variables:
@@ -122,40 +122,40 @@ practice:
     single_term: true
 - heading: Identify coefficients and constants
   items:
-  - prompt: What is the coefficient of x in ⟦-7x+4⟧?
-    solution: In ⟦-7x⟧, −7 is the number multiplying x.
+  - prompt: What is the coefficient of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> in <math class=nj-algebra-math data-nj-expression=-7x%2B4><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>4</mn></mrow></math>?
+    solution: In <math class=nj-algebra-math data-nj-expression=-7x><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math>, −7 is the number multiplying x.
     answer_type: integer
     answer: '-7'
     input_hint: Include the negative sign if needed.
-  - prompt: What is the constant in ⟦6p-11⟧?
-    solution: The constant term is ⟦-11⟧. It has no variable.
+  - prompt: What is the constant in <math class=nj-algebra-math data-nj-expression=6p-11><mrow><mrow><mn>6</mn><mo>⁢</mo><mi>p</mi></mrow><mo>−</mo><mn>11</mn></mrow></math>?
+    solution: The constant term is <math class=nj-algebra-math data-nj-expression=-11><mrow><mo>−</mo><mn>11</mn></mrow></math>. It has no variable.
     answer_type: integer
     answer: '-11'
     input_hint: Include the negative sign if needed.
-  - prompt: What is the coefficient of b in ⟦4a+b-9⟧?
-    solution: The term b is the same as ⟦1b⟧, so its coefficient is 1.
+  - prompt: What is the coefficient of <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math> in <math class=nj-algebra-math data-nj-expression=4a%2Bb-9><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>+</mo><mi>b</mi></mrow><mo>−</mo><mn>9</mn></mrow></math>?
+    solution: The term <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math> is the same as <math class=nj-algebra-math data-nj-expression=1b><mrow><mn>1</mn><mo>⁢</mo><mi>b</mi></mrow></math>, so its coefficient is 1.
     answer_type: integer
     answer: '1'
     input_hint: Include the negative sign if needed.
-  - prompt: What is the coefficient of t in ⟦5-s-t⟧?
-    solution: The last term is ⟦-t⟧, meaning ⟦-1t⟧. Its coefficient is −1.
+  - prompt: What is the coefficient of <math class=nj-algebra-math data-nj-expression=t><mi>t</mi></math> in <math class=nj-algebra-math data-nj-expression=5-s-t><mrow><mrow><mn>5</mn><mo>−</mo><mi>s</mi></mrow><mo>−</mo><mi>t</mi></mrow></math>?
+    solution: The last term is <math class=nj-algebra-math data-nj-expression=-t><mrow><mo>−</mo><mi>t</mi></mrow></math>, meaning <math class=nj-algebra-math data-nj-expression=-1t><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>⁢</mo><mi>t</mi></mrow></math>. Its coefficient is −1.
     answer_type: integer
     answer: '-1'
     input_hint: Include the negative sign if needed.
 - heading: Interpret more varied expressions
   items:
-  - prompt: What is the coefficient of n in ⟦n/5+3m-4⟧?
-    solution: The term ⟦n/5⟧ means one fifth multiplied by n. The coefficient is ⟦1/5⟧.
+  - prompt: What is the coefficient of <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math> in <math class=nj-algebra-math data-nj-expression=n%2F5%2B3m-4><mrow><mrow><mfrac><mi>n</mi><mn>5</mn></mfrac><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>−</mo><mn>4</mn></mrow></math>?
+    solution: The term <math class=nj-algebra-math data-nj-expression=n%2F5><mfrac><mi>n</mi><mn>5</mn></mfrac></math> means one fifth multiplied by n. The coefficient is <math class=nj-algebra-math data-nj-expression=1%2F5><mfrac><mn>1</mn><mn>5</mn></mfrac></math>.
     answer_type: fraction
     answer: 1/5
     input_hint: Include the negative sign if needed. Use / for fractions.
-  - prompt: What is the coefficient of r in ⟦-0.6r+2s+7⟧?
-    solution: The r term is ⟦-0.6r⟧, so its coefficient is −0.6.
+  - prompt: What is the coefficient of <math class=nj-algebra-math data-nj-expression=r><mi>r</mi></math> in <math class=nj-algebra-math data-nj-expression=-0.6r%2B2s%2B7><mrow><mrow><mrow><mrow><mo>−</mo><mn>0.6</mn></mrow><mo>⁢</mo><mi>r</mi></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>s</mi></mrow></mrow><mo>+</mo><mn>7</mn></mrow></math>?
+    solution: The <math class=nj-algebra-math data-nj-expression=r><mi>r</mi></math> term is <math class=nj-algebra-math data-nj-expression=-0.6r><mrow><mrow><mo>−</mo><mn>0.6</mn></mrow><mo>⁢</mo><mi>r</mi></mrow></math>, so its coefficient is −0.6.
     answer_type: fraction
     answer: '-0.6'
     input_hint: Include the negative sign if needed.
-  - prompt: Write the second term in ⟦2p-3qr+8⟧, including its sign.
-    solution: The second term is ⟦-3qr⟧. Its coefficient is −3 and its variable part is qr.
+  - prompt: Write the second term in <math class=nj-algebra-math data-nj-expression=2p-3qr%2B8><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow><mo>⁢</mo><mi>r</mi></mrow></mrow><mo>+</mo><mn>8</mn></mrow></math>, including its sign.
+    solution: The second term is <math class=nj-algebra-math data-nj-expression=-3qr><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>q</mi></mrow><mo>⁢</mo><mi>r</mi></mrow></math>. Its coefficient is −3 and its variable part is <math class=nj-algebra-math data-nj-expression=qr><mrow><mi>q</mi><mo>⁢</mo><mi>r</mi></mrow></math>.
     answer_type: algebra
     answer: -3qr
     variables:
@@ -163,13 +163,13 @@ practice:
     - r
     input_hint: Type the expression using letters; include its sign. Use / for fractions and ^ for powers.
     single_term: true
-  - prompt: What is the constant part of ⟦-4a+b⟧? Enter 0 if no constant term is written.
+  - prompt: What is the constant part of <math class=nj-algebra-math data-nj-expression=-4a%2Bb><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>+</mo><mi>b</mi></mrow></math>? Enter 0 if no constant term is written.
     solution: Both terms contain variables. There is no written constant term, so the constant part is 0.
     answer_type: integer
     answer: '0'
     input_hint: Include the negative sign if needed.
 challenge:
-  prompt: 'Sam writes ⟦5x-x+3⟧ and says it has only two terms because the x terms are like terms. (a) How many terms are written before simplifying? (b) Write the second term, including its sign. (c) Write an expression for the sum of three terms: an x term with coefficient −1, a y term with coefficient 5, and constant −4. Explain why a term and a coefficient are not the same thing.'
+  prompt: 'Sam writes <math class=nj-algebra-math data-nj-expression=5x-x%2B3><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mi>x</mi></mrow><mo>+</mo><mn>3</mn></mrow></math> and says it has only two terms because the <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> terms are like terms. (a) How many terms are written before simplifying? (b) Write the second term, including its sign. (c) Write an expression for the sum of three terms: an <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> term with coefficient −1, a <math class=nj-algebra-math data-nj-expression=y><mi>y</mi></math> term with coefficient 5, and constant −4. Explain why a term and a coefficient are not the same thing.'
   answer_type: multi_part
   parts:
   - label: a) Number of written terms
@@ -190,7 +190,7 @@ challenge:
     - x
     - y
     input_hint: Type the expression using letters; include its sign. Use / for fractions and ^ for powers.
-  solution: '(a) There are three written terms: ⟦5x⟧, ⟦-x⟧ and ⟦3⟧. Only after collecting like terms does the expression become ⟦4x+3⟧, with two terms. (b) The second term is ⟦-x⟧, with coefficient −1. (c) One expression is ⟦-x+5y-4⟧. A term includes the numerical multiplier and any variable part; a coefficient is only the numerical multiplier.'
+  solution: '(a) There are three written terms: <math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=3><mn>3</mn></math>. Only after collecting like terms does the expression become <math class=nj-algebra-math data-nj-expression=4x%2B3><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>3</mn></mrow></math>, with two terms. (b) The second term is <math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math>, with coefficient −1. (c) One expression is <math class=nj-algebra-math data-nj-expression=-x%2B5y-4><mrow><mrow><mrow><mo>−</mo><mi>x</mi></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>−</mo><mn>4</mn></mrow></math>. A term includes the numerical multiplier and any variable part; a coefficient is only the numerical multiplier.'
 related:
 - kind: Prerequisite
   title: Writing Expressions from Words
@@ -231,7 +231,7 @@ related:
 <h3>An expression is made up of terms</h3><p>A term in an expression is a number, variable or product, possibly including division by a fixed number. In expressions like the ones below, addition and subtraction separate the terms. Keep the sign with each term.</p>
 <div class="ctc-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5x-3y+7"><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>+</mo><mn>7</mn></mrow></math></div><div class="ctc-termbar" aria-label="Three signed terms: 5x, negative 3y, and positive 7"><span class="ctc-chip ctc-static"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5x"><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math></span><span class="ctc-chip ctc-static"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3y"><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math></span><span class="ctc-chip ctc-static constant"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="+7"><mrow><mo>+</mo><mn>7</mn></mrow></math></span></div>
 <p>There are <strong>three terms</strong>: two containing variables, and one constant. The plus sign on a positive term can be omitted when that term is written on its own.</p>
-<h3>Coefficient, variable part and constant</h3><div class="ctc-grid"><div class="ctc-card"><div class="ctc-label">Variable term</div><div class="ctc-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3y"><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math></div><p><strong>Coefficient:</strong> −3 (the numerical multiplier).</p><p><strong>Variable part:</strong> y (the letter or product of letters).</p></div><div class="ctc-card" style="background:#fff8e9;border-color:#e6c58a"><div class="ctc-label">Constant term</div><div class="ctc-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="+7"><mrow><mo>+</mo><mn>7</mn></mrow></math></div><p><strong>Constant:</strong> 7 (a fixed value).</p><p>There is no variable part.</p></div></div>
+<h3>Coefficient, variable part and constant</h3><div class="ctc-grid"><div class="ctc-card"><div class="ctc-label">Variable term</div><div class="ctc-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3y"><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math></div><p><strong>Coefficient:</strong> −3 (the numerical multiplier).</p><p><strong>Variable part:</strong> <math class=nj-algebra-math data-nj-expression=y><mi>y</mi></math> (the letter or product of letters).</p></div><div class="ctc-card" style="background:#fff8e9;border-color:#e6c58a"><div class="ctc-label">Constant term</div><div class="ctc-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="+7"><mrow><mo>+</mo><mn>7</mn></mrow></math></div><p><strong>Constant:</strong> 7 (a fixed value).</p><p>There is no variable part.</p></div></div>
 <table class="ctc-table"><thead><tr><th scope="col">Term</th><th scope="col">Coefficient</th><th scope="col">Variable part</th></tr></thead><tbody><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5x"><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math></td><td>5</td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3y"><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math></td><td>−3</td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="y"><mi>y</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a"><mi>a</mi></math></td><td>1</td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a"><mi>a</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-b"><mrow><mo>−</mo><mi>b</mi></mrow></math></td><td>−1</td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="b"><mi>b</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="p/4"><mfrac><mi>p</mi><mn>4</mn></mfrac></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="1/4"><mfrac><mn>1</mn><mn>4</mn></mfrac></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="p"><mi>p</mi></math></td></tr></tbody></table>
 <div class="ctc-detail"><h4>Remember implied coefficients</h4><p><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x=1x"><mrow><mi>x</mi><mo>=</mo><mrow><mn>1</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-x=-1x"><mrow><mrow><mo>−</mo><mi>x</mi></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></mrow></math>. The coefficient is not zero just because a number is not written.</p></div>
 <h3>A constant can appear anywhere</h3><p>In <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4-3a+2b"><mrow><mrow><mn>4</mn><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow></math>, 4 is the constant term, even though it comes first. In <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a-b"><mrow><mi>a</mi><mo>−</mo><mi>b</mi></mrow></math> there is no written constant term; the constant part is 0.</p>
@@ -250,6 +250,132 @@ related:
 <div class="warning"><strong>Common mistakes:</strong> dropping a minus sign; writing a letter as part of a coefficient; reading an implied coefficient as zero; treating the number and letter of a product as separate terms; and assuming the last term must be constant.</div>
 <div class="recap" id="prerequisite"><strong>Before you begin</strong><p>Recall how a letter represents a number and how verbal calculations become algebraic expressions.</p></div>
 </div>
+<style>
+math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.25}
+</style>
+
+<script>
+/* Page-local algebra notation rendering and preview; original marking data is unchanged. */
+(function(){
+'use strict';
+const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
+function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+function parse(raw){
+ const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
+ while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
+ t.push({k:'end'});let i=0,depth=0;const peek=()=>t[i].k,take=k=>{if(peek()!==k)throw Error('Incomplete expression');return t[i++];};
+ function relation(){let a=expr();while(['=','≡','<','>','<=','>='].includes(peek()))a={k:take(peek()).k,a,b:expr()};return a;}
+ function expr(){let a=term();while(['+','-'].includes(peek()))a={k:take(peek()).k,a,b:term()};return a;}
+ function term(){let a=unary();while(true){let k=peek();if(k==='*'||k==='/'){take(k);a={k,a,b:unary(),explicit:true};}else if(['n','v','sqrt','('].includes(k)){if(a.k==='n'&&k==='n')throw Error('Separate numbers');a={k:'*',a,b:unary(),explicit:false};}else return a;}}
+ function unary(){if(++depth>60)throw Error('Too many operations');let a;if(peek()==='-'||peek()==='+'){let op=take(peek()).k;a={k:op==='-'?'neg':'pos',a:unary()};}else a=power();depth--;return a;}
+ function power(){let a=atom();if(peek()==='^'){take('^');a={k:'^',a,b:unary()};}return a;}
+ function atom(){let k=peek();if(k==='n'||k==='v')return take(k);if(k==='('){take('(');let a=expr();take(')');return {k:'group',a};}if(k==='sqrt'){take('sqrt');return {k:'sqrt',a:atom()};}throw Error('Incomplete expression');}
+ const a=relation();take('end');return a;
+}
+const row=(...p)=>'<mrow>'+p.join('')+'</mrow>',op=s=>'<mo>'+escape(s)+'</mo>',unGroup=a=>a.k==='group'?a.a:a;
+function render(a){
+ switch(a.k){
+ case 'n':return '<mn>'+escape(a.v)+'</mn>';
+ case 'v':return '<mi>'+escape(a.v==='pi'?'π':a.v)+'</mi>';
+ case 'group':return row(op('('),render(a.a),op(')'));
+ case 'sqrt':return '<msqrt>'+render(unGroup(a.a))+'</msqrt>';
+ case 'neg':case 'pos':return row(op(a.k==='neg'?'−':'+'),render(a.a));
+ case '/':return '<mfrac>'+render(unGroup(a.a))+render(unGroup(a.b))+'</mfrac>';
+ case '^':return '<msup>'+render(a.a)+render(unGroup(a.b))+'</msup>';
+ case '*':return row(render(a.a),op(a.explicit?'×':'\u2062'),render(a.b));
+ default:return row(render(a.a),op({'-':'−','<=':'≤','>=':'≥'}[a.k]||a.k),render(a.b));
+ }
+}
+function math(raw){const s=String(raw);return '<math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="'+escape(s)+'">'+render(parse(s))+'</math>';}
+function staticMath(raw){
+ const value=String(raw),encoded=encodeURIComponent(value).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
+ return '<math class=nj-algebra-math data-nj-expression='+encoded+'>'+render(parse(value))+'</math>';
+}
+// In Jekyll, display fields may be inserted as HTML or escaped as text,
+// and skill.js uses textContent for diagnostic feedback. Repair the latter
+// by decoding only our expression attribute and re-rendering the parsed AST.
+// Never insert the original HTML as executable markup.
+const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+function formatText(value){
+ const s=String(value);let last=0,out='';
+ for(const m of s.matchAll(displayToken)){
+  out+=escape(s.slice(last,m.index));let raw=m[2];
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
+  catch{out+=escape(raw??m[0]);}
+  last=m.index+m[0].length;
+ }
+ return out+escape(s.slice(last));
+}
+const api={parse,math,staticMath,formatText,normalize};
+if(typeof module==='object'&&module.exports)module.exports=api;
+if(typeof document==='undefined')return;
+if(window.NJAlgebraInput?.pageDisplayRevision)return;
+const existing=window.NJAlgebraInput;
+api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+const installed=new WeakMap();
+function attach(input,spec,control){
+ if(installed.has(input))return;
+ const preview=document.createElement('div');preview.className='nj-algebra-preview';preview.hidden=true;preview.setAttribute('aria-label','Notation preview');
+ const update=()=>{const value=input.value.trim();if(!value){preview.hidden=true;preview.replaceChildren();return;}preview.hidden=false;try{preview.innerHTML='<span class="nj-preview-label">As written</span>'+math(value);preview.dataset.valid='true';}catch{preview.textContent='Keep typing to complete the notation.';preview.dataset.valid='false';}};
+ const buttons=control.querySelector('.math-keys');if(buttons){
+  const vars=Array.isArray(spec.variables)?spec.variables.filter(v=>/^[a-zA-Z]$/.test(v)):['x','y'];
+  const existing=Array.from(buttons.querySelectorAll('.math-key'));for(const b of existing)if(['x','y','='].includes(b.textContent)&&(b.textContent!=='='||spec.answer_type==='algebra'))b.remove();
+  for(const token of [...new Set([...vars,'+','÷'])].reverse()){
+   if(Array.from(buttons.querySelectorAll('.math-key')).some(b=>b.textContent===token))continue;
+   const b=document.createElement('button');b.type='button';b.className='math-key';b.textContent=token;b.setAttribute('aria-label','Insert '+token);
+   b.addEventListener('click',()=>{input.setRangeText(token,input.selectionStart??input.value.length,input.selectionEnd??input.value.length,'end');input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));});buttons.prepend(b);
+  }
+  buttons.after(preview);
+ }else control.append(preview);
+ installed.set(input,update);input.addEventListener('input',update);update();
+}
+function scan(){
+ for(const card of document.querySelectorAll('.question[data-spec]')){
+  let spec;try{spec=JSON.parse(card.dataset.spec);}catch{continue;}
+  const forms=spec.answer_type==='multi_part'?(spec.parts||[]).map((p,i)=>[p,card.querySelectorAll('.multi-row')[i]]):[[spec,card]];
+  for(const [p,root] of forms){if(!root||!['algebra','equation','inequality'].includes(p.answer_type))continue;const input=root.querySelector('.answer-control input[type=text]');if(input)attach(input,p,input.closest('.answer-control'));}
+ }
+ for(const node of document.querySelectorAll('[data-nj-algebra-preview]')){const input=node.querySelector('input[type=text]');if(input)attach(input,{answer_type:'algebra',variables:(node.dataset.variables||'xy').split('')},node);}
+}
+const skip='script,style,math,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
+function upgrade(root){
+ if(!root||!document.createTreeWalker)return;
+ function convert(t){
+  if(t.parentElement?.closest(skip))return;
+  const value=t.nodeValue||'';
+  if(![...value.matchAll(displayToken)].length)return;
+  const wrapper=document.createElement('span');
+  wrapper.innerHTML=formatText(value);
+  t.replaceWith(...wrapper.childNodes);
+ }
+ if(root.nodeType===3){convert(root);return;}
+ if(root.nodeType===1&&root.closest(skip))return;
+ const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
+ while(tw.nextNode())nodes.push(tw.currentNode);
+ for(const t of nodes)convert(t);
+}
+const delegate=existing&&typeof existing.scan==='function'&&typeof existing.refresh==='function';
+function scanAll(){if(delegate)existing.scan();else scan();}
+function setup(){
+ if(!document.getElementById('nj-algebra-input-styles')){
+  const css=document.createElement('style');css.id='nj-algebra-input-styles';css.textContent='.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.22}.nj-algebra-preview{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#f5f9fb;border:1px solid #c9dce4;border-radius:7px;color:#23445e;padding:8px;min-height:34px;overflow:auto;margin-top:5px}.nj-algebra-preview[hidden]{display:none!important}.nj-preview-label{font-size:.75rem;color:#526877;font-weight:650}.nj-algebra-preview math{font-size:1.35em}.nj-algebra-preview[data-valid=false]{color:#795617;font-size:.82rem}';document.head.append(css);
+ }
+ scanAll();upgrade(document.body);
+ if(typeof MutationObserver==='function'){
+  const ob=new MutationObserver(records=>{let need=false;for(const r of records){
+   if(r.type==='characterData'){upgrade(r.target);continue;}
+   for(const node of r.addedNodes){upgrade(node);if(node.nodeType===1&&(node.matches?.('.answer-control,.question,[data-nj-algebra-preview]')||node.querySelector?.('.answer-control,[data-nj-algebra-preview]')))need=true;}
+  }if(need)scanAll();});ob.observe(document.body,{subtree:true,childList:true,characterData:true});
+ }
+ document.addEventListener('click',e=>{if(e.target.closest?.('#reset,[data-algebra-clear]'))queueMicrotask(()=>{for(const input of document.querySelectorAll('input[type=text]'))api.refresh(input);});});
+}
+api.scan=scanAll;api.refresh=input=>delegate?existing.refresh(input):installed.get(input)?.();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+})();
+
+</script>
+
 <script>
 (function(){
 'use strict';

@@ -4,8 +4,8 @@ title: Writing Products and Quotients Algebraically
 skill_id: skill-algebra--algebraic-notation-and-expressions--using-algebraic-notation--writing-products-and-quotients-algebraically
 objective: Write products using conventional juxtaposition and quotients using a fraction bar, preserving the order and grouping of operations.
 hero:
-  left: ⟦x*7⟧
-  right: ⟦7x⟧
+  left: <math class=nj-algebra-math data-nj-expression=x%2A7><mrow><mi>x</mi><mo>×</mo><mn>7</mn></mrow></math>
+  right: <math class=nj-algebra-math data-nj-expression=7x><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow></math>
   caption: Put the numerical coefficient first and omit the multiplication sign.
 video_id: ''
 video_title: Writing products and quotients algebraically
@@ -18,97 +18,97 @@ video_plan:
 - Keep the original value and remember that denominators cannot equal zero.
 examples:
 - heading: Put the coefficient first
-  prompt: Write ⟦x*7⟧ in conventional algebraic notation.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=x%2A7><mrow><mi>x</mi><mo>×</mo><mn>7</mn></mrow></math> in conventional algebraic notation.
   steps:
-  - 'Multiplication is commutative: ⟦x*7=7*x⟧.'
+  - 'Multiplication is commutative: <math class=nj-algebra-math data-nj-expression=x%2A7%3D7%2Ax><mrow><mrow><mi>x</mi><mo>×</mo><mn>7</mn></mrow><mo>=</mo><mrow><mn>7</mn><mo>×</mo><mi>x</mi></mrow></mrow></math>.'
   - In algebra, write the number before the letter and omit the multiplication sign.
-  answer: ⟦7x⟧
-  note: The coefficient is 7. This does not mean ⟦x+7⟧.
+  answer: <math class=nj-algebra-math data-nj-expression=7x><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow></math>
+  note: The coefficient is 7. This does not mean <math class=nj-algebra-math data-nj-expression=x%2B7><mrow><mi>x</mi><mo>+</mo><mn>7</mn></mrow></math>.
 - heading: Multiply the numerical factors
-  prompt: Write ⟦3*a*4*b⟧ as a product without multiplication signs.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=3%2Aa%2A4%2Ab><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mn>4</mn></mrow><mo>×</mo><mi>b</mi></mrow></math> as a product without multiplication signs.
   steps:
-  - 'Rearrange the factors: ⟦3*4*a*b⟧.'
+  - 'Rearrange the factors: <math class=nj-algebra-math data-nj-expression=3%2A4%2Aa%2Ab><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mn>4</mn></mrow><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mi>b</mi></mrow></math>.'
   - Multiply 3 and 4 to get 12. Keep both letters.
-  answer: ⟦12ab⟧
+  answer: <math class=nj-algebra-math data-nj-expression=12ab><mrow><mrow><mn>12</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>
   note: Letters can be multiplied by writing them next to each other. Alphabetical order is customary.
 - heading: Write a quotient using a fraction bar
-  prompt: Write ⟦8⟧ ÷ ⟦m⟧ algebraically.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=8><mn>8</mn></math> ÷ <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math> algebraically.
   steps:
   - The dividend 8 is the first quantity, so it is the numerator.
-  - The divisor m is the second quantity, so it is the denominator.
-  answer: ⟦8/m⟧
-  note: Division is not commutative. The original quotient requires m to be non-zero.
+  - The divisor <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math> is the second quantity, so it is the denominator.
+  answer: <math class=nj-algebra-math data-nj-expression=8%2Fm><mfrac><mn>8</mn><mi>m</mi></mfrac></math>
+  note: Division is not commutative. The original quotient requires <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math> to be non-zero.
 - heading: Group the whole denominator
-  prompt: Write ⟦3x⟧ ÷ ⟦(2y)⟧ as an algebraic fraction.
+  prompt: Write <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math> ÷ <math class=nj-algebra-math data-nj-expression=%282y%29><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow><mo>)</mo></mrow></math> as an algebraic fraction.
   steps:
-  - The numerator is the whole expression ⟦3x⟧.
-  - The denominator is the whole expression ⟦2y⟧.
-  answer: ⟦3x/(2y)⟧
+  - The numerator is the whole expression <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math>.
+  - The denominator is the whole expression <math class=nj-algebra-math data-nj-expression=2y><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></math>.
+  answer: <math class=nj-algebra-math data-nj-expression=3x%2F%282y%29><mfrac><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></mfrac></math>
   note: When typing, enter 3x/(2y), not 3x/2y. The brackets ensure the whole product 2y is in the denominator.
 diagnostic:
-- prompt: Which is the conventional algebraic notation for ⟦b*5*a⟧?
+- prompt: Which is the conventional algebraic notation for <math class=nj-algebra-math data-nj-expression=b%2A5%2Aa><mrow><mrow><mi>b</mi><mo>×</mo><mn>5</mn></mrow><mo>×</mo><mi>a</mi></mrow></math>?
   options:
-  - text: ⟦5+a+b⟧
+  - text: <math class=nj-algebra-math data-nj-expression=5%2Ba%2Bb><mrow><mrow><mn>5</mn><mo>+</mo><mi>a</mi></mrow><mo>+</mo><mi>b</mi></mrow></math>
     correct: false
     feedback: This adds the quantities instead of multiplying them.
-  - text: ⟦5ab⟧
+  - text: <math class=nj-algebra-math data-nj-expression=5ab><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>
     correct: true
     feedback: Correct. Put the numerical coefficient first and write the variable factors together.
-  - text: ⟦5(a+b)⟧
+  - text: <math class=nj-algebra-math data-nj-expression=5%28a%2Bb%29><mrow><mn>5</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mi>b</mi></mrow><mo>)</mo></mrow></mrow></math>
     correct: false
     feedback: The two variables are multiplied, not added.
-  - text: ⟦ab5⟧
+  - text: <math class=nj-algebra-math data-nj-expression=ab5><mrow><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mn>5</mn></mrow></math>
     correct: false
     feedback: This represents the same multiplication but the number should be written before the letters.
-- prompt: Which fraction represents ⟦p⟧ ÷ ⟦9⟧?
+- prompt: Which fraction represents <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math> ÷ <math class=nj-algebra-math data-nj-expression=9><mn>9</mn></math>?
   options:
-  - text: ⟦9/p⟧
+  - text: <math class=nj-algebra-math data-nj-expression=9%2Fp><mfrac><mn>9</mn><mi>p</mi></mfrac></math>
     correct: false
     feedback: This reverses the dividend and divisor.
-  - text: ⟦9p⟧
+  - text: <math class=nj-algebra-math data-nj-expression=9p><mrow><mn>9</mn><mo>⁢</mo><mi>p</mi></mrow></math>
     correct: false
     feedback: This multiplies p by 9.
-  - text: ⟦p/9⟧
+  - text: <math class=nj-algebra-math data-nj-expression=p%2F9><mfrac><mi>p</mi><mn>9</mn></mfrac></math>
     correct: true
     feedback: Correct. The first quantity is the numerator and the second is the denominator.
-  - text: ⟦p-9⟧
+  - text: <math class=nj-algebra-math data-nj-expression=p-9><mrow><mi>p</mi><mo>−</mo><mn>9</mn></mrow></math>
     correct: false
     feedback: This subtracts 9 from p.
-- prompt: Which expression represents ⟦5⟧ ÷ ⟦(a+2)⟧?
+- prompt: Which expression represents <math class=nj-algebra-math data-nj-expression=5><mn>5</mn></math> ÷ <math class=nj-algebra-math data-nj-expression=%28a%2B2%29><mrow><mo>(</mo><mrow><mi>a</mi><mo>+</mo><mn>2</mn></mrow><mo>)</mo></mrow></math>?
   options:
-  - text: ⟦5a+2⟧
+  - text: <math class=nj-algebra-math data-nj-expression=5a%2B2><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>+</mo><mn>2</mn></mrow></math>
     correct: false
     feedback: This does not divide 5 by the sum.
-  - text: ⟦5/a+2⟧
+  - text: <math class=nj-algebra-math data-nj-expression=5%2Fa%2B2><mrow><mfrac><mn>5</mn><mi>a</mi></mfrac><mo>+</mo><mn>2</mn></mrow></math>
     correct: false
     feedback: The fraction bar covers only a; the +2 must also be part of the divisor.
-  - text: ⟦(a+2)/5⟧
+  - text: <math class=nj-algebra-math data-nj-expression=%28a%2B2%29%2F5><mfrac><mrow><mi>a</mi><mo>+</mo><mn>2</mn></mrow><mn>5</mn></mfrac></math>
     correct: false
     feedback: The numerator and denominator are reversed.
-  - text: ⟦5/(a+2)⟧
+  - text: <math class=nj-algebra-math data-nj-expression=5%2F%28a%2B2%29><mfrac><mn>5</mn><mrow><mi>a</mi><mo>+</mo><mn>2</mn></mrow></mfrac></math>
     correct: true
     feedback: Correct. The entire sum is the denominator.
 practice:
 - heading: Write products in conventional notation
   items:
-  - prompt: Write ⟦6*x⟧ without a multiplication sign.
-    solution: 'Write the coefficient 6 directly before x: ⟦6x⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=6%2Ax><mrow><mn>6</mn><mo>×</mo><mi>x</mi></mrow></math> without a multiplication sign.
+    solution: 'Write the coefficient 6 directly before x: <math class=nj-algebra-math data-nj-expression=6x><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math>.'
     answer_type: algebra
     answer: 6x
     variables:
     - x
     notation_form: product
     input_hint: Type letters next to each other; put the coefficient first.
-  - prompt: Write ⟦p*9⟧ in conventional algebraic notation.
-    solution: 'Multiplication can be reordered. Put the number first: ⟦9p⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=p%2A9><mrow><mi>p</mi><mo>×</mo><mn>9</mn></mrow></math> in conventional algebraic notation.
+    solution: 'Multiplication can be reordered. Put the number first: <math class=nj-algebra-math data-nj-expression=9p><mrow><mn>9</mn><mo>⁢</mo><mi>p</mi></mrow></math>.'
     answer_type: algebra
     answer: 9p
     variables:
     - p
     notation_form: product
     input_hint: Type letters next to each other; put the coefficient first.
-  - prompt: Write ⟦b*a⟧ without a multiplication sign.
-    solution: 'Place the two letters next to each other: ⟦ab⟧ (⟦ba⟧ is equivalent).'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=b%2Aa><mrow><mi>b</mi><mo>×</mo><mi>a</mi></mrow></math> without a multiplication sign.
+    solution: 'Place the two letters next to each other: <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math> (<math class=nj-algebra-math data-nj-expression=ba><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow></math> is equivalent).'
     answer_type: algebra
     answer: ab
     variables:
@@ -116,8 +116,8 @@ practice:
     - b
     notation_form: product
     input_hint: Type letters next to each other; put the coefficient first.
-  - prompt: Write ⟦-1*q⟧ without a multiplication sign.
-    solution: 'A coefficient of −1 is conventionally written as a minus sign: ⟦-q⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=-1%2Aq><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>×</mo><mi>q</mi></mrow></math> without a multiplication sign.
+    solution: 'A coefficient of −1 is conventionally written as a minus sign: <math class=nj-algebra-math data-nj-expression=-q><mrow><mo>−</mo><mi>q</mi></mrow></math>.'
     answer_type: algebra
     answer: -q
     variables:
@@ -126,16 +126,16 @@ practice:
     input_hint: Type letters next to each other; put the coefficient first.
 - heading: Several factors and simple quotients
   items:
-  - prompt: Write ⟦2*m*5⟧ as a single product with a numerical coefficient.
-    solution: 'Multiply 2 and 5 to obtain 10, then write m: ⟦10m⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=2%2Am%2A5><mrow><mrow><mn>2</mn><mo>×</mo><mi>m</mi></mrow><mo>×</mo><mn>5</mn></mrow></math> as a single product with a numerical coefficient.
+    solution: 'Multiply 2 and 5 to obtain 10, then write m: <math class=nj-algebra-math data-nj-expression=10m><mrow><mn>10</mn><mo>⁢</mo><mi>m</mi></mrow></math>.'
     answer_type: algebra
     answer: 10m
     variables:
     - m
     notation_form: product
     input_hint: Type letters next to each other; put the coefficient first.
-  - prompt: Write ⟦4*x*y⟧ without multiplication signs.
-    solution: 'Write 4 first, followed by x and y: ⟦4xy⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=4%2Ax%2Ay><mrow><mrow><mn>4</mn><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mi>y</mi></mrow></math> without multiplication signs.
+    solution: 'Write 4 first, followed by x and y: <math class=nj-algebra-math data-nj-expression=4xy><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><mi>y</mi></mrow></math>.'
     answer_type: algebra
     answer: 4xy
     variables:
@@ -143,16 +143,16 @@ practice:
     - y
     notation_form: product
     input_hint: Type letters next to each other; put the coefficient first.
-  - prompt: Write ⟦n⟧ ÷ ⟦8⟧ as a single fraction.
-    solution: 'Put n above the fraction bar and 8 below it: ⟦n/8⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math> ÷ <math class=nj-algebra-math data-nj-expression=8><mn>8</mn></math> as a single fraction.
+    solution: 'Put n above the fraction bar and 8 below it: <math class=nj-algebra-math data-nj-expression=n%2F8><mfrac><mi>n</mi><mn>8</mn></mfrac></math>.'
     answer_type: algebra
     answer: n/8
     variables:
     - n
     notation_form: quotient
     input_hint: Use / to make a fraction. Put brackets around a multi-term numerator or denominator when typing.
-  - prompt: Write ⟦12⟧ ÷ ⟦a⟧ as a single fraction.
-    solution: 'The dividend is 12 and the divisor is a: ⟦12/a⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=12><mn>12</mn></math> ÷ <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> as a single fraction.
+    solution: 'The dividend is 12 and the divisor is a: <math class=nj-algebra-math data-nj-expression=12%2Fa><mfrac><mn>12</mn><mi>a</mi></mfrac></math>.'
     answer_type: algebra
     answer: 12/a
     variables:
@@ -161,32 +161,32 @@ practice:
     input_hint: Use / to make a fraction. Put brackets around a multi-term numerator or denominator when typing.
 - heading: Group products, sums and quotients
   items:
-  - prompt: Write ⟦(t+3)*5⟧ without a multiplication sign. Do not expand the bracket.
-    solution: 'Place the multiplier before the grouped sum: ⟦5(t+3)⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=%28t%2B3%29%2A5><mrow><mrow><mo>(</mo><mrow><mi>t</mi><mo>+</mo><mn>3</mn></mrow><mo>)</mo></mrow><mo>×</mo><mn>5</mn></mrow></math> without a multiplication sign. Do not expand the bracket.
+    solution: 'Place the multiplier before the grouped sum: <math class=nj-algebra-math data-nj-expression=5%28t%2B3%29><mrow><mn>5</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mi>t</mi><mo>+</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow></math>.'
     answer_type: algebra
     answer: 5(t+3)
     variables:
     - t
     notation_form: product
     input_hint: Type letters next to each other; put the coefficient first.
-  - prompt: Write ⟦5p⟧ ÷ ⟦3⟧ as a single algebraic fraction.
-    solution: 'The numerator is 5p and the denominator is 3: ⟦5p/3⟧.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=5p><mrow><mn>5</mn><mo>⁢</mo><mi>p</mi></mrow></math> ÷ <math class=nj-algebra-math data-nj-expression=3><mn>3</mn></math> as a single algebraic fraction.
+    solution: 'The numerator is <math class=nj-algebra-math data-nj-expression=5p><mrow><mn>5</mn><mo>⁢</mo><mi>p</mi></mrow></math> and the denominator is 3: <math class=nj-algebra-math data-nj-expression=5p%2F3><mfrac><mrow><mn>5</mn><mo>⁢</mo><mi>p</mi></mrow><mn>3</mn></mfrac></math>.'
     answer_type: algebra
     answer: 5p/3
     variables:
     - p
     notation_form: quotient
     input_hint: Use / to make a fraction. Put brackets around a multi-term numerator or denominator when typing.
-  - prompt: Write ⟦(2r+5)⟧ ÷ ⟦4⟧ as a single algebraic fraction.
-    solution: 'The whole sum 2r+5 is the numerator: ⟦(2r+5)/4⟧. Type brackets around the numerator.'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=%282r%2B5%29><mrow><mo>(</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>r</mi></mrow><mo>+</mo><mn>5</mn></mrow><mo>)</mo></mrow></math> ÷ <math class=nj-algebra-math data-nj-expression=4><mn>4</mn></math> as a single algebraic fraction.
+    solution: 'The whole sum <math class=nj-algebra-math data-nj-expression=2r%2B5><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>r</mi></mrow><mo>+</mo><mn>5</mn></mrow></math> is the numerator: <math class=nj-algebra-math data-nj-expression=%282r%2B5%29%2F4><mfrac><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>r</mi></mrow><mo>+</mo><mn>5</mn></mrow><mn>4</mn></mfrac></math>. Type brackets around the numerator.'
     answer_type: algebra
     answer: (2r+5)/4
     variables:
     - r
     notation_form: quotient
     input_hint: Use / to make a fraction. Put brackets around a multi-term numerator or denominator when typing.
-  - prompt: Write ⟦7x⟧ ÷ ⟦(3y)⟧ as a single algebraic fraction.
-    solution: 'The entire product 3y must be in the denominator: ⟦7x/(3y)⟧. Type 7x/(3y).'
+  - prompt: Write <math class=nj-algebra-math data-nj-expression=7x><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow></math> ÷ <math class=nj-algebra-math data-nj-expression=%283y%29><mrow><mo>(</mo><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow><mo>)</mo></mrow></math> as a single algebraic fraction.
+    solution: 'The entire product <math class=nj-algebra-math data-nj-expression=3y><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></math> must be in the denominator: <math class=nj-algebra-math data-nj-expression=7x%2F%283y%29><mfrac><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></mfrac></math>. Type 7x/(3y).'
     answer_type: algebra
     answer: 7x/(3y)
     variables:
@@ -195,7 +195,8 @@ practice:
     notation_form: quotient
     input_hint: Use / to make a fraction. Put brackets around a multi-term numerator or denominator when typing.
 challenge:
-  prompt: Three pupils write expressions using the same letters a and b. (a) Write ⟦3*a*2*b⟧ in conventional product notation. (b) Write ⟦6a⟧ ÷ ⟦b⟧ as a single fraction. (c) Write ⟦6⟧ ÷ ⟦(ab)⟧ as a single fraction. Explain why the expressions in (b) and (c) are not generally the same, even though both use 6, a and b.
+  prompt: Three pupils write expressions using the same letters <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math>. (a) Write <math class=nj-algebra-math data-nj-expression=3%2Aa%2A2%2Ab><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mi>a</mi></mrow><mo>×</mo><mn>2</mn></mrow><mo>×</mo><mi>b</mi></mrow></math> in conventional product notation. (b) Write <math class=nj-algebra-math data-nj-expression=6a><mrow><mn>6</mn><mo>⁢</mo><mi>a</mi></mrow></math> ÷ <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math> as a single fraction. (c) Write <math class=nj-algebra-math data-nj-expression=6><mn>6</mn></math> ÷ <math class=nj-algebra-math data-nj-expression=%28ab%29><mrow><mo>(</mo><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>)</mo></mrow></math> as a single fraction. Explain why the expressions in (b) and (c) are not generally the same, even though both use 6, <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>
+    and <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math>.
   answer_type: multi_part
   parts:
   - label: a) Product
@@ -222,7 +223,8 @@ challenge:
     - b
     notation_form: quotient
     input_hint: Use / to make a fraction. Put brackets around a multi-term numerator or denominator when typing.
-  solution: (a) Multiply 3 and 2 to get the coefficient 6, then write ⟦6ab⟧. (b) The numerator is 6a and the denominator is b, giving ⟦6a/b⟧. (c) The whole product ab is the denominator, giving ⟦6/(ab)⟧. For example, if a=2 and b=3, (b) has value 4 and (c) has value 1. They are not generally equal. The denominators must be non-zero.
+  solution: (a) Multiply 3 and 2 to get the coefficient 6, then write <math class=nj-algebra-math data-nj-expression=6ab><mrow><mrow><mn>6</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>. (b) The numerator is <math class=nj-algebra-math data-nj-expression=6a><mrow><mn>6</mn><mo>⁢</mo><mi>a</mi></mrow></math> and the denominator is <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math>, giving <math class=nj-algebra-math data-nj-expression=6a%2Fb><mfrac><mrow><mn>6</mn><mo>⁢</mo><mi>a</mi></mrow><mi>b</mi></mfrac></math>. (c) The whole product <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math> is the denominator, giving <math class=nj-algebra-math data-nj-expression=6%2F%28ab%29><mfrac><mn>6</mn><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></mfrac></math>. For example, if <math class=nj-algebra-math data-nj-expression=a%3D2><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=b%3D3><mrow><mi>b</mi><mo>=</mo><mn>3</mn></mrow></math>,
+    (b) has value 4 and (c) has value 1. They are not generally equal. The denominators must be non-zero.
 related:
 - kind: Prerequisite
   title: Coefficients Terms and Constants
@@ -278,7 +280,7 @@ related:
 <table class="wpq-table"><thead><tr><th scope="col">Product</th><th scope="col">Algebraic notation</th></tr></thead><tbody><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="a*b"><mrow><mi>a</mi><mo>×</mo><mi>b</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="ab"><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3*x*2"><mrow><mrow><mn>3</mn><mo>×</mo><mi>x</mi></mrow><mo>×</mo><mn>2</mn></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="6x"><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="1*n"><mrow><mn>1</mn><mo>×</mo><mi>n</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="n"><mi>n</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-1*p"><mrow><mrow><mo>−</mo><mn>1</mn></mrow><mo>×</mo><mi>p</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-p"><mrow><mo>−</mo><mi>p</mi></mrow></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4*(x+3)"><mrow><mn>4</mn><mo>×</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4(x+3)"><mrow><mn>4</mn><mo>⁢</mo><mrow><mo>(</mo><mrow><mi>x</mi><mo>+</mo><mn>3</mn></mrow><mo>)</mo></mrow></mrow></math></td></tr></tbody></table>
 <h3>Division: use a fraction bar</h3><p>A quotient is the result of division. Unlike multiplication, the order matters: the first quantity is the dividend (numerator); the second quantity is the divisor (denominator).</p>
 <div class="wpq-transform"><div class="wpq-card"><div class="wpq-label">Division</div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math> ÷ <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5"><mn>5</mn></math></div></div><span class="wpq-transform-arrow" aria-hidden="true">→</span><div class="wpq-detail" style="margin:0"><div class="wpq-label">Algebraic fraction</div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x/5"><mfrac><mi>x</mi><mn>5</mn></mfrac></math></div></div></div>
-<div class="wpq-grid"><div class="wpq-card"><div class="wpq-label">x divided by 5</div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x/5"><mfrac><mi>x</mi><mn>5</mn></mfrac></math></div></div><div class="wpq-card"><div class="wpq-label">5 divided by x</div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5/x"><mfrac><mn>5</mn><mi>x</mi></mfrac></math></div></div></div>
+<div class="wpq-grid"><div class="wpq-card"><div class="wpq-label"><math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> divided by 5</div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x/5"><mfrac><mi>x</mi><mn>5</mn></mfrac></math></div></div><div class="wpq-card"><div class="wpq-label">5 divided by <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math></div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5/x"><mfrac><mn>5</mn><mi>x</mi></mfrac></math></div></div></div>
 <p>These expressions are generally different. A denominator cannot equal zero; when a variable is in the denominator, only values that make that denominator non-zero are permitted.</p>
 <h3>The fraction bar groups the entire numerator and denominator</h3><div class="wpq-grid"><div class="wpq-card"><h4>Divide a whole sum by 3</h4><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="(x+4)"><mrow><mo>(</mo><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mo>)</mo></mrow></math> ÷ <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3"><mn>3</mn></math></div><div class="wpq-fraction-stack"><div class="wpq-numerator"><span class="wpq-label">Numerator</span><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x+4"><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow></math></div></div><div class="wpq-fraction-line"></div><div class="wpq-denominator"><span class="wpq-label">Denominator</span><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3"><mn>3</mn></math></div></div></div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="(x+4)/3"><mfrac><mrow><mi>x</mi><mo>+</mo><mn>4</mn></mrow><mn>3</mn></mfrac></math></div></div><div class="wpq-card"><h4>Divide by a whole product</h4><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="6x"><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math> ÷ <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="(2y)"><mrow><mo>(</mo><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow><mo>)</mo></mrow></math></div><div class="wpq-fraction-stack"><div class="wpq-numerator"><span class="wpq-label">Numerator</span><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="6x"><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math></div></div><div class="wpq-fraction-line"></div><div class="wpq-denominator"><span class="wpq-label">Denominator</span><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2y"><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></math></div></div></div><div class="wpq-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="6x/(2y)"><mfrac><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></mfrac></math></div></div></div>
 <p>When typing algebraic fractions, use brackets around a grouped numerator or denominator. The fraction bar shown in the notation preview comes from the / symbol.</p>
@@ -291,6 +293,132 @@ related:
 <noscript><p>JavaScript is required for the explorer and trainer. Static worked examples and solutions remain available.</p></noscript>
 <div class="warning"><strong>Common mistakes:</strong> confusing juxtaposition with addition; placing the numerical coefficient after the letter; reversing the numerator and denominator; and dividing only one term of a grouped expression rather than the whole expression.</div>
 <div class="recap" id="prerequisite"><strong>Before you begin</strong><p>Recall coefficients, terms and constants, and the relationship between multiplication and division.</p></div></div>
+<style>
+math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.25}
+</style>
+
+<script>
+/* Page-local algebra notation rendering and preview; original marking data is unchanged. */
+(function(){
+'use strict';
+const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
+const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
+function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+function parse(raw){
+ const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
+ while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
+ t.push({k:'end'});let i=0,depth=0;const peek=()=>t[i].k,take=k=>{if(peek()!==k)throw Error('Incomplete expression');return t[i++];};
+ function relation(){let a=expr();while(['=','≡','<','>','<=','>='].includes(peek()))a={k:take(peek()).k,a,b:expr()};return a;}
+ function expr(){let a=term();while(['+','-'].includes(peek()))a={k:take(peek()).k,a,b:term()};return a;}
+ function term(){let a=unary();while(true){let k=peek();if(k==='*'||k==='/'){take(k);a={k,a,b:unary(),explicit:true};}else if(['n','v','sqrt','('].includes(k)){if(a.k==='n'&&k==='n')throw Error('Separate numbers');a={k:'*',a,b:unary(),explicit:false};}else return a;}}
+ function unary(){if(++depth>60)throw Error('Too many operations');let a;if(peek()==='-'||peek()==='+'){let op=take(peek()).k;a={k:op==='-'?'neg':'pos',a:unary()};}else a=power();depth--;return a;}
+ function power(){let a=atom();if(peek()==='^'){take('^');a={k:'^',a,b:unary()};}return a;}
+ function atom(){let k=peek();if(k==='n'||k==='v')return take(k);if(k==='('){take('(');let a=expr();take(')');return {k:'group',a};}if(k==='sqrt'){take('sqrt');return {k:'sqrt',a:atom()};}throw Error('Incomplete expression');}
+ const a=relation();take('end');return a;
+}
+const row=(...p)=>'<mrow>'+p.join('')+'</mrow>',op=s=>'<mo>'+escape(s)+'</mo>',unGroup=a=>a.k==='group'?a.a:a;
+function render(a){
+ switch(a.k){
+ case 'n':return '<mn>'+escape(a.v)+'</mn>';
+ case 'v':return '<mi>'+escape(a.v==='pi'?'π':a.v)+'</mi>';
+ case 'group':return row(op('('),render(a.a),op(')'));
+ case 'sqrt':return '<msqrt>'+render(unGroup(a.a))+'</msqrt>';
+ case 'neg':case 'pos':return row(op(a.k==='neg'?'−':'+'),render(a.a));
+ case '/':return '<mfrac>'+render(unGroup(a.a))+render(unGroup(a.b))+'</mfrac>';
+ case '^':return '<msup>'+render(a.a)+render(unGroup(a.b))+'</msup>';
+ case '*':return row(render(a.a),op(a.explicit?'×':'\u2062'),render(a.b));
+ default:return row(render(a.a),op({'-':'−','<=':'≤','>=':'≥'}[a.k]||a.k),render(a.b));
+ }
+}
+function math(raw){const s=String(raw);return '<math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="'+escape(s)+'">'+render(parse(s))+'</math>';}
+function staticMath(raw){
+ const value=String(raw),encoded=encodeURIComponent(value).replace(/[!'()*]/g,c=>'%'+c.charCodeAt(0).toString(16).toUpperCase());
+ return '<math class=nj-algebra-math data-nj-expression='+encoded+'>'+render(parse(value))+'</math>';
+}
+// In Jekyll, display fields may be inserted as HTML or escaped as text,
+// and skill.js uses textContent for diagnostic feedback. Repair the latter
+// by decoding only our expression attribute and re-rendering the parsed AST.
+// Never insert the original HTML as executable markup.
+const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+function formatText(value){
+ const s=String(value);let last=0,out='';
+ for(const m of s.matchAll(displayToken)){
+  out+=escape(s.slice(last,m.index));let raw=m[2];
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
+  catch{out+=escape(raw??m[0]);}
+  last=m.index+m[0].length;
+ }
+ return out+escape(s.slice(last));
+}
+const api={parse,math,staticMath,formatText,normalize};
+if(typeof module==='object'&&module.exports)module.exports=api;
+if(typeof document==='undefined')return;
+if(window.NJAlgebraInput?.pageDisplayRevision)return;
+const existing=window.NJAlgebraInput;
+api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+const installed=new WeakMap();
+function attach(input,spec,control){
+ if(installed.has(input))return;
+ const preview=document.createElement('div');preview.className='nj-algebra-preview';preview.hidden=true;preview.setAttribute('aria-label','Notation preview');
+ const update=()=>{const value=input.value.trim();if(!value){preview.hidden=true;preview.replaceChildren();return;}preview.hidden=false;try{preview.innerHTML='<span class="nj-preview-label">As written</span>'+math(value);preview.dataset.valid='true';}catch{preview.textContent='Keep typing to complete the notation.';preview.dataset.valid='false';}};
+ const buttons=control.querySelector('.math-keys');if(buttons){
+  const vars=Array.isArray(spec.variables)?spec.variables.filter(v=>/^[a-zA-Z]$/.test(v)):['x','y'];
+  const existing=Array.from(buttons.querySelectorAll('.math-key'));for(const b of existing)if(['x','y','='].includes(b.textContent)&&(b.textContent!=='='||spec.answer_type==='algebra'))b.remove();
+  for(const token of [...new Set([...vars,'+','÷'])].reverse()){
+   if(Array.from(buttons.querySelectorAll('.math-key')).some(b=>b.textContent===token))continue;
+   const b=document.createElement('button');b.type='button';b.className='math-key';b.textContent=token;b.setAttribute('aria-label','Insert '+token);
+   b.addEventListener('click',()=>{input.setRangeText(token,input.selectionStart??input.value.length,input.selectionEnd??input.value.length,'end');input.focus();input.dispatchEvent(new Event('input',{bubbles:true}));});buttons.prepend(b);
+  }
+  buttons.after(preview);
+ }else control.append(preview);
+ installed.set(input,update);input.addEventListener('input',update);update();
+}
+function scan(){
+ for(const card of document.querySelectorAll('.question[data-spec]')){
+  let spec;try{spec=JSON.parse(card.dataset.spec);}catch{continue;}
+  const forms=spec.answer_type==='multi_part'?(spec.parts||[]).map((p,i)=>[p,card.querySelectorAll('.multi-row')[i]]):[[spec,card]];
+  for(const [p,root] of forms){if(!root||!['algebra','equation','inequality'].includes(p.answer_type))continue;const input=root.querySelector('.answer-control input[type=text]');if(input)attach(input,p,input.closest('.answer-control'));}
+ }
+ for(const node of document.querySelectorAll('[data-nj-algebra-preview]')){const input=node.querySelector('input[type=text]');if(input)attach(input,{answer_type:'algebra',variables:(node.dataset.variables||'xy').split('')},node);}
+}
+const skip='script,style,math,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
+function upgrade(root){
+ if(!root||!document.createTreeWalker)return;
+ function convert(t){
+  if(t.parentElement?.closest(skip))return;
+  const value=t.nodeValue||'';
+  if(![...value.matchAll(displayToken)].length)return;
+  const wrapper=document.createElement('span');
+  wrapper.innerHTML=formatText(value);
+  t.replaceWith(...wrapper.childNodes);
+ }
+ if(root.nodeType===3){convert(root);return;}
+ if(root.nodeType===1&&root.closest(skip))return;
+ const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT),nodes=[];
+ while(tw.nextNode())nodes.push(tw.currentNode);
+ for(const t of nodes)convert(t);
+}
+const delegate=existing&&typeof existing.scan==='function'&&typeof existing.refresh==='function';
+function scanAll(){if(delegate)existing.scan();else scan();}
+function setup(){
+ if(!document.getElementById('nj-algebra-input-styles')){
+  const css=document.createElement('style');css.id='nj-algebra-input-styles';css.textContent='.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.22}.nj-algebra-preview{display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:#f5f9fb;border:1px solid #c9dce4;border-radius:7px;color:#23445e;padding:8px;min-height:34px;overflow:auto;margin-top:5px}.nj-algebra-preview[hidden]{display:none!important}.nj-preview-label{font-size:.75rem;color:#526877;font-weight:650}.nj-algebra-preview math{font-size:1.35em}.nj-algebra-preview[data-valid=false]{color:#795617;font-size:.82rem}';document.head.append(css);
+ }
+ scanAll();upgrade(document.body);
+ if(typeof MutationObserver==='function'){
+  const ob=new MutationObserver(records=>{let need=false;for(const r of records){
+   if(r.type==='characterData'){upgrade(r.target);continue;}
+   for(const node of r.addedNodes){upgrade(node);if(node.nodeType===1&&(node.matches?.('.answer-control,.question,[data-nj-algebra-preview]')||node.querySelector?.('.answer-control,[data-nj-algebra-preview]')))need=true;}
+  }if(need)scanAll();});ob.observe(document.body,{subtree:true,childList:true,characterData:true});
+ }
+ document.addEventListener('click',e=>{if(e.target.closest?.('#reset,[data-algebra-clear]'))queueMicrotask(()=>{for(const input of document.querySelectorAll('input[type=text]'))api.refresh(input);});});
+}
+api.scan=scanAll;api.refresh=input=>delegate?existing.refresh(input):installed.get(input)?.();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup();
+})();
+
+</script>
+
 <script>
 (function(){
 'use strict';
