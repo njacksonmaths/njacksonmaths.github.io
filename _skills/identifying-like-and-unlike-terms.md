@@ -4,8 +4,8 @@ title: Identifying Like and Unlike Terms
 skill_id: skill-algebra--algebraic-notation-and-expressions--collecting-like-terms--identifying-like-and-unlike-terms
 objective: Classify algebraic terms as like or unlike by comparing their complete variable parts, including the power of each letter.
 hero:
-  left: <math class=nj-algebra-math data-nj-expression=3x%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
-  right: <math class=nj-algebra-math data-nj-expression=-5x%5E2><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+  left: 3𝑥²
+  right: −5𝑥²
   caption: 'Like terms: identical variable parts, even with different coefficients.'
 video_id: ''
 video_title: Identifying like and unlike terms
@@ -18,53 +18,53 @@ video_plan:
 - Write new terms with matching or different variable structures, ready for collecting like terms.
 examples:
 - heading: Ignore the coefficient
-  prompt: Are <math class=nj-algebra-math data-nj-expression=7x><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-3x><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math> like or unlike?
+  prompt: Are 7𝑥 and −3𝑥 like or unlike?
   steps:
   - The coefficients are 7 and −3.
-  - Both variable parts are <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>.
+  - Both variable parts are 𝑥.
   - The coefficients do not have to be the same.
   answer: Like terms
   note: Even a negative coefficient does not change the variable part.
 - heading: Same letter, different powers
-  prompt: Are <math class=nj-algebra-math data-nj-expression=4a><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=4a%5E2><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math> like or unlike?
+  prompt: Are 4𝑎 and 4𝑎² like or unlike?
   steps:
   - The coefficients are both 4.
-  - The variable parts are <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and <math class=nj-algebra-math data-nj-expression=a%C2%B2><msup><mi>a</mi><mn>2</mn></msup></math>.
-  - The powers of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> are different.
+  - The variable parts are 𝑎 and 𝑎².
+  - The powers of 𝑎 are different.
   answer: Unlike terms
   note: 'Having the same letter and coefficient is not enough: its power must also match.'
 - heading: Letter order does not matter
-  prompt: Are <math class=nj-algebra-math data-nj-expression=5ab><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-2ba><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></math> like or unlike?
+  prompt: Are 5𝑎𝑏 and −2𝑏𝑎 like or unlike?
   steps:
-  - Multiplication is commutative, so <math class=nj-algebra-math data-nj-expression=ba%3Dab><mrow><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow><mo>=</mo><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></mrow></math>.
-  - The first term has variable part <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math>.
-  - The second term has the same variable part, <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math>.
+  - Multiplication is commutative, so 𝑏𝑎=𝑎𝑏.
+  - The first term has variable part 𝑎𝑏.
+  - The second term has the same variable part, 𝑎𝑏.
   answer: Like terms
   note: Compare the letters and their powers, not the order in which the factors appear.
 - heading: Sort an expression into groups
-  prompt: Group the like terms in <math class=nj-algebra-math data-nj-expression=4x%5E2%2B3x-2x%5E2%2B5-7x-8><mrow><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mn>5</mn></mrow><mo>−</mo><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>−</mo><mn>8</mn></mrow></math>.
+  prompt: Group the like terms in 4𝑥²+3𝑥−2𝑥²+5−7𝑥−8.
   steps:
-  - The written terms are <math class=nj-algebra-math data-nj-expression=4x%5E2><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>, <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-2x%5E2><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>, <math class=nj-algebra-math data-nj-expression=5><mn>5</mn></math>, <math class=nj-algebra-math data-nj-expression=-7x><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-8><mrow><mo>−</mo><mn>8</mn></mrow></math>.
-  - Group terms with variable part <math class=nj-algebra-math data-nj-expression=x%C2%B2><msup><mi>x</mi><mn>2</mn></msup></math>, then those with variable part <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>.
+  - The written terms are 4𝑥², 3𝑥, −2𝑥², 5, −7𝑥 and −8.
+  - Group terms with variable part 𝑥², then those with variable part 𝑥.
   - Group 5 and −8 as constants; they have no variable part.
-  answer: '<math class=nj-algebra-math data-nj-expression=x%C2%B2><msup><mi>x</mi><mn>2</mn></msup></math> group: <math class=nj-algebra-math data-nj-expression=4x%5E2><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>, <math class=nj-algebra-math data-nj-expression=-2x%5E2><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>. <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> group: <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-7x><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math>. Constants: 5, −8.'
+  answer: '𝑥² group: 4𝑥², −2𝑥². 𝑥 group: 3𝑥, −7𝑥. Constants: 5, −8.'
   note: We are identifying and grouping terms, not yet adding or subtracting their coefficients.
 diagnostic:
-- prompt: Which term is like <math class=nj-algebra-math data-nj-expression=6x%5E2><mrow><mn>6</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>?
+- prompt: Which term is like 6𝑥²?
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=6x><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math>
+  - text: 6𝑥
     correct: false
-    feedback: The same coefficient does not make the terms like. <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> has a different power.
-  - text: <math class=nj-algebra-math data-nj-expression=-3x%5E2><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+    feedback: The same coefficient does not make the terms like. 𝑥 has a different power.
+  - text: −3𝑥²
     correct: true
-    feedback: Correct. The variable part <math class=nj-algebra-math data-nj-expression=x%C2%B2><msup><mi>x</mi><mn>2</mn></msup></math> is identical.
-  - text: <math class=nj-algebra-math data-nj-expression=6y%5E2><mrow><mn>6</mn><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>
+    feedback: Correct. The variable part 𝑥² is identical.
+  - text: 6𝑦²
     correct: false
     feedback: The power matches, but the letter does not.
-  - text: <math class=nj-algebra-math data-nj-expression=x%5E3><msup><mi>x</mi><mn>3</mn></msup></math>
+  - text: 𝑥³
     correct: false
-    feedback: The variable part is <math class=nj-algebra-math data-nj-expression=x%C2%B3><msup><mi>x</mi><mn>3</mn></msup></math>, not <math class=nj-algebra-math data-nj-expression=x%C2%B2><msup><mi>x</mi><mn>2</mn></msup></math>.
-- prompt: Are <math class=nj-algebra-math data-nj-expression=4a%5E2b><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-3ba%5E2><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math> like terms?
+    feedback: The variable part is 𝑥³, not 𝑥².
+- prompt: Are 4𝑎²𝑏 and −3𝑏𝑎² like terms?
   options:
   - text: Unlike, because their coefficients differ
     correct: false
@@ -72,7 +72,7 @@ diagnostic:
   - text: Unlike, because their letters are in a different order
     correct: false
     feedback: Multiplication is commutative; compare the complete variable structure.
-  - text: Like, because both variable parts are <math class=nj-algebra-math data-nj-expression=a%C2%B2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math>
+  - text: Like, because both variable parts are 𝑎²𝑏
     correct: true
     feedback: Correct. The powers of both letters match.
   - text: Unlike, because one coefficient is negative
@@ -80,37 +80,37 @@ diagnostic:
     feedback: A coefficient’s sign does not affect the variable part.
 - prompt: Which pair consists of unlike terms?
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=-3m><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>m</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math>
+  - text: −3𝑚 and 𝑚
     correct: false
-    feedback: Both variable parts are <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math>.
-  - text: <math class=nj-algebra-math data-nj-expression=5><mn>5</mn></math> and <math class=nj-algebra-math data-nj-expression=-8><mrow><mo>−</mo><mn>8</mn></mrow></math>
+    feedback: Both variable parts are 𝑚.
+  - text: 5 and −8
     correct: false
     feedback: Both terms are constants.
-  - text: <math class=nj-algebra-math data-nj-expression=2xy><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><mi>y</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-yx><mrow><mrow><mo>−</mo><mi>y</mi></mrow><mo>⁢</mo><mi>x</mi></mrow></math>
+  - text: 2𝑥𝑦 and −𝑦𝑥
     correct: false
-    feedback: The variable parts are both <math class=nj-algebra-math data-nj-expression=xy><mrow><mi>x</mi><mo>⁢</mo><mi>y</mi></mrow></math>.
-  - text: <math class=nj-algebra-math data-nj-expression=3x%5E2y><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=3xy%5E2><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>
+    feedback: The variable parts are both 𝑥𝑦.
+  - text: 3𝑥²𝑦 and 3𝑥𝑦²
     correct: true
-    feedback: Correct. The powers of <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math> and <math class=nj-algebra-math data-nj-expression=y><mi>y</mi></math> have been swapped.
+    feedback: Correct. The powers of 𝑥 and 𝑦 have been swapped.
 practice:
 - heading: Recognise like and unlike terms
   items:
-  - prompt: Are <math class=nj-algebra-math data-nj-expression=4a><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-7a><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math> like or unlike?
-    solution: Both terms have variable part <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>. Their coefficients may differ.
+  - prompt: Are 4𝑎 and −7𝑎 like or unlike?
+    solution: Both terms have variable part 𝑎. Their coefficients may differ.
     answer_type: choice
     answer: Like
     choices:
     - Like
     - Unlike
-  - prompt: Are <math class=nj-algebra-math data-nj-expression=6x><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=6y><mrow><mn>6</mn><mo>⁢</mo><mi>y</mi></mrow></math> like or unlike?
+  - prompt: Are 6𝑥 and 6𝑦 like or unlike?
     solution: The letters are different, even though the coefficients match.
     answer_type: choice
     answer: Unlike
     choices:
     - Like
     - Unlike
-  - prompt: Are <math class=nj-algebra-math data-nj-expression=5m%5E2><mrow><mn>5</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math> and <math class=nj-algebra-math data-nj-expression=-m><mrow><mo>−</mo><mi>m</mi></mrow></math> like or unlike?
-    solution: <math class=nj-algebra-math data-nj-expression=m%C2%B2><msup><mi>m</mi><mn>2</mn></msup></math> and <math class=nj-algebra-math data-nj-expression=m><mi>m</mi></math> have different powers.
+  - prompt: Are 5𝑚² and −𝑚 like or unlike?
+    solution: 𝑚² and 𝑚 have different powers.
     answer_type: choice
     answer: Unlike
     choices:
@@ -125,30 +125,30 @@ practice:
     - Unlike
 - heading: Compare complete variable parts
   items:
-  - prompt: Are <math class=nj-algebra-math data-nj-expression=2ab><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-5ba><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></math> like or unlike?
-    solution: Multiplication is commutative, so <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=ba><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow></math> have the same variable part.
+  - prompt: Are 2𝑎𝑏 and −5𝑏𝑎 like or unlike?
+    solution: Multiplication is commutative, so 𝑎𝑏 and 𝑏𝑎 have the same variable part.
     answer_type: choice
     answer: Like
     choices:
     - Like
     - Unlike
-  - prompt: Are <math class=nj-algebra-math data-nj-expression=3p%5E2q><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>p</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>q</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=3pq%5E2><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>p</mi></mrow><mo>⁢</mo><msup><mi>q</mi><mn>2</mn></msup></mrow></math> like or unlike?
-    solution: Both use <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math> and <math class=nj-algebra-math data-nj-expression=q><mi>q</mi></math>, but the powers attached to the two letters are different.
+  - prompt: Are 3𝑝²𝑞 and 3𝑝𝑞² like or unlike?
+    solution: Both use 𝑝 and 𝑞, but the powers attached to the two letters are different.
     answer_type: choice
     answer: Unlike
     choices:
     - Like
     - Unlike
-  - prompt: From <math class=nj-algebra-math data-nj-expression=2a><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-4b%5E2><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>, <math class=nj-algebra-math data-nj-expression=3a%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math> and <math class=nj-algebra-math data-nj-expression=7ab><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>, write the term like <math class=nj-algebra-math data-nj-expression=5a%5E2><mrow><mn>5</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>.
-    solution: The matching term is <math class=nj-algebra-math data-nj-expression=3a%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>. Both have variable part <math class=nj-algebra-math data-nj-expression=a%C2%B2><msup><mi>a</mi><mn>2</mn></msup></math>.
+  - prompt: From 2𝑎, −4𝑏², 3𝑎² and 7𝑎𝑏, write the term like 5𝑎².
+    solution: The matching term is 3𝑎². Both have variable part 𝑎².
     answer_type: algebra
     answer: 3a^2
     variables:
     - a
     term_role: exact_term
     input_hint: Include the coefficient and every letter with its power. Type ^ for powers.
-  - prompt: From <math class=nj-algebra-math data-nj-expression=-5x%5E2y><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=4xy%5E2><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>, <math class=nj-algebra-math data-nj-expression=9x%5E2><mrow><mn>9</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math> and <math class=nj-algebra-math data-nj-expression=-3y><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></math>, write the term like <math class=nj-algebra-math data-nj-expression=7yx%5E2><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>.
-    solution: Reorder the reference variable part <math class=nj-algebra-math data-nj-expression=yx%C2%B2><mrow><mi>y</mi><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math> as <math class=nj-algebra-math data-nj-expression=x%C2%B2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math>. The matching signed term is <math class=nj-algebra-math data-nj-expression=-5x%5E2y><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math>.
+  - prompt: From −5𝑥²𝑦, 4𝑥𝑦², 9𝑥² and −3𝑦, write the term like 7𝑦𝑥².
+    solution: Reorder the reference variable part 𝑦𝑥² as 𝑥²𝑦. The matching signed term is −5𝑥²𝑦.
     answer_type: algebra
     answer: -5x^2y
     variables:
@@ -158,8 +158,8 @@ practice:
     input_hint: Include the coefficient and every letter with its power. Type ^ for powers.
 - heading: Construct and identify variable structures
   items:
-  - prompt: Write a non-zero term like <math class=nj-algebra-math data-nj-expression=8n><mrow><mn>8</mn><mo>⁢</mo><mi>n</mi></mrow></math> with a different coefficient.
-    solution: The variable part must remain <math class=nj-algebra-math data-nj-expression=n><mi>n</mi></math>. One possible answer is <math class=nj-algebra-math data-nj-expression=-2n><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>n</mi></mrow></math>.
+  - prompt: Write a non-zero term like 8𝑛 with a different coefficient.
+    solution: The variable part must remain 𝑛. One possible answer is −2𝑛.
     answer_type: algebra
     answer: -2n
     variables:
@@ -168,8 +168,8 @@ practice:
     reference: 8n
     different_coefficient: true
     input_hint: Enter one non-zero term. Use ^ for powers or superscript digits.
-  - prompt: Write a non-zero term like <math class=nj-algebra-math data-nj-expression=-3p%5E3><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><msup><mi>p</mi><mn>3</mn></msup></mrow></math> with a different coefficient.
-    solution: The variable part must remain <math class=nj-algebra-math data-nj-expression=p%C2%B3><msup><mi>p</mi><mn>3</mn></msup></math>. One possible answer is <math class=nj-algebra-math data-nj-expression=5p%5E3><mrow><mn>5</mn><mo>⁢</mo><msup><mi>p</mi><mn>3</mn></msup></mrow></math>.
+  - prompt: Write a non-zero term like −3𝑝³ with a different coefficient.
+    solution: The variable part must remain 𝑝³. One possible answer is 5𝑝³.
     answer_type: algebra
     answer: 5p^3
     variables:
@@ -178,8 +178,8 @@ practice:
     reference: -3p^3
     different_coefficient: true
     input_hint: Enter one non-zero term. Use ^ for powers or superscript digits.
-  - prompt: Write a non-zero term like <math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math> with a different coefficient.
-    solution: Keep two factors of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and one of <math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math>. One possible answer is <math class=nj-algebra-math data-nj-expression=-4ba%5E2><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>.
+  - prompt: Write a non-zero term like 𝑎²𝑏 with a different coefficient.
+    solution: Keep two factors of 𝑎 and one of 𝑏. One possible answer is −4𝑏𝑎².
     answer_type: algebra
     answer: -4ba^2
     variables:
@@ -189,8 +189,8 @@ practice:
     reference: a^2b
     different_coefficient: true
     input_hint: Enter one non-zero term. Use ^ for powers or superscript digits.
-  - prompt: Write an unlike non-zero term using exactly the same two letters as <math class=nj-algebra-math data-nj-expression=6xy%5E2><mrow><mrow><mn>6</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>. Change at least one power.
-    solution: Use x and y, but change a power. For example, <math class=nj-algebra-math data-nj-expression=2x%5E2y><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math> has variable part <math class=nj-algebra-math data-nj-expression=x%C2%B2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math> rather than <math class=nj-algebra-math data-nj-expression=xy%C2%B2><mrow><mi>x</mi><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>.
+  - prompt: Write an unlike non-zero term using exactly the same two letters as 6𝑥𝑦². Change at least one power.
+    solution: Use x and y, but change a power. For example, 2𝑥²𝑦 has variable part 𝑥²𝑦 rather than 𝑥𝑦².
     answer_type: algebra
     answer: 2x^2y
     variables:
@@ -201,8 +201,8 @@ practice:
     different_coefficient: false
     input_hint: Enter one non-zero term. Use ^ for powers or superscript digits.
 challenge:
-  prompt: A pupil says <math class=nj-algebra-math data-nj-expression=4a%5E2b><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-7ba%5E2><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math> are unlike because the letters are in different orders. (a) Classify the pair correctly. (b) Write another non-zero term like <math class=nj-algebra-math data-nj-expression=4a%5E2b><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math> with a different coefficient. (c) Write an unlike non-zero term using exactly a and b, but changing at least one power. (d) From <math class=nj-algebra-math data-nj-expression=5ab%5E2><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>, <math class=nj-algebra-math data-nj-expression=3a%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>,
-    <math class=nj-algebra-math data-nj-expression=-2a%5E2b><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=7b%5E2><mrow><mn>7</mn><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>, write the term like <math class=nj-algebra-math data-nj-expression=4a%5E2b><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math>. Explain your classifications.
+  prompt: A pupil says 4𝑎²𝑏 and −7𝑏𝑎² are unlike because the letters are in different orders. (a) Classify the pair correctly. (b) Write another non-zero term like 4𝑎²𝑏 with a different coefficient. (c) Write an unlike non-zero term using exactly a and b, but changing at least one power. (d) From 5𝑎𝑏², 3𝑎²,
+    −2𝑎²𝑏 and 7𝑏², write the term like 4𝑎²𝑏. Explain your classifications.
   answer_type: multi_part
   parts:
   - label: a) Classification
@@ -239,8 +239,7 @@ challenge:
     - b
     term_role: exact_term
     input_hint: Include the coefficient and every letter with its power. Type ^ for powers.
-  solution: '(a) They are like: ba² has the same variable part as <math class=nj-algebra-math data-nj-expression=a%C2%B2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math>. (b) For example <math class=nj-algebra-math data-nj-expression=3a%5E2b><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math>, with a different coefficient but exactly the same variable part. (c) For example <math class=nj-algebra-math data-nj-expression=2ab%5E2><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>: the letters match, but the powers of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and b are different. (d) <math class=nj-algebra-math data-nj-expression=-2a%5E2b><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math> is the only term in the list with variable part <math class=nj-algebra-math
-    data-nj-expression=a%C2%B2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math>.'
+  solution: '(a) They are like: ba² has the same variable part as 𝑎²𝑏. (b) For example 3𝑎²𝑏, with a different coefficient but exactly the same variable part. (c) For example 2𝑎𝑏²: the letters match, but the powers of 𝑎 and b are different. (d) −2𝑎²𝑏 is the only term in the list with variable part 𝑎²𝑏.'
 related:
 - kind: Prerequisite
   title: Coefficients Terms and Constants
@@ -262,7 +261,12 @@ related:
   title: Collecting Positive Like Terms
   skill_id: skill-algebra--algebraic-notation-and-expressions--collecting-like-terms--collecting-positive-like-terms
   description: Add coefficients of like terms with positive coefficients.
----
+---<style>
+.nj-safe-fraction{display:inline-flex;vertical-align:middle;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;line-height:1.1;font-family:"Cambria Math","STIX Two Math",math,serif;margin:0 .12em}
+.nj-safe-fraction>span:first-child{border-bottom:1px solid currentColor;padding:0 .16em .08em}
+.nj-safe-fraction>span:last-child{padding:.08em .16em 0}
+</style>
+
 <style>
 .nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.22}
 .ilu-builder{background:#eef3f4;border:1px solid #c6dce0;border-radius:12px;padding:14px;margin:14px 0}.ilu-builder h4,.ilu-card h4{margin:0 0 8px;color:#23445e;font-size:1rem}
@@ -310,17 +314,17 @@ related:
 </style>
 <div class="knowledge-text">
 <h3>Like terms have exactly the same variable part</h3><p>A term may have a numerical coefficient and one or more variable factors. Like terms have the same letters raised to the same powers. The coefficients do not need to be equal.</p>
-<div class="ilu-compare"><div class="ilu-compare-card"><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3x^2"><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></div><div class="ilu-label">Coefficient: 3</div><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^2"><msup><mi>x</mi><mn>2</mn></msup></math></div><div class="ilu-label">Variable part</div></div><div class="ilu-compare-card"><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-5x^2"><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></div><div class="ilu-label">Coefficient: −5</div><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^2"><msup><mi>x</mi><mn>2</mn></msup></math></div><div class="ilu-label">Variable part</div></div></div><div class="ilu-result">Like terms — the variable parts match.</div>
+<div class="ilu-compare"><div class="ilu-compare-card"><div class="ilu-equation">3𝑥²</div><div class="ilu-label">Coefficient: 3</div><div class="ilu-equation">𝑥²</div><div class="ilu-label">Variable part</div></div><div class="ilu-compare-card"><div class="ilu-equation">−5𝑥²</div><div class="ilu-label">Coefficient: −5</div><div class="ilu-equation">𝑥²</div><div class="ilu-label">Variable part</div></div></div><div class="ilu-result">Like terms — the variable parts match.</div>
 <h3>Compare every letter and every power</h3>
-<table class="ilu-table"><thead><tr><th scope="col">First term</th><th scope="col">Second term</th><th scope="col">Classification</th></tr></thead><tbody><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4a"><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-7a"><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math></td><td>Like: same variable part <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3x"><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3y"><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></math></td><td>Unlike: different letters</td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5x"><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="5x^2"><mrow><mn>5</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></td><td>Unlike: different powers</td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2ab"><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3ba"><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></math></td><td>Like: <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=ba><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow></math> are equivalent</td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4a^2b"><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4ab^2"><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></td><td>Unlike: the powers of <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math> and b differ</td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x/2"><mfrac><mi>x</mi><mn>2</mn></mfrac></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3x/4"><mfrac><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mn>4</mn></mfrac></math></td><td>Like: same variable part <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math></td></tr><tr><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-6"><mrow><mo>−</mo><mn>6</mn></mrow></math></td><td><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="8"><mn>8</mn></math></td><td>Like: both are constants</td></tr></tbody></table>
+<table class="ilu-table"><thead><tr><th scope="col">First term</th><th scope="col">Second term</th><th scope="col">Classification</th></tr></thead><tbody><tr><td>4𝑎</td><td>−7𝑎</td><td>Like: same variable part 𝑎</td></tr><tr><td>3𝑥</td><td>3𝑦</td><td>Unlike: different letters</td></tr><tr><td>5𝑥</td><td>5𝑥²</td><td>Unlike: different powers</td></tr><tr><td>2𝑎𝑏</td><td>−3𝑏𝑎</td><td>Like: 𝑎𝑏 and 𝑏𝑎 are equivalent</td></tr><tr><td>4𝑎²𝑏</td><td>4𝑎𝑏²</td><td>Unlike: the powers of 𝑎 and b differ</td></tr><tr><td><span class="nj-safe-fraction" role="math" aria-label="x/2"><span>𝑥</span><span>2</span></span></td><td><span class="nj-safe-fraction" role="math" aria-label="3x/4"><span>3𝑥</span><span>4</span></span></td><td>Like: same variable part 𝑥</td></tr><tr><td>−6</td><td>8</td><td>Like: both are constants</td></tr></tbody></table>
 <p>Every variable must match, and so must its index. A variable with no written index has an implied index of 1. Constants have no variable part, so constants belong together.</p>
-<div class="ilu-grid"><div class="ilu-card"><h4>Same variables, same powers</h4><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2x^2y"><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3yx^2"><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></div><div class="ilu-result">Like: <math class=nj-algebra-math data-nj-expression=x%C2%B2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math></div></div><div class="ilu-card"><h4>Same variables, different powers</h4><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2x^2y"><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math>, <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-3xy^2"><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math></div><div class="ilu-result unlike">Unlike: <math class=nj-algebra-math data-nj-expression=x%C2%B2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=xy%C2%B2><mrow><mi>x</mi><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math></div></div></div>
-<h3>Sort a collection of signed terms</h3><p>Separate each term, keeping its sign, then group the terms which have the same variable part. For example:</p><div class="ilu-equation"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3x^2+4x-5x^2+2-7x-8"><mrow><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mn>2</mn></mrow><mo>−</mo><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>−</mo><mn>8</mn></mrow></math></div>
-<div class="ilu-bucket-grid"><div class="ilu-bucket"><div class="ilu-bucket-heading">Variable part <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x^2"><msup><mi>x</mi><mn>2</mn></msup></math></div><div class="ilu-bucket-list"><span class="ilu-bucket-term"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3x^2"><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></span><span class="ilu-bucket-term"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-5x^2"><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></span></div></div><div class="ilu-bucket g1"><div class="ilu-bucket-heading">Variable part <math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math></div><div class="ilu-bucket-list"><span class="ilu-bucket-term"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="4x"><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></math></span><span class="ilu-bucket-term"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-7x"><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math></span></div></div><div class="ilu-bucket g2"><div class="ilu-bucket-heading">Constants</div><div class="ilu-bucket-list"><span class="ilu-bucket-term"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="2"><mn>2</mn></math></span><span class="ilu-bucket-term"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="-8"><mrow><mo>−</mo><mn>8</mn></mrow></math></span></div></div></div>
+<div class="ilu-grid"><div class="ilu-card"><h4>Same variables, same powers</h4><div class="ilu-equation">2𝑥²𝑦, −3𝑦𝑥²</div><div class="ilu-result">Like: 𝑥²𝑦</div></div><div class="ilu-card"><h4>Same variables, different powers</h4><div class="ilu-equation">2𝑥²𝑦, −3𝑥𝑦²</div><div class="ilu-result unlike">Unlike: 𝑥²𝑦 and 𝑥𝑦²</div></div></div>
+<h3>Sort a collection of signed terms</h3><p>Separate each term, keeping its sign, then group the terms which have the same variable part. For example:</p><div class="ilu-equation">3𝑥²+4𝑥−5𝑥²+2−7𝑥−8</div>
+<div class="ilu-bucket-grid"><div class="ilu-bucket"><div class="ilu-bucket-heading">Variable part 𝑥²</div><div class="ilu-bucket-list"><span class="ilu-bucket-term">3𝑥²</span><span class="ilu-bucket-term">−5𝑥²</span></div></div><div class="ilu-bucket g1"><div class="ilu-bucket-heading">Variable part 𝑥</div><div class="ilu-bucket-list"><span class="ilu-bucket-term">4𝑥</span><span class="ilu-bucket-term">−7𝑥</span></div></div><div class="ilu-bucket g2"><div class="ilu-bucket-heading">Constants</div><div class="ilu-bucket-list"><span class="ilu-bucket-term">2</span><span class="ilu-bucket-term">−8</span></div></div></div>
 <p>We have grouped the terms without changing any coefficient. Adding or subtracting like terms is the next stage.</p>
 <div class="ilu-builder"><h4>Interactive like-term sorting explorer</h4><p>Choose a list of terms and a reference term. Select every other term that is like the reference, then check your matches. Reveal colour-coded groups to see how all the terms are organised.</p>
 <div class="ilu-controls"><label class="ilu-field" for="ilu-preset">Term collection<select id="ilu-preset"><option value="0">Single variables and constants</option><option value="1">Same letter, different powers</option><option value="2">Two variables: order does not matter</option><option value="3">Match the complete exponent structure</option><option value="4">Negative and implied coefficients</option><option value="5">Fractional and decimal coefficients</option><option value="6">Three different letters</option><option value="7">Constants and powers</option></select></label><label class="ilu-field" for="ilu-reference">Reference term<select id="ilu-reference"></select></label></div>
-<div class="ilu-grid"><div class="ilu-card"><span class="ilu-label">Reference term</span><div class="ilu-equation" id="ilu-reference-display"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="3x"><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math></div></div><div class="ilu-card"><span class="ilu-label">Complete variable part</span><div class="ilu-equation" id="ilu-reference-part"><math xmlns="http://www.w3.org/1998/Math/MathML" class="nj-algebra-math" aria-label="x"><mi>x</mi></math></div></div></div>
+<div class="ilu-grid"><div class="ilu-card"><span class="ilu-label">Reference term</span><div class="ilu-equation" id="ilu-reference-display">3𝑥</div></div><div class="ilu-card"><span class="ilu-label">Complete variable part</span><div class="ilu-equation" id="ilu-reference-part">𝑥</div></div></div>
 <div class="ilu-sort-row" id="ilu-sort-row" role="group" aria-label="Select all other like terms"></div><div class="ilu-controls"><button type="button" class="ilu-btn" id="ilu-check-matches">Check matches</button><button type="button" class="ilu-btn secondary" id="ilu-clear-matches">Clear selections</button><button type="button" class="ilu-btn secondary" id="ilu-show-groups">Show all groups</button></div>
 <p class="ilu-feedback" id="ilu-sort-feedback" role="status"></p><div id="ilu-group-panel" class="ilu-stage" hidden><div class="ilu-step">All terms grouped by their complete variable parts</div><div class="ilu-bucket-grid" id="ilu-group-grid"></div></div></div>
 <h3>Practise identifying and constructing like terms</h3><div class="ilu-builder"><div class="ilu-controls"><label class="ilu-field" for="ilu-mode">Question type<select id="ilu-mode"><option value="single">Basic terms and constants</option><option value="powers">Powers of variables</option><option value="multiple">Multiple variables</option><option value="write">Write a different like term</option><option value="all" selected>Mixed practice</option></select></label><button class="ilu-btn secondary" id="ilu-reset" type="button" data-algebra-clear>Reset practice</button></div>
@@ -329,7 +333,7 @@ related:
 <div class="ilu-controls"><button class="ilu-btn" type="submit" id="ilu-check">Check answer</button><button class="ilu-btn secondary" type="button" id="ilu-reveal">Reveal answer</button><button class="ilu-btn" type="button" id="ilu-next" disabled>Next question</button></div></form>
 <p class="ilu-feedback" id="ilu-feedback" role="status"></p><p class="ilu-small" id="ilu-score" aria-live="polite">First answers correct: 0 / 0</p><p class="ilu-small">Questions are shuffled without repeats within each round. Revealing an answer counts as an unsuccessful first attempt.</p></div>
 <noscript><p>JavaScript is required for the explorer and trainer. The static worked examples and solutions remain available.</p></noscript>
-<div class="warning"><strong>Common mistakes:</strong> grouping terms by their coefficients instead of their variables; treating x and <math class=nj-algebra-math data-nj-expression=x%C2%B2><msup><mi>x</mi><mn>2</mn></msup></math> as like terms; assuming <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=ba><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow></math> are unlike; ignoring the powers on one of several variables; or letting the sign of a coefficient affect classification.</div>
+<div class="warning"><strong>Common mistakes:</strong> grouping terms by their coefficients instead of their variables; treating x and 𝑥² as like terms; assuming 𝑎𝑏 and 𝑏𝑎 are unlike; ignoring the powers on one of several variables; or letting the sign of a coefficient affect classification.</div>
 <div class="recap" id="prerequisite"><strong>Before you begin</strong><p>Recall the difference between a coefficient and a variable part, and the meaning of a power in algebraic notation.</p></div></div>
 <style>
 math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;font-size:1.13em;vertical-align:middle;line-height:1.25}
@@ -341,7 +345,8 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 'use strict';
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
-function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+const deitalic=s=>String(s).replace(/[\u{1D434}-\u{1D467}ℎ]/gu,c=>c.normalize('NFKC'));
+function normalize(s){return deitalic(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
 function parse(raw){
  const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
  while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
@@ -377,12 +382,12 @@ function staticMath(raw){
 // and skill.js uses textContent for diagnostic feedback. Repair the latter
 // by decoding only our expression attribute and re-rendering the parsed AST.
 // Never insert the original HTML as executable markup.
-const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+const displayToken=/<math\s+class=(?:"nj-algebra-math"|'nj-algebra-math'|nj-algebra-math)\s+data-nj-expression=(?:"([A-Za-z0-9%._~+-]+)"|'([A-Za-z0-9%._~+-]+)'|([A-Za-z0-9%._~+-]+))\s*>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧|([0-9\u{1D434}-\u{1D467}ℎ+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*[\u{1D434}-\u{1D467}ℎ][0-9\u{1D434}-\u{1D467}ℎ+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*)/gu;
 function formatText(value){
  const s=String(value);let last=0,out='';
  for(const m of s.matchAll(displayToken)){
-  out+=escape(s.slice(last,m.index));let raw=m[2];
-  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
+  out+=escape(s.slice(last,m.index));let raw=m[4]??(m[5]===undefined?undefined:deitalic(m[5]));
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]??m[2]??m[3]);out+=math(raw);}
   catch{out+=escape(raw??m[0]);}
   last=m.index+m[0].length;
  }
@@ -391,9 +396,9 @@ function formatText(value){
 const api={parse,math,staticMath,formatText,normalize};
 if(typeof module==='object'&&module.exports)module.exports=api;
 if(typeof document==='undefined')return;
-if(window.NJAlgebraInput?.pageDisplayRevision)return;
+if((window.NJAlgebraInput?.pageDisplayRevision||0)>=2)return;
 const existing=window.NJAlgebraInput;
-api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+api.pageDisplayRevision=2;window.NJAlgebraInput=api;
 const installed=new WeakMap();
 function attach(input,spec,control){
  if(installed.has(input))return;
@@ -419,7 +424,7 @@ function scan(){
  }
  for(const node of document.querySelectorAll('[data-nj-algebra-preview]')){const input=node.querySelector('input[type=text]');if(input)attach(input,{answer_type:'algebra',variables:(node.dataset.variables||'xy').split('')},node);}
 }
-const skip='script,style,math,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
+const skip='script,style,math,.nj-safe-fraction,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
 function upgrade(root){
  if(!root||!document.createTreeWalker)return;
  function convert(t){

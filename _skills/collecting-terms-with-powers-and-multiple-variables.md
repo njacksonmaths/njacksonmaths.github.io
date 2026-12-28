@@ -4,107 +4,107 @@ title: Collecting Terms with Powers and Multiple Variables
 skill_id: skill-algebra--algebraic-notation-and-expressions--collecting-like-terms--collecting-terms-with-powers-and-multiple-variables
 objective: Simplify expressions by collecting signed coefficients only when every variable and its power match, regardless of factor order.
 hero:
-  left: <math class=nj-algebra-math data-nj-expression=3x%5E2y%2B5yx%5E2><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>+</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow></math>
-  right: <math class=nj-algebra-math data-nj-expression=8x%5E2y><mrow><mrow><mn>8</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math>
+  left: 3𝑥²𝑦+5𝑦𝑥²
+  right: 8𝑥²𝑦
   caption: The complete variable part must match; add the coefficients, not the powers.
 video_id: ''
 video_title: Collecting terms with powers and multiple variables
 video_plan:
-- Recap coefficient, variable part and implicit index of 1. Contrast <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=3x%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math> and <math class=nj-algebra-math data-nj-expression=3xy><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><mi>y</mi></mrow></math>.
-- 'Collect terms with the same power: <math class=nj-algebra-math data-nj-expression=5a%5E2-2a%5E2%3D3a%5E2><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>=</mo><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow></math>. Unlike powers cannot be combined.'
-- 'Recognise that multiplication is commutative: <math class=nj-algebra-math data-nj-expression=ab%3Dba><mrow><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>=</mo><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=x%5E2y%3Dyx%5E2><mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow><mo>=</mo><mrow><mi>y</mi><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow></math>.'
-- 'Group terms with matching variable structures, including examples with the same letters but different powers: <math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=ab%5E2><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>.'
+- Recap coefficient, variable part and implicit index of 1. Contrast 3𝑥, 3𝑥² and 3𝑥𝑦.
+- 'Collect terms with the same power: 5𝑎²−2𝑎²=3𝑎². Unlike powers cannot be combined.'
+- 'Recognise that multiplication is commutative: 𝑎𝑏=𝑏𝑎 and 𝑥²𝑦=𝑦𝑥².'
+- 'Group terms with matching variable structures, including examples with the same letters but different powers: 𝑎²𝑏 and 𝑎𝑏².'
 - Add signed coefficients separately for each group, including constants, and omit any group whose coefficients cancel.
 - Demonstrate equivalent term orders and factor orders, and explain the difference between adding and multiplying algebraic terms.
 examples:
 - heading: Same letter and same power
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=7x%5E2-3x%5E2%2B4x><mrow><mrow><mrow><mn>7</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>.
+  prompt: Simplify 7𝑥²−3𝑥²+4𝑥.
   steps:
-  - The first two terms have variable part <math class=nj-algebra-math data-nj-expression=x%5E2><msup><mi>x</mi><mn>2</mn></msup></math>.
-  - 'Collect their signed coefficients: <math class=nj-algebra-math data-nj-expression=7-3%3D4><mrow><mrow><mn>7</mn><mo>−</mo><mn>3</mn></mrow><mo>=</mo><mn>4</mn></mrow></math>.'
-  - The third term has variable part <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>, so it is unlike.
-  answer: <math class=nj-algebra-math data-nj-expression=4x%5E2%2B4x><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>
+  - The first two terms have variable part 𝑥².
+  - 'Collect their signed coefficients: 7−3=4.'
+  - The third term has variable part 𝑥, so it is unlike.
+  answer: 4𝑥²+4𝑥
   note: The power does not change when like terms are added.
 - heading: Reorder the factors
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=5ab-2ba%2B3a><mrow><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
+  prompt: Simplify 5𝑎𝑏−2𝑏𝑎+3𝑎.
   steps:
-  - 'Multiplication is commutative: <math class=nj-algebra-math data-nj-expression=ba%3Dab><mrow><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow><mo>=</mo><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></mrow></math>.'
-  - The first two terms have the same variable part <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math>.
-  - 'Add their coefficients: <math class=nj-algebra-math data-nj-expression=5-2%3D3><mrow><mrow><mn>5</mn><mo>−</mo><mn>2</mn></mrow><mo>=</mo><mn>3</mn></mrow></math>. Keep <math class=nj-algebra-math data-nj-expression=3a><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></math> separately.'
-  answer: <math class=nj-algebra-math data-nj-expression=3ab%2B3a><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></mrow></math>
+  - 'Multiplication is commutative: 𝑏𝑎=𝑎𝑏.'
+  - The first two terms have the same variable part 𝑎𝑏.
+  - 'Add their coefficients: 5−2=3. Keep 3𝑎 separately.'
+  answer: 3𝑎𝑏+3𝑎
   note: The expression has two unlike terms. Factorising is a separate skill.
 - heading: A power belongs to its own letter
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=4a%5E2b%2B3ab%5E2-6ba%5E2%2B2b%5E2a><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mrow><mrow><mn>6</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
+  prompt: Simplify 4𝑎²𝑏+3𝑎𝑏²−6𝑏𝑎²+2𝑏²𝑎.
   steps:
-  - 'Reorder factors: <math class=nj-algebra-math data-nj-expression=ba%5E2%3Da%5E2b><mrow><mrow><mi>b</mi><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>=</mo><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=b%5E2a%3Dab%5E2><mrow><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>⁢</mo><mi>a</mi></mrow><mo>=</mo><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow></math>.'
-  - The <math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math> coefficients give <math class=nj-algebra-math data-nj-expression=4-6%3D-2><mrow><mrow><mn>4</mn><mo>−</mo><mn>6</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math>.
-  - The <math class=nj-algebra-math data-nj-expression=ab%5E2><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math> coefficients give <math class=nj-algebra-math data-nj-expression=3%2B2%3D5><mrow><mrow><mn>3</mn><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mn>5</mn></mrow></math>.
-  answer: <math class=nj-algebra-math data-nj-expression=-2a%5E2b%2B5ab%5E2><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow></math>
+  - 'Reorder factors: 𝑏𝑎²=𝑎²𝑏 and 𝑏²𝑎=𝑎𝑏².'
+  - The 𝑎²𝑏 coefficients give 4−6=−2.
+  - The 𝑎𝑏² coefficients give 3+2=5.
+  answer: −2𝑎²𝑏+5𝑎𝑏²
   note: Although the two groups contain the same letters, the powers of those letters differ.
 - heading: Cancellation and constants
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=3x%5E2y-2xy%5E2-3yx%5E2%2B5%2Bxy%5E2-7><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mn>5</mn></mrow><mo>+</mo><mrow><mi>x</mi><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mn>7</mn></mrow></math>.
+  prompt: Simplify 3𝑥²𝑦−2𝑥𝑦²−3𝑦𝑥²+5+𝑥𝑦²−7.
   steps:
-  - 'The <math class=nj-algebra-math data-nj-expression=x%5E2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math> terms cancel: <math class=nj-algebra-math data-nj-expression=3x%5E2y-3yx%5E2%3D0><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>=</mo><mn>0</mn></mrow></math>.'
-  - The <math class=nj-algebra-math data-nj-expression=xy%5E2><mrow><mi>x</mi><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math> coefficients total <math class=nj-algebra-math data-nj-expression=-2%2B1%3D-1><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>+</mo><mn>1</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>1</mn></mrow></mrow></math>.
-  - 'Collect the constants: <math class=nj-algebra-math data-nj-expression=5-7%3D-2><mrow><mrow><mn>5</mn><mo>−</mo><mn>7</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=-xy%5E2-2><mrow><mrow><mrow><mo>−</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><mo>−</mo><mn>2</mn></mrow></math>
+  - 'The 𝑥²𝑦 terms cancel: 3𝑥²𝑦−3𝑦𝑥²=0.'
+  - The 𝑥𝑦² coefficients total −2+1=−1.
+  - 'Collect the constants: 5−7=−2.'
+  answer: −𝑥𝑦²−2
   note: A variable group with coefficient zero is omitted. A coefficient of −1 is written as a minus sign.
 - heading: Three variables in a term
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=4abc-2cab%2Bbca%2B3ab><mrow><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow><mo>−</mo><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>c</mi></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>+</mo><mrow><mrow><mi>b</mi><mo>⁢</mo><mi>c</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow></math>.
+  prompt: Simplify 4𝑎𝑏𝑐−2𝑐𝑎𝑏+𝑏𝑐𝑎+3𝑎𝑏.
   steps:
-  - The variable factors in <math class=nj-algebra-math data-nj-expression=abc><mrow><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=cab><mrow><mrow><mi>c</mi><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=bca><mrow><mrow><mi>b</mi><mo>⁢</mo><mi>c</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></math> are identical.
-  - 'Add the coefficients: <math class=nj-algebra-math data-nj-expression=4-2%2B1%3D3><mrow><mrow><mrow><mn>4</mn><mo>−</mo><mn>2</mn></mrow><mo>+</mo><mn>1</mn></mrow><mo>=</mo><mn>3</mn></mrow></math>.'
-  - The term <math class=nj-algebra-math data-nj-expression=3ab><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math> does not contain c, so keep it separately.
-  answer: <math class=nj-algebra-math data-nj-expression=3abc%2B3ab><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow></math>
+  - The variable factors in 𝑎𝑏𝑐, 𝑐𝑎𝑏 and 𝑏𝑐𝑎 are identical.
+  - 'Add the coefficients: 4−2+1=3.'
+  - The term 3𝑎𝑏 does not contain c, so keep it separately.
+  answer: 3𝑎𝑏𝑐+3𝑎𝑏
   note: Every letter must match, including every letter’s power.
 diagnostic:
-- prompt: Simplify <math class=nj-algebra-math data-nj-expression=3x%5E2%2B5x%5E2><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow></math>.
+- prompt: Simplify 3𝑥²+5𝑥².
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=8x%5E4><mrow><mn>8</mn><mo>⁢</mo><msup><mi>x</mi><mn>4</mn></msup></mrow></math>
+  - text: 8𝑥⁴
     correct: false
     feedback: Adding like terms does not add the indices. That rule applies to multiplying powers with the same base.
-  - text: <math class=nj-algebra-math data-nj-expression=15x%5E2><mrow><mn>15</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+  - text: 15𝑥²
     correct: false
     feedback: The coefficients are added, not multiplied.
-  - text: <math class=nj-algebra-math data-nj-expression=8x%5E2><mrow><mn>8</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+  - text: 8𝑥²
     correct: true
-    feedback: Correct. Add 3 and 5, and retain <math class=nj-algebra-math data-nj-expression=x%5E2><msup><mi>x</mi><mn>2</mn></msup></math>.
-  - text: <math class=nj-algebra-math data-nj-expression=8x><mrow><mn>8</mn><mo>⁢</mo><mi>x</mi></mrow></math>
+    feedback: Correct. Add 3 and 5, and retain 𝑥².
+  - text: 8𝑥
     correct: false
     feedback: The variable part remains squared.
-- prompt: Which is like <math class=nj-algebra-math data-nj-expression=7a%5E2b><mrow><mrow><mn>7</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math>?
+- prompt: Which is like 7𝑎²𝑏?
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=3ab%5E2><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>
+  - text: 3𝑎𝑏²
     correct: false
     feedback: The powers of a and b have been swapped.
-  - text: <math class=nj-algebra-math data-nj-expression=-2ba%5E2><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>
+  - text: −2𝑏𝑎²
     correct: true
     feedback: Correct. Reordering multiplication does not change the variable structure.
-  - text: <math class=nj-algebra-math data-nj-expression=7ab><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>
+  - text: 7𝑎𝑏
     correct: false
     feedback: The power of a is different.
-  - text: <math class=nj-algebra-math data-nj-expression=7a%5E2><mrow><mn>7</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math>
+  - text: 7𝑎²
     correct: false
     feedback: The letter b is missing.
-- prompt: Simplify <math class=nj-algebra-math data-nj-expression=3x%5E2y-3yx%5E2%2B4xy%5E2-2><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mn>2</mn></mrow></math>.
+- prompt: Simplify 3𝑥²𝑦−3𝑦𝑥²+4𝑥𝑦²−2.
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=4xy%5E2-2><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><mo>−</mo><mn>2</mn></mrow></math>
+  - text: 4𝑥𝑦²−2
     correct: true
     feedback: Correct. The first two terms cancel; keep the remaining variable group and constant.
-  - text: <math class=nj-algebra-math data-nj-expression=4x%5E2y-2><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>−</mo><mn>2</mn></mrow></math>
+  - text: 4𝑥²𝑦−2
     correct: false
     feedback: The remaining term contains y squared, not x squared.
-  - text: <math class=nj-algebra-math data-nj-expression=2xy%5E2><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>
+  - text: 2𝑥𝑦²
     correct: false
     feedback: The constant −2 cannot be collected with a variable term.
-  - text: <math class=nj-algebra-math data-nj-expression=0x%5E2y%2B4xy%5E2-2><mrow><mrow><mrow><mrow><mn>0</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>+</mo><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mn>2</mn></mrow></math>
+  - text: 0𝑥²𝑦+4𝑥𝑦²−2
     correct: false
     feedback: Equivalent, but omit zero terms in a fully simplified expression.
 practice:
 - heading: Match powers of one variable
   items:
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=4x%5E2%2B9x%5E2><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>9</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=4%2B9%3D13><mrow><mrow><mn>4</mn><mo>+</mo><mn>9</mn></mrow><mo>=</mo><mn>13</mn></mrow></math>. The variable part remains <math class=nj-algebra-math data-nj-expression=x%5E2><msup><mi>x</mi><mn>2</mn></msup></math>, giving <math class=nj-algebra-math data-nj-expression=13x%5E2><mrow><mn>13</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>.
+  - prompt: Simplify 4𝑥²+9𝑥².
+    solution: 4+9=13. The variable part remains 𝑥², giving 13𝑥².
     answer_type: algebra
     answer: 13x^2
     variables:
@@ -112,8 +112,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=7a%5E3-10a%5E3><mrow><mrow><mn>7</mn><mo>⁢</mo><msup><mi>a</mi><mn>3</mn></msup></mrow><mo>−</mo><mrow><mn>10</mn><mo>⁢</mo><msup><mi>a</mi><mn>3</mn></msup></mrow></mrow></math>.
-    solution: '<math class=nj-algebra-math data-nj-expression=7-10%3D-3><mrow><mrow><mn>7</mn><mo>−</mo><mn>10</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=-3a%5E3><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><msup><mi>a</mi><mn>3</mn></msup></mrow></math>.'
+  - prompt: Simplify 7𝑎³−10𝑎³.
+    solution: '7−10=−3. Answer: −3𝑎³.'
     answer_type: algebra
     answer: -3a^3
     variables:
@@ -121,8 +121,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=3m%5E2%2B5m-2m%5E2%2Bm><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mi>m</mi></mrow></math>.
-    solution: The squared terms give <math class=nj-algebra-math data-nj-expression=3m%5E2-2m%5E2%3Dm%5E2><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow></mrow><mo>=</mo><msup><mi>m</mi><mn>2</mn></msup></mrow></math> and the linear terms give <math class=nj-algebra-math data-nj-expression=5m%2Bm%3D6m><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>m</mi></mrow><mo>+</mo><mi>m</mi></mrow><mo>=</mo><mrow><mn>6</mn><mo>⁢</mo><mi>m</mi></mrow></mrow></math>.
+  - prompt: Simplify 3𝑚²+5𝑚−2𝑚²+𝑚.
+    solution: The squared terms give 3𝑚²−2𝑚²=𝑚² and the linear terms give 5𝑚+𝑚=6𝑚.
     answer_type: algebra
     answer: m^2+6m
     variables:
@@ -130,8 +130,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=4p%5E3-4p%5E3%2B2p%5E2-p><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>p</mi><mn>3</mn></msup></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><msup><mi>p</mi><mn>3</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>p</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mi>p</mi></mrow></math>.
-    solution: The cubed terms cancel. The squared and linear terms are unlike, so the result is <math class=nj-algebra-math data-nj-expression=2p%5E2-p><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>p</mi><mn>2</mn></msup></mrow><mo>−</mo><mi>p</mi></mrow></math>.
+  - prompt: Simplify 4𝑝³−4𝑝³+2𝑝²−𝑝.
+    solution: The cubed terms cancel. The squared and linear terms are unlike, so the result is 2𝑝²−𝑝.
     answer_type: algebra
     answer: 2p^2-p
     variables:
@@ -141,8 +141,8 @@ practice:
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
 - heading: Collect terms containing several variables
   items:
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=8ab-3ba><mrow><mrow><mrow><mn>8</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
-    solution: '<math class=nj-algebra-math data-nj-expression=ba%3Dab><mrow><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow><mo>=</mo><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></mrow></math>, so <math class=nj-algebra-math data-nj-expression=8-3%3D5><mrow><mrow><mn>8</mn><mo>−</mo><mn>3</mn></mrow><mo>=</mo><mn>5</mn></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=5ab><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>.'
+  - prompt: Simplify 8𝑎𝑏−3𝑏𝑎.
+    solution: '𝑏𝑎=𝑎𝑏, so 8−3=5. Answer: 5𝑎𝑏.'
     answer_type: algebra
     answer: 5ab
     variables:
@@ -151,8 +151,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=4xy%2B3x-2yx%2B5y><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>y</mi></mrow></mrow></math>.
-    solution: Collect <math class=nj-algebra-math data-nj-expression=4xy-2yx%3D2xy><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>=</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><mi>y</mi></mrow></mrow></math>. The x and y terms remain separate.
+  - prompt: Simplify 4𝑥𝑦+3𝑥−2𝑦𝑥+5𝑦.
+    solution: Collect 4𝑥𝑦−2𝑦𝑥=2𝑥𝑦. The x and y terms remain separate.
     answer_type: algebra
     answer: 2xy+3x+5y
     variables:
@@ -161,8 +161,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=2abc%2B5cab-4bca%2B3ab><mrow><mrow><mrow><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow><mo>+</mo><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>c</mi></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow></math>.
-    solution: The three-letter groups have coefficients totaling <math class=nj-algebra-math data-nj-expression=2%2B5-4%3D3><mrow><mrow><mrow><mn>2</mn><mo>+</mo><mn>5</mn></mrow><mo>−</mo><mn>4</mn></mrow><mo>=</mo><mn>3</mn></mrow></math>. Keep <math class=nj-algebra-math data-nj-expression=3ab><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>.
+  - prompt: Simplify 2𝑎𝑏𝑐+5𝑐𝑎𝑏−4𝑏𝑐𝑎+3𝑎𝑏.
+    solution: The three-letter groups have coefficients totaling 2+5−4=3. Keep 3𝑎𝑏.
     answer_type: algebra
     answer: 3abc+3ab
     variables:
@@ -172,8 +172,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=5a%5E2b-3ab%5E2%2B2ba%5E2%2Bb%5E2a><mrow><mrow><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><msup><mi>b</mi><mn>2</mn></msup><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
-    solution: 'The <math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math> coefficients total 7. The <math class=nj-algebra-math data-nj-expression=ab%5E2><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math> coefficients total −2. Answer: <math class=nj-algebra-math data-nj-expression=7a%5E2b-2ab%5E2><mrow><mrow><mrow><mn>7</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow></math>.'
+  - prompt: Simplify 5𝑎²𝑏−3𝑎𝑏²+2𝑏𝑎²+𝑏²𝑎.
+    solution: 'The 𝑎²𝑏 coefficients total 7. The 𝑎𝑏² coefficients total −2. Answer: 7𝑎²𝑏−2𝑎𝑏².'
     answer_type: algebra
     answer: 7a^2b-2ab^2
     variables:
@@ -184,8 +184,8 @@ practice:
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
 - heading: Combine powers, signs and constants
   items:
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=2x%5E2y%2B3xy%5E2-2yx%5E2%2B4><mrow><mrow><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mn>4</mn></mrow></math>.
-    solution: The <math class=nj-algebra-math data-nj-expression=x%5E2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math> group cancels. Keep <math class=nj-algebra-math data-nj-expression=3xy%5E2%2B4><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow><mo>+</mo><mn>4</mn></mrow></math>.
+  - prompt: Simplify 2𝑥²𝑦+3𝑥𝑦²−2𝑦𝑥²+4.
+    solution: The 𝑥²𝑦 group cancels. Keep 3𝑥𝑦²+4.
     answer_type: algebra
     answer: 3xy^2+4
     variables:
@@ -194,8 +194,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=3p%5E2q%5E2-5q%5E2p%5E2%2B4pq-6><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>p</mi><mn>2</mn></msup></mrow><mo>⁢</mo><msup><mi>q</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><msup><mi>q</mi><mn>2</mn></msup></mrow><mo>⁢</mo><msup><mi>p</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>p</mi></mrow><mo>⁢</mo><mi>q</mi></mrow></mrow><mo>−</mo><mn>6</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=3-5%3D-2><mrow><mrow><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math> for the <math class=nj-algebra-math data-nj-expression=p%5E2q%5E2><mrow><msup><mi>p</mi><mn>2</mn></msup><mo>⁢</mo><msup><mi>q</mi><mn>2</mn></msup></mrow></math> group. Keep <math class=nj-algebra-math data-nj-expression=4pq><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>p</mi></mrow><mo>⁢</mo><mi>q</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=-6><mrow><mo>−</mo><mn>6</mn></mrow></math>.
+  - prompt: Simplify 3𝑝²𝑞²−5𝑞²𝑝²+4𝑝𝑞−6.
+    solution: 3−5=−2 for the 𝑝²𝑞² group. Keep 4𝑝𝑞 and −6.
     answer_type: algebra
     answer: -2p^2q^2+4pq-6
     variables:
@@ -204,8 +204,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=-4a%5E2b%2B3ab%5E2%2B2ba%5E2-5b%5E2a-7%2B4><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>4</mn></mrow></math>.
-    solution: 'Collect each structure separately: <math class=nj-algebra-math data-nj-expression=-4%2B2%3D-2><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math>, <math class=nj-algebra-math data-nj-expression=3-5%3D-2><mrow><mrow><mn>3</mn><mo>−</mo><mn>5</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=-7%2B4%3D-3><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=-2a%5E2b-2ab%5E2-3><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mn>3</mn></mrow></math>.'
+  - prompt: Simplify −4𝑎²𝑏+3𝑎𝑏²+2𝑏𝑎²−5𝑏²𝑎−7+4.
+    solution: 'Collect each structure separately: −4+2=−2, 3−5=−2 and −7+4=−3. Answer: −2𝑎²𝑏−2𝑎𝑏²−3.'
     answer_type: algebra
     answer: -2a^2b-2ab^2-3
     variables:
@@ -214,8 +214,8 @@ practice:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=2m%5E2n-3mn%5E2%2B3n%5E2m-2nm%5E2%2B5-5><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>n</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>m</mi></mrow><mo>⁢</mo><msup><mi>n</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>n</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>n</mi></mrow><mo>⁢</mo><msup><mi>m</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mn>5</mn></mrow><mo>−</mo><mn>5</mn></mrow></math>.
-    solution: 'Each complete variable structure has coefficients that sum to zero, as do the constants. Answer: <math class=nj-algebra-math data-nj-expression=0><mn>0</mn></math>.'
+  - prompt: Simplify 2𝑚²𝑛−3𝑚𝑛²+3𝑛²𝑚−2𝑛𝑚²+5−5.
+    solution: 'Each complete variable structure has coefficients that sum to zero, as do the constants. Answer: 0.'
     answer_type: algebra
     answer: '0'
     variables:
@@ -225,8 +225,8 @@ practice:
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
 challenge:
-  prompt: (a) Fully simplify <math class=nj-algebra-math data-nj-expression=4a%5E2b-7ab%5E2%2B3ba%5E2%2B2b%5E2a-5%2B2><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>−</mo><mn>5</mn></mrow><mo>+</mo><mn>2</mn></mrow></math>. (b) Find the single missing signed term that, when added to <math class=nj-algebra-math data-nj-expression=5x%5E2y-3xy%5E2><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>−</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow></math>,
-    produces <math class=nj-algebra-math data-nj-expression=5x%5E2y%2B4xy%5E2><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>+</mo><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></mrow></math>. (c) Simplify <math class=nj-algebra-math data-nj-expression=3abc-2a%5E2b-3cab%2B2ba%5E2%2B5ab-2ba><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>c</mi></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>+</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
+  prompt: (a) Fully simplify 4𝑎²𝑏−7𝑎𝑏²+3𝑏𝑎²+2𝑏²𝑎−5+2. (b) Find the single missing signed term that, when added to 5𝑥²𝑦−3𝑥𝑦²,
+    produces 5𝑥²𝑦+4𝑥𝑦². (c) Simplify 3𝑎𝑏𝑐−2𝑎²𝑏−3𝑐𝑎𝑏+2𝑏𝑎²+5𝑎𝑏−2𝑏𝑎.
     Explain why having the same set of letters is not sufficient for two terms to be like.
   answer_type: multi_part
   parts:
@@ -258,8 +258,8 @@ challenge:
     required_form: simplified
     structure_collected: true
     input_hint: Enter the fully simplified expression. Use ^ for powers, for example x^2y. Combine only identical variable parts, keeping signs. Omit zero terms.
-  solution: '(a) Group by identical powers: <math class=nj-algebra-math data-nj-expression=4%2B3%3D7><mrow><mrow><mn>4</mn><mo>+</mo><mn>3</mn></mrow><mo>=</mo><mn>7</mn></mrow></math> for <math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-7%2B2%3D-5><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>5</mn></mrow></mrow></math> for <math class=nj-algebra-math data-nj-expression=ab%5E2><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math>, and <math class=nj-algebra-math data-nj-expression=-5%2B2%3D-3><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=7a%5E2b-5ab%5E2-3><mrow><mrow><mrow><mrow><mn>7</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mn>3</mn></mrow></math>.
-    (b) The <math class=nj-algebra-math data-nj-expression=x%5E2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math> term is unchanged; <math class=nj-algebra-math data-nj-expression=-3%2B7%3D4><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>+</mo><mn>7</mn></mrow><mo>=</mo><mn>4</mn></mrow></math>, so the missing term is <math class=nj-algebra-math data-nj-expression=7xy%5E2><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow><mo>⁢</mo><msup><mi>y</mi><mn>2</mn></msup></mrow></math>. (c) The <math class=nj-algebra-math data-nj-expression=abc><mrow><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow></math> and <math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math> groups cancel, and <math class=nj-algebra-math data-nj-expression=5ab-2ba%3D3ab><mrow><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>=</mo><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow></math>.
+  solution: '(a) Group by identical powers: 4+3=7 for 𝑎²𝑏, −7+2=−5 for 𝑎𝑏², and −5+2=−3. Answer: 7𝑎²𝑏−5𝑎𝑏²−3.
+    (b) The 𝑥²𝑦 term is unchanged; −3+7=4, so the missing term is 7𝑥𝑦². (c) The 𝑎𝑏𝑐 and 𝑎²𝑏 groups cancel, and 5𝑎𝑏−2𝑏𝑎=3𝑎𝑏.
     Two terms are like only when every variable has the same power in both terms, even if the factors are arranged differently.'
 related:
 - kind: Prerequisite
@@ -286,7 +286,12 @@ related:
   title: Substituting Positive Integers
   skill_id: skill-algebra--algebraic-notation-and-expressions--substitution--substituting-positive-integers
   description: Evaluate algebraic expressions at specified positive integer values.
----
+---<style>
+.nj-safe-fraction{display:inline-flex;vertical-align:middle;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;line-height:1.1;font-family:"Cambria Math","STIX Two Math",math,serif;margin:0 .12em}
+.nj-safe-fraction>span:first-child{border-bottom:1px solid currentColor;padding:0 .16em .08em}
+.nj-safe-fraction>span:last-child{padding:.08em .16em 0}
+</style>
+
 <style>
 math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;vertical-align:middle;line-height:1.25}
 .ctm-box{background:#eef3f4;border:1px solid #c6dce0;border-radius:12px;padding:16px;margin:14px 0}.ctm-controls{display:flex;gap:9px;align-items:end;flex-wrap:wrap;margin:10px 0}.ctm-field{display:grid;gap:5px;flex:1;min-width:150px;color:#415b70;font-weight:650;font-size:.85rem}.ctm-field select,.ctm-field input{width:100%;background:#fff;border:1px solid #a7c2cf;border-radius:8px;padding:10px;color:#173451;font:inherit;font-size:1rem;box-sizing:border-box}.ctm-field input{font-size:1.15rem}.ctm-btn{border:1px solid #1c6b86;background:#1c6b86;color:#fff;border-radius:8px;padding:10px 14px;font:inherit;font-weight:650;cursor:pointer}.ctm-btn.secondary{background:#fff;color:#1c6b86}.ctm-btn:disabled,.ctm-keyline button:disabled{opacity:.48;cursor:not-allowed}.ctm-btn:focus-visible,.ctm-keyline button:focus-visible{outline:3px solid #d99930;outline-offset:2px}
@@ -299,13 +304,13 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 .ctm-model-grid{grid-template-columns:repeat(auto-fit,minmax(min(195px,100%),1fr))}.ctm-term-chip{border:1px solid var(--tile-border);border-radius:7px;background:var(--tile-bg);color:var(--tile-ink);min-height:42px;padding:6px 9px;font-size:1.12rem;display:inline-flex;align-items:center;justify-content:center}.ctm-term-chip.negative{border-style:dashed}.ctm-chipline{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.ctm-structure{display:inline-block;background:#f5f8fa;border:1px solid #d7e3e8;color:#34556a;border-radius:6px;padding:5px 9px;margin:5px 0}.ctm-term-chip,.ctm-structure{white-space:nowrap}.ctm-term-chip.v0{--tile-border:#3384b3;--tile-bg:#e3f2ff;--tile-ink:#1d5c85}.ctm-term-chip.v1{--tile-border:#269283;--tile-bg:#e1f5ed;--tile-ink:#145a50}.ctm-term-chip.v2{--tile-border:#986cc6;--tile-bg:#f2eaff;--tile-ink:#62348f}.ctm-term-chip.v3{--tile-border:#b56b45;--tile-bg:#fff0e4;--tile-ink:#7b4528}.ctm-term-chip.v4{--tile-border:#52717e;--tile-bg:#eaf2f6;--tile-ink:#324d60}.ctm-term-chip.constant{--tile-border:#c49437;--tile-bg:#fff3d6;--tile-ink:#805719}.ctm-neutral-card{border-top-color:#92aebb}.ctm-neutral-card .ctm-term-chip{--tile-bg:#f1f6f9;--tile-border:#9bb8c7;--tile-ink:#244259}.ctm-combined{overflow-wrap:anywhere}.ctm-model-heading math{font-size:1.11em}
 </style>
 <div class="knowledge-text">
-<h3>Match the entire variable part</h3><p>The coefficient is the signed number multiplying the variable part. For <math class=nj-algebra-math data-nj-expression=-4x%5E2y><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math> the coefficient is −4 and the variable part is <math class=nj-algebra-math data-nj-expression=x%5E2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math>. When collecting terms, the numerical coefficients may be different: every letter and its power must be identical.</p>
-<div class="ctm-model-grid"><div class="ctm-model-card v0"><div class="ctm-model-heading">Variable part <math class=nj-algebra-math data-nj-expression=x%5E2><msup><mi>x</mi><mn>2</mn></msup></math></div><div class="ctm-chipline"><span class="ctm-term-chip v0"><math class=nj-algebra-math data-nj-expression=3x%5E2><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></span><span class="ctm-term-chip v0 negative"><math class=nj-algebra-math data-nj-expression=-2x%5E2><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></span></div><div class="ctm-combined"><math class=nj-algebra-math data-nj-expression=x%5E2><msup><mi>x</mi><mn>2</mn></msup></math></div></div><div class="ctm-model-card v1"><div class="ctm-model-heading">Variable part <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math></div><div class="ctm-chipline"><span class="ctm-term-chip v1"><math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math></span><span class="ctm-term-chip v1"><math class=nj-algebra-math data-nj-expression=4x><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></math></span></div><div class="ctm-combined"><math class=nj-algebra-math data-nj-expression=9x><mrow><mn>9</mn><mo>⁢</mo><mi>x</mi></mrow></math></div></div></div><div class="ctm-equation"><math class=nj-algebra-math data-nj-expression=3x%5E2-2x%5E2%2B5x%2B4x%3Dx%5E2%2B9x><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>=</mo><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mrow><mn>9</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></mrow></math></div><p>Unlike powers cannot be collected. In particular, <math class=nj-algebra-math data-nj-expression=x%5E2%2Bx><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>+</mo><mi>x</mi></mrow></math> is already simplified. The powers in a sum are not added together.</p>
-<h3>Letter order is not important, but each power is</h3><p>Multiplication is commutative, so <math class=nj-algebra-math data-nj-expression=ab%3Dba><mrow><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>=</mo><mrow><mi>b</mi><mo>⁢</mo><mi>a</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=x%5E2y%3Dyx%5E2><mrow><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow><mo>=</mo><mrow><mi>y</mi><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow></math>. Write factors in a consistent order when grouping terms. Compare the power of each letter separately.</p>
-<table class="ctm-table"><thead><tr><th scope="col">Pair of terms</th><th scope="col">Complete variable parts</th><th scope="col">Like or unlike?</th></tr></thead><tbody><tr><td><math class=nj-algebra-math data-nj-expression=4ab><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-3ba><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>a</mi></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math></td><td>Like</td></tr><tr><td><math class=nj-algebra-math data-nj-expression=2x%5E2y><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>y</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=5yx%5E2><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>y</mi></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=x%5E2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=x%5E2y><mrow><msup><mi>x</mi><mn>2</mn></msup><mo>⁢</mo><mi>y</mi></mrow></math></td><td>Like</td></tr><tr><td><math class=nj-algebra-math data-nj-expression=4a%5E2b><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=-2ab%5E2><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=ab%5E2><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></td><td>Unlike: different powers</td></tr><tr><td><math class=nj-algebra-math data-nj-expression=3abc><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=3ab><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=abc><mrow><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><mi>c</mi></mrow></math>, <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math></td><td>Unlike: different letters</td></tr></tbody></table>
-<h3>Collect signed coefficients within each group</h3><p>Simplify <math class=nj-algebra-math data-nj-expression=3a%5E2b-4ab%5E2%2B5ba%5E2%2B2b%5E2a-7%2B3><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></mrow><mo>+</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>3</mn></mrow></math>.</p><div class="ctm-model-grid"><div class="ctm-model-card v0"><div class="ctm-model-heading"><math class=nj-algebra-math data-nj-expression=a%5E2b><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>⁢</mo><mi>b</mi></mrow></math> group</div><div class="ctm-chipline"><span class="ctm-term-chip v0"><math class=nj-algebra-math data-nj-expression=3a%5E2b><mrow><mrow><mn>3</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math></span><span class="ctm-term-chip v0"><math class=nj-algebra-math data-nj-expression=5ba%5E2><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>b</mi></mrow><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow></math></span></div><div class="ctm-group-expression"><math class=nj-algebra-math data-nj-expression=3%2B5%3D8><mrow><mrow><mn>3</mn><mo>+</mo><mn>5</mn></mrow><mo>=</mo><mn>8</mn></mrow></math></div><div class="ctm-combined"><math class=nj-algebra-math data-nj-expression=8a%5E2b><mrow><mrow><mn>8</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow></math></div></div><div class="ctm-model-card v1"><div class="ctm-model-heading"><math class=nj-algebra-math data-nj-expression=ab%5E2><mrow><mi>a</mi><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math> group</div><div class="ctm-chipline"><span class="ctm-term-chip v1 negative"><math class=nj-algebra-math data-nj-expression=-4ab%5E2><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></span><span class="ctm-term-chip v1"><math class=nj-algebra-math data-nj-expression=2b%5E2a><mrow><mrow><mn>2</mn><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>a</mi></mrow></math></span></div><div class="ctm-group-expression"><math class=nj-algebra-math data-nj-expression=-4%2B2%3D-2><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math></div><div class="ctm-combined"><math class=nj-algebra-math data-nj-expression=-2ab%5E2><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></math></div></div><div class="ctm-model-card constant"><div class="ctm-model-heading">Constants</div><div class="ctm-chipline"><span class="ctm-term-chip constant negative"><math class=nj-algebra-math data-nj-expression=-7><mrow><mo>−</mo><mn>7</mn></mrow></math></span><span class="ctm-term-chip constant"><math class=nj-algebra-math data-nj-expression=3><mn>3</mn></math></span></div><div class="ctm-group-expression"><math class=nj-algebra-math data-nj-expression=-7%2B3%3D-4><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>3</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>4</mn></mrow></mrow></math></div><div class="ctm-combined"><math class=nj-algebra-math data-nj-expression=-4><mrow><mo>−</mo><mn>4</mn></mrow></math></div></div></div><div class="ctm-equation"><math class=nj-algebra-math data-nj-expression=8a%5E2b-2ab%5E2-4><mrow><mrow><mrow><mrow><mn>8</mn><mo>⁢</mo><msup><mi>a</mi><mn>2</mn></msup></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><msup><mi>b</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mn>4</mn></mrow></math></div><p>Keep any unmatched terms. If the coefficients in a matching group sum to zero, omit that group. If every group cancels, write <math class=nj-algebra-math data-nj-expression=0><mn>0</mn></math>.</p>
+<h3>Match the entire variable part</h3><p>The coefficient is the signed number multiplying the variable part. For −4𝑥²𝑦 the coefficient is −4 and the variable part is 𝑥²𝑦. When collecting terms, the numerical coefficients may be different: every letter and its power must be identical.</p>
+<div class="ctm-model-grid"><div class="ctm-model-card v0"><div class="ctm-model-heading">Variable part 𝑥²</div><div class="ctm-chipline"><span class="ctm-term-chip v0">3𝑥²</span><span class="ctm-term-chip v0 negative">−2𝑥²</span></div><div class="ctm-combined">𝑥²</div></div><div class="ctm-model-card v1"><div class="ctm-model-heading">Variable part 𝑥</div><div class="ctm-chipline"><span class="ctm-term-chip v1">5𝑥</span><span class="ctm-term-chip v1">4𝑥</span></div><div class="ctm-combined">9𝑥</div></div></div><div class="ctm-equation">3𝑥²−2𝑥²+5𝑥+4𝑥=𝑥²+9𝑥</div><p>Unlike powers cannot be collected. In particular, 𝑥²+𝑥 is already simplified. The powers in a sum are not added together.</p>
+<h3>Letter order is not important, but each power is</h3><p>Multiplication is commutative, so 𝑎𝑏=𝑏𝑎 and 𝑥²𝑦=𝑦𝑥². Write factors in a consistent order when grouping terms. Compare the power of each letter separately.</p>
+<table class="ctm-table"><thead><tr><th scope="col">Pair of terms</th><th scope="col">Complete variable parts</th><th scope="col">Like or unlike?</th></tr></thead><tbody><tr><td>4𝑎𝑏, −3𝑏𝑎</td><td>𝑎𝑏, 𝑎𝑏</td><td>Like</td></tr><tr><td>2𝑥²𝑦, 5𝑦𝑥²</td><td>𝑥²𝑦, 𝑥²𝑦</td><td>Like</td></tr><tr><td>4𝑎²𝑏, −2𝑎𝑏²</td><td>𝑎²𝑏, 𝑎𝑏²</td><td>Unlike: different powers</td></tr><tr><td>3𝑎𝑏𝑐, 3𝑎𝑏</td><td>𝑎𝑏𝑐, 𝑎𝑏</td><td>Unlike: different letters</td></tr></tbody></table>
+<h3>Collect signed coefficients within each group</h3><p>Simplify 3𝑎²𝑏−4𝑎𝑏²+5𝑏𝑎²+2𝑏²𝑎−7+3.</p><div class="ctm-model-grid"><div class="ctm-model-card v0"><div class="ctm-model-heading">𝑎²𝑏 group</div><div class="ctm-chipline"><span class="ctm-term-chip v0">3𝑎²𝑏</span><span class="ctm-term-chip v0">5𝑏𝑎²</span></div><div class="ctm-group-expression">3+5=8</div><div class="ctm-combined">8𝑎²𝑏</div></div><div class="ctm-model-card v1"><div class="ctm-model-heading">𝑎𝑏² group</div><div class="ctm-chipline"><span class="ctm-term-chip v1 negative">−4𝑎𝑏²</span><span class="ctm-term-chip v1">2𝑏²𝑎</span></div><div class="ctm-group-expression">−4+2=−2</div><div class="ctm-combined">−2𝑎𝑏²</div></div><div class="ctm-model-card constant"><div class="ctm-model-heading">Constants</div><div class="ctm-chipline"><span class="ctm-term-chip constant negative">−7</span><span class="ctm-term-chip constant">3</span></div><div class="ctm-group-expression">−7+3=−4</div><div class="ctm-combined">−4</div></div></div><div class="ctm-equation">8𝑎²𝑏−2𝑎𝑏²−4</div><p>Keep any unmatched terms. If the coefficients in a matching group sum to zero, omit that group. If every group cancels, write 0.</p>
 <div class="ctm-box"><h4>Interactive variable structure explorer</h4><p>Choose an expression. First identify each complete variable part, then group matching structures and collect their signed coefficients. Factor order within a term can change without changing its value.</p><div class="ctm-controls"><label class="ctm-field" for="ctm-preset">Example<select id="ctm-preset"><option value="0">Same letter, different powers</option><option value="1">Order of letters does not matter</option><option value="2">The power belongs to its own variable</option><option value="3">Implied and negative coefficients</option><option value="4">Three letters and equivalent letter order</option><option value="5">Constants and different variable powers</option><option value="6">No matching variable structures</option><option value="7">Cancellation to zero</option></select></label><button type="button" class="ctm-btn secondary" id="ctm-model-reset">Reset model</button></div>
-<div class="ctm-equation" id="ctm-expression"><math class=nj-algebra-math data-nj-expression=4x%5E2%2B3x%2B2x%5E2-x><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></mrow><mo>−</mo><mi>x</mi></mrow></math></div><p class="ctm-step-label" id="ctm-model-status" role="status"></p><div class="ctm-model-grid" id="ctm-model"></div><div class="ctm-result" id="ctm-result" hidden>Fully simplified<div class="ctm-equation" id="ctm-result-expression"></div></div><div class="ctm-controls"><button class="ctm-btn secondary" type="button" id="ctm-back" disabled>Previous step</button><button class="ctm-btn" type="button" id="ctm-forward">Group matching structures</button></div></div>
+<div class="ctm-equation" id="ctm-expression">4𝑥²+3𝑥+2𝑥²−𝑥</div><p class="ctm-step-label" id="ctm-model-status" role="status"></p><div class="ctm-model-grid" id="ctm-model"></div><div class="ctm-result" id="ctm-result" hidden>Fully simplified<div class="ctm-equation" id="ctm-result-expression"></div></div><div class="ctm-controls"><button class="ctm-btn secondary" type="button" id="ctm-back" disabled>Previous step</button><button class="ctm-btn" type="button" id="ctm-forward">Group matching structures</button></div></div>
 <h3>Practise collecting complete variable structures</h3><div class="ctm-box"><div class="ctm-controls"><label class="ctm-field" for="ctm-mode">Practice type<select id="ctm-mode"><option value="powers">Different powers of a letter</option><option value="multiple">Multiple variables</option><option value="exponents">Powers and multiple variables</option><option value="mixed">Signs, constants and cancellation</option><option value="all" selected>All questions</option></select></label><button class="ctm-btn secondary" type="button" id="ctm-reset" data-algebra-clear>Reset practice</button></div><p class="ctm-small" id="ctm-round" aria-live="polite">Question 1</p><div class="ctm-equation" id="ctm-question" aria-live="polite"></div>
 <form id="ctm-answer-form" novalidate><div data-nj-algebra-preview id="ctm-trainer-control"><label class="ctm-field" for="ctm-answer">Simplify fully<input type="text" id="ctm-answer" autocomplete="off" spellcheck="false" maxlength="150" placeholder="e.g. 5x^2y−3xy^2"></label><div class="ctm-keyline" id="ctm-keys"><span id="ctm-letters"></span><button type="button" data-insert="^" aria-label="Insert power">^</button><button type="button" data-insert="^2" aria-label="Square">□²</button><button type="button" data-insert="^3" aria-label="Cube">□³</button><button type="button" data-insert="+" aria-label="Insert plus">+</button><button type="button" data-insert="−" aria-label="Insert minus">−</button><button type="button" data-insert="(" aria-label="Insert open bracket">(</button><button type="button" data-insert=")" aria-label="Insert close bracket">)</button></div></div><p class="ctm-small">Type ^ for powers, for example x^2y. You may also type superscript digits. Terms and factors may appear in any order. Combine every matching variable group and omit zero terms.</p><div class="ctm-controls"><button class="ctm-btn" type="submit" id="ctm-check">Check answer</button><button class="ctm-btn secondary" type="button" id="ctm-reveal">Reveal answer</button><button class="ctm-btn" type="button" id="ctm-next" disabled>Next question</button></div></form><p class="ctm-feedback" id="ctm-feedback" role="status"></p><p class="ctm-small" id="ctm-score" aria-live="polite">First answers correct: 0 / 0</p><p class="ctm-small">Questions are shuffled without repeats within a round. Revealing an answer records an unsuccessful first attempt.</p></div>
 <noscript><p>JavaScript is required for the interactive model and practice. The static examples remain available.</p></noscript><div class="warning"><strong>Common mistakes:</strong> adding powers rather than coefficients; treating rearranged factors as different variable parts; combining terms with different powers or missing letters; dropping negative signs; failing to remove zero terms.</div>
@@ -316,7 +321,8 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 'use strict';
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
-function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+const deitalic=s=>String(s).replace(/[\u{1D434}-\u{1D467}ℎ]/gu,c=>c.normalize('NFKC'));
+function normalize(s){return deitalic(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
 function parse(raw){
  const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
  while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
@@ -352,12 +358,12 @@ function staticMath(raw){
 // and skill.js uses textContent for diagnostic feedback. Repair the latter
 // by decoding only our expression attribute and re-rendering the parsed AST.
 // Never insert the original HTML as executable markup.
-const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+const displayToken=/<math\s+class=(?:"nj-algebra-math"|'nj-algebra-math'|nj-algebra-math)\s+data-nj-expression=(?:"([A-Za-z0-9%._~+-]+)"|'([A-Za-z0-9%._~+-]+)'|([A-Za-z0-9%._~+-]+))\s*>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧|([0-9\u{1D434}-\u{1D467}ℎ+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*[\u{1D434}-\u{1D467}ℎ][0-9\u{1D434}-\u{1D467}ℎ+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*)/gu;
 function formatText(value){
  const s=String(value);let last=0,out='';
  for(const m of s.matchAll(displayToken)){
-  out+=escape(s.slice(last,m.index));let raw=m[2];
-  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
+  out+=escape(s.slice(last,m.index));let raw=m[4]??(m[5]===undefined?undefined:deitalic(m[5]));
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]??m[2]??m[3]);out+=math(raw);}
   catch{out+=escape(raw??m[0]);}
   last=m.index+m[0].length;
  }
@@ -366,9 +372,9 @@ function formatText(value){
 const api={parse,math,staticMath,formatText,normalize};
 if(typeof module==='object'&&module.exports)module.exports=api;
 if(typeof document==='undefined')return;
-if(window.NJAlgebraInput?.pageDisplayRevision)return;
+if((window.NJAlgebraInput?.pageDisplayRevision||0)>=2)return;
 const existing=window.NJAlgebraInput;
-api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+api.pageDisplayRevision=2;window.NJAlgebraInput=api;
 const installed=new WeakMap();
 function attach(input,spec,control){
  if(installed.has(input))return;
@@ -394,7 +400,7 @@ function scan(){
  }
  for(const node of document.querySelectorAll('[data-nj-algebra-preview]')){const input=node.querySelector('input[type=text]');if(input)attach(input,{answer_type:'algebra',variables:(node.dataset.variables||'xy').split('')},node);}
 }
-const skip='script,style,math,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
+const skip='script,style,math,.nj-safe-fraction,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
 function upgrade(root){
  if(!root||!document.createTreeWalker)return;
  function convert(t){

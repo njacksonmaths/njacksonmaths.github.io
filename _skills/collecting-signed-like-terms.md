@@ -4,99 +4,99 @@ title: Collecting Signed Like Terms
 skill_id: skill-algebra--algebraic-notation-and-expressions--collecting-like-terms--collecting-signed-like-terms
 objective: Simplify sums and differences of like terms with signed whole-number coefficients, including cancellation to zero.
 hero:
-  left: <math class=nj-algebra-math data-nj-expression=3x-5x><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>
-  right: <math class=nj-algebra-math data-nj-expression=-2x><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math>
+  left: 3𝑥−5𝑥
+  right: −2𝑥
   caption: Add the signed coefficients; keep the variable part unchanged.
 video_id: ''
 video_title: Collecting signed like terms
 video_plan:
 - Recap positive like terms and identify the signed coefficient of every term, including implied coefficients 1 and −1.
-- Represent <math class=nj-algebra-math data-nj-expression=5x-2x><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=2x-5x><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math> with positive and negative algebra tiles. Same-kind opposite-sign tiles form zero pairs.
-- 'Collect negative coefficients using directed number addition: <math class=nj-algebra-math data-nj-expression=-3a-4a%3D-7a><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.'
+- Represent 5𝑥−2𝑥 and 2𝑥−5𝑥 with positive and negative algebra tiles. Same-kind opposite-sign tiles form zero pairs.
+- 'Collect negative coefficients using directed number addition: −3𝑎−4𝑎=−7𝑎.'
 - When coefficients sum to zero, the term disappears. If every group cancels, the expression simplifies to 0.
 - Group different letters and constants separately. Keep the sign attached to each term.
 - 'Check common misconceptions: ignoring negative signs, treating subtraction as commutative, cancelling unlike terms, leaving zero terms and stopping before all groups are collected.'
 examples:
 - heading: Subtract like terms
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=8x-3x><mrow><mrow><mn>8</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>.
+  prompt: Simplify 8𝑥−3𝑥.
   steps:
   - The coefficients are 8 and −3.
-  - 'Add the signed coefficients: <math class=nj-algebra-math data-nj-expression=8-3%3D5><mrow><mrow><mn>8</mn><mo>−</mo><mn>3</mn></mrow><mo>=</mo><mn>5</mn></mrow></math>.'
-  - Keep the letter <math class=nj-algebra-math data-nj-expression=x><mi>x</mi></math>.
-  answer: <math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math>
+  - 'Add the signed coefficients: 8−3=5.'
+  - Keep the letter 𝑥.
+  answer: 5𝑥
   note: Three negative x tiles cancel three of the eight positive x tiles.
 - heading: The result can be negative
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=2a-7a><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>7</mn><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
+  prompt: Simplify 2𝑎−7𝑎.
   steps:
   - The coefficients are 2 and −7.
-  - The signed total is <math class=nj-algebra-math data-nj-expression=2-7%3D-5><mrow><mrow><mn>2</mn><mo>−</mo><mn>7</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>5</mn></mrow></mrow></math>.
-  - Keep the letter <math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math>.
-  answer: <math class=nj-algebra-math data-nj-expression=-5a><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math>
+  - The signed total is 2−7=−5.
+  - Keep the letter 𝑎.
+  answer: −5𝑎
   note: The greater magnitude is negative. Do not reverse the subtraction to avoid a negative answer.
 - heading: Negative and implied coefficients
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=-3p-p%2B2p><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>p</mi></mrow><mo>−</mo><mi>p</mi></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow></mrow></math>.
+  prompt: Simplify −3𝑝−𝑝+2𝑝.
   steps:
   - The coefficients are −3, −1 and 2.
-  - 'Add the coefficients: <math class=nj-algebra-math data-nj-expression=-3-1%2B2%3D-2><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>−</mo><mn>1</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math>.'
-  - Keep the letter <math class=nj-algebra-math data-nj-expression=p><mi>p</mi></math>.
-  answer: <math class=nj-algebra-math data-nj-expression=-2p><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>p</mi></mrow></math>
+  - 'Add the coefficients: −3−1+2=−2.'
+  - Keep the letter 𝑝.
+  answer: −2𝑝
   note: A negative letter on its own has coefficient −1.
 - heading: Collect each group; omit zero terms
-  prompt: Simplify <math class=nj-algebra-math data-nj-expression=4m-3n%2B2-4m%2Bn-5><mrow><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>n</mi></mrow></mrow><mo>+</mo><mn>2</mn></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>+</mo><mi>n</mi></mrow><mo>−</mo><mn>5</mn></mrow></math>.
+  prompt: Simplify 4𝑚−3𝑛+2−4𝑚+𝑛−5.
   steps:
-  - 'Collect m terms: <math class=nj-algebra-math data-nj-expression=4m-4m%3D0><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>=</mo><mn>0</mn></mrow></math>.'
-  - 'Collect n terms: <math class=nj-algebra-math data-nj-expression=-3n%2Bn%3D-2n><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>n</mi></mrow><mo>+</mo><mi>n</mi></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>n</mi></mrow></mrow></math>.'
-  - 'Collect constants: <math class=nj-algebra-math data-nj-expression=2-5%3D-3><mrow><mrow><mn>2</mn><mo>−</mo><mn>5</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=-2n-3><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>n</mi></mrow><mo>−</mo><mn>3</mn></mrow></math>
+  - 'Collect m terms: 4𝑚−4𝑚=0.'
+  - 'Collect n terms: −3𝑛+𝑛=−2𝑛.'
+  - 'Collect constants: 2−5=−3.'
+  answer: −2𝑛−3
   note: The m terms cancel completely. Do not write a zero m term in the final answer.
 diagnostic:
-- prompt: Simplify <math class=nj-algebra-math data-nj-expression=3x-8x><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>8</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>.
+- prompt: Simplify 3𝑥−8𝑥.
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math>
+  - text: 5𝑥
     correct: false
     feedback: The subtraction has been reversed. Three minus eight is negative.
-  - text: <math class=nj-algebra-math data-nj-expression=-5x><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math>
+  - text: −5𝑥
     correct: true
-    feedback: Correct. The signed coefficients give <math class=nj-algebra-math data-nj-expression=3-8%3D-5><mrow><mrow><mn>3</mn><mo>−</mo><mn>8</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>5</mn></mrow></mrow></math>.
-  - text: <math class=nj-algebra-math data-nj-expression=-11x><mrow><mrow><mo>−</mo><mn>11</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math>
+    feedback: Correct. The signed coefficients give 3−8=−5.
+  - text: −11𝑥
     correct: false
     feedback: Three is positive, and eight is negative. Add their signed values.
-  - text: <math class=nj-algebra-math data-nj-expression=-5x%5E2><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><msup><mi>x</mi><mn>2</mn></msup></mrow></math>
+  - text: −5𝑥²
     correct: false
     feedback: Collecting like terms does not change the variable or its index.
-- prompt: Simplify <math class=nj-algebra-math data-nj-expression=-4a-a%2B2a><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mi>a</mi></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
+- prompt: Simplify −4𝑎−𝑎+2𝑎.
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=-3a><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math>
+  - text: −3𝑎
     correct: true
-    feedback: Correct. The implied negative coefficient is −1; <math class=nj-algebra-math data-nj-expression=-4-1%2B2%3D-3><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>−</mo><mn>1</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math>.
-  - text: <math class=nj-algebra-math data-nj-expression=-2a><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math>
+    feedback: Correct. The implied negative coefficient is −1; −4−1+2=−3.
+  - text: −2𝑎
     correct: false
     feedback: The middle term has coefficient −1, not zero.
-  - text: <math class=nj-algebra-math data-nj-expression=-7a><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math>
+  - text: −7𝑎
     correct: false
     feedback: The final term is positive, so add 2 to the signed total.
-  - text: <math class=nj-algebra-math data-nj-expression=3a><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow></math>
+  - text: 3𝑎
     correct: false
     feedback: The final coefficient is negative, not positive.
-- prompt: Which expression is fully simplified and equivalent to <math class=nj-algebra-math data-nj-expression=3m-2n-3m%2B4n-5><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>n</mi></mrow></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>n</mi></mrow></mrow><mo>−</mo><mn>5</mn></mrow></math>?
+- prompt: Which expression is fully simplified and equivalent to 3𝑚−2𝑛−3𝑚+4𝑛−5?
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=2n-5><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>n</mi></mrow><mo>−</mo><mn>5</mn></mrow></math>
+  - text: 2𝑛−5
     correct: true
     feedback: Correct. The m terms cancel; the n coefficients total 2; the constant is −5.
-  - text: <math class=nj-algebra-math data-nj-expression=0m%2B2n-5><mrow><mrow><mrow><mn>0</mn><mo>⁢</mo><mi>m</mi></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>n</mi></mrow></mrow><mo>−</mo><mn>5</mn></mrow></math>
+  - text: 0𝑚+2𝑛−5
     correct: false
     feedback: This is equivalent, but omit the zero m term.
-  - text: <math class=nj-algebra-math data-nj-expression=2n%2B5><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>n</mi></mrow><mo>+</mo><mn>5</mn></mrow></math>
+  - text: 2𝑛+5
     correct: false
     feedback: The constant is negative; keep its sign.
-  - text: <math class=nj-algebra-math data-nj-expression=-2n-5><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>n</mi></mrow><mo>−</mo><mn>5</mn></mrow></math>
+  - text: −2𝑛−5
     correct: false
-    feedback: The n terms give <math class=nj-algebra-math data-nj-expression=-2%2B4%3D2><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mn>2</mn></mrow></math>, not −2.
+    feedback: The n terms give −2+4=2, not −2.
 practice:
 - heading: Collect signed coefficients of one letter
   items:
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=9x-4x><mrow><mrow><mn>9</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=9-4%3D5><mrow><mrow><mn>9</mn><mo>−</mo><mn>4</mn></mrow><mo>=</mo><mn>5</mn></mrow></math>, so <math class=nj-algebra-math data-nj-expression=9x-4x%3D5x><mrow><mrow><mrow><mn>9</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>=</mo><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math>.
+  - prompt: Simplify 9𝑥−4𝑥.
+    solution: 9−4=5, so 9𝑥−4𝑥=5𝑥.
     answer_type: algebra
     answer: 5x
     variables:
@@ -104,8 +104,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=3a-8a><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>8</mn><mo>⁢</mo><mi>a</mi></mrow></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=3-8%3D-5><mrow><mrow><mn>3</mn><mo>−</mo><mn>8</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>5</mn></mrow></mrow></math>, so the result is <math class=nj-algebra-math data-nj-expression=-5a><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math>.
+  - prompt: Simplify 3𝑎−8𝑎.
+    solution: 3−8=−5, so the result is −5𝑎.
     answer_type: algebra
     answer: -5a
     variables:
@@ -113,8 +113,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=-5b-2b><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=-5-2%3D-7><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>−</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>7</mn></mrow></mrow></math>. Keep the letter b, giving <math class=nj-algebra-math data-nj-expression=-7b><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>⁢</mo><mi>b</mi></mrow></math>.
+  - prompt: Simplify −5𝑏−2𝑏.
+    solution: −5−2=−7. Keep the letter b, giving −7𝑏.
     answer_type: algebra
     answer: -7b
     variables:
@@ -122,8 +122,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=-4p%2Bp-6p><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mi>p</mi></mrow><mo>−</mo><mrow><mn>6</mn><mo>⁢</mo><mi>p</mi></mrow></mrow></math>.
-    solution: '<math class=nj-algebra-math data-nj-expression=-4%2B1-6%3D-9><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>+</mo><mn>1</mn></mrow><mo>−</mo><mn>6</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>9</mn></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=-9p><mrow><mrow><mo>−</mo><mn>9</mn></mrow><mo>⁢</mo><mi>p</mi></mrow></math>.'
+  - prompt: Simplify −4𝑝+𝑝−6𝑝.
+    solution: '−4+1−6=−9. Answer: −9𝑝.'
     answer_type: algebra
     answer: -9p
     variables:
@@ -133,8 +133,8 @@ practice:
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
 - heading: Cancel terms and collect different letters
   items:
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=6m-6m><mrow><mrow><mn>6</mn><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>6</mn><mo>⁢</mo><mi>m</mi></mrow></mrow></math>.
-    solution: 'The coefficients add to zero: <math class=nj-algebra-math data-nj-expression=6-6%3D0><mrow><mrow><mn>6</mn><mo>−</mo><mn>6</mn></mrow><mo>=</mo><mn>0</mn></mrow></math>. All tiles cancel, so the answer is <math class=nj-algebra-math data-nj-expression=0><mn>0</mn></math>.'
+  - prompt: Simplify 6𝑚−6𝑚.
+    solution: 'The coefficients add to zero: 6−6=0. All tiles cancel, so the answer is 0.'
     answer_type: algebra
     answer: '0'
     variables:
@@ -142,8 +142,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=5x-3y-2x%2By><mrow><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>+</mo><mi>y</mi></mrow></math>.
-    solution: '<math class=nj-algebra-math data-nj-expression=5x-2x%3D3x><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>=</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=-3y%2By%3D-2y><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>y</mi></mrow><mo>+</mo><mi>y</mi></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>y</mi></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=3x-2y><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></mrow></math>.'
+  - prompt: Simplify 5𝑥−3𝑦−2𝑥+𝑦.
+    solution: '5𝑥−2𝑥=3𝑥 and −3𝑦+𝑦=−2𝑦. Answer: 3𝑥−2𝑦.'
     answer_type: algebra
     answer: 3x-2y
     variables:
@@ -152,8 +152,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=2a-4b-2a%2Bb><mrow><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mi>b</mi></mrow></math>.
-    solution: 'The a terms cancel; <math class=nj-algebra-math data-nj-expression=-4b%2Bb%3D-3b><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mi>b</mi></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=-3b><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>b</mi></mrow></math>.'
+  - prompt: Simplify 2𝑎−4𝑏−2𝑎+𝑏.
+    solution: 'The a terms cancel; −4𝑏+𝑏=−3𝑏. Answer: −3𝑏.'
     answer_type: algebra
     answer: -3b
     variables:
@@ -162,8 +162,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=3r-2s%2B4t-5r%2Bs><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>r</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>s</mi></mrow></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>t</mi></mrow></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>r</mi></mrow></mrow><mo>+</mo><mi>s</mi></mrow></math>.
-    solution: '<math class=nj-algebra-math data-nj-expression=3r-5r%3D-2r><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>r</mi></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>r</mi></mrow></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>r</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=-2s%2Bs%3D-s><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>s</mi></mrow><mo>+</mo><mi>s</mi></mrow><mo>=</mo><mrow><mo>−</mo><mi>s</mi></mrow></mrow></math>. Keep <math class=nj-algebra-math data-nj-expression=4t><mrow><mn>4</mn><mo>⁢</mo><mi>t</mi></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=-2r-s%2B4t><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>r</mi></mrow><mo>−</mo><mi>s</mi></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>t</mi></mrow></mrow></math>.'
+  - prompt: Simplify 3𝑟−2𝑠+4𝑡−5𝑟+𝑠.
+    solution: '3𝑟−5𝑟=−2𝑟 and −2𝑠+𝑠=−𝑠. Keep 4𝑡. Answer: −2𝑟−𝑠+4𝑡.'
     answer_type: algebra
     answer: -2r-s+4t
     variables:
@@ -175,8 +175,8 @@ practice:
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
 - heading: Collect signed constants as well
   items:
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=2x-3%2B5x-4><mrow><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mn>3</mn></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>−</mo><mn>4</mn></mrow></math>.
-    solution: 'The x coefficients total 7; the constants total <math class=nj-algebra-math data-nj-expression=-3-4%3D-7><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>−</mo><mn>4</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>7</mn></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=7x-7><mrow><mrow><mn>7</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mn>7</mn></mrow></math>.'
+  - prompt: Simplify 2𝑥−3+5𝑥−4.
+    solution: 'The x coefficients total 7; the constants total −3−4=−7. Answer: 7𝑥−7.'
     answer_type: algebra
     answer: 7x-7
     variables:
@@ -184,8 +184,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=-3m%2B2-2m-6><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>m</mi></mrow><mo>+</mo><mn>2</mn></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>−</mo><mn>6</mn></mrow></math>.
-    solution: '<math class=nj-algebra-math data-nj-expression=-3m-2m%3D-5m><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>m</mi></mrow></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>m</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=2-6%3D-4><mrow><mrow><mn>2</mn><mo>−</mo><mn>6</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>4</mn></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=-5m-4><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mn>4</mn></mrow></math>.'
+  - prompt: Simplify −3𝑚+2−2𝑚−6.
+    solution: '−3𝑚−2𝑚=−5𝑚 and 2−6=−4. Answer: −5𝑚−4.'
     answer_type: algebra
     answer: -5m-4
     variables:
@@ -193,8 +193,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=a-2b-3-a%2B5b%2B3><mrow><mrow><mrow><mrow><mrow><mi>a</mi><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mn>3</mn></mrow><mo>−</mo><mi>a</mi></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>+</mo><mn>3</mn></mrow></math>.
-    solution: 'The a terms and constants cancel. <math class=nj-algebra-math data-nj-expression=-2b%2B5b%3D3b><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>=</mo><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=3b><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow></math>.'
+  - prompt: Simplify 𝑎−2𝑏−3−𝑎+5𝑏+3.
+    solution: 'The a terms and constants cancel. −2𝑏+5𝑏=3𝑏. Answer: 3𝑏.'
     answer_type: algebra
     answer: 3b
     variables:
@@ -203,8 +203,8 @@ practice:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  - prompt: Simplify <math class=nj-algebra-math data-nj-expression=-4p%2B3q-7%2B4p-3q%2B7><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>p</mi></mrow></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow><mo>+</mo><mn>7</mn></mrow></math>.
-    solution: 'All three groups cancel: <math class=nj-algebra-math data-nj-expression=-4p%2B4p%3D0><mrow><mrow><mrow><mrow><mo>−</mo><mn>4</mn></mrow><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mrow><mn>4</mn><mo>⁢</mo><mi>p</mi></mrow></mrow><mo>=</mo><mn>0</mn></mrow></math>, <math class=nj-algebra-math data-nj-expression=3q-3q%3D0><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow><mo>=</mo><mn>0</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=-7%2B7%3D0><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>7</mn></mrow><mo>=</mo><mn>0</mn></mrow></math>. Answer: <math class=nj-algebra-math data-nj-expression=0><mn>0</mn></math>.'
+  - prompt: Simplify −4𝑝+3𝑞−7+4𝑝−3𝑞+7.
+    solution: 'All three groups cancel: −4𝑝+4𝑝=0, 3𝑞−3𝑞=0 and −7+7=0. Answer: 0.'
     answer_type: algebra
     answer: '0'
     variables:
@@ -214,7 +214,7 @@ practice:
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
 challenge:
-  prompt: (a) Fully simplify <math class=nj-algebra-math data-nj-expression=3a-5b-7-8a%2B2b%2B4><mrow><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mn>7</mn></mrow><mo>−</mo><mrow><mn>8</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>+</mo><mn>4</mn></mrow></math>. (b) Find the single missing signed term in <math class=nj-algebra-math data-nj-expression=4m-2n><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>n</mi></mrow></mrow></math> plus the missing term equals <math class=nj-algebra-math data-nj-expression=4m-7n><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>m</mi></mrow><mo>−</mo><mrow><mn>7</mn><mo>⁢</mo><mi>n</mi></mrow></mrow></math>. (c) Simplify <math class=nj-algebra-math data-nj-expression=-3x%2B5-2y%2B3x%2B2y-5><mrow><mrow><mrow><mrow><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>5</mn></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>y</mi></mrow></mrow><mo>−</mo><mn>5</mn></mrow></math>.
+  prompt: (a) Fully simplify 3𝑎−5𝑏−7−8𝑎+2𝑏+4. (b) Find the single missing signed term in 4𝑚−2𝑛 plus the missing term equals 4𝑚−7𝑛. (c) Simplify −3𝑥+5−2𝑦+3𝑥+2𝑦−5.
     Explain why a letter can be absent from a simplified expression even when it appears in the original.
   answer_type: multi_part
   parts:
@@ -244,8 +244,8 @@ challenge:
     required_form: simplified
     signed_collected: true
     input_hint: Enter the fully simplified expression with signs. Use + or −. Omit zero terms; if everything cancels, enter 0.
-  solution: '(a) <math class=nj-algebra-math data-nj-expression=3a-8a%3D-5a><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>8</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></mrow></math>, <math class=nj-algebra-math data-nj-expression=-5b%2B2b%3D-3b><mrow><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>b</mi></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>b</mi></mrow></mrow></math> and <math class=nj-algebra-math data-nj-expression=-7%2B4%3D-3><mrow><mrow><mrow><mo>−</mo><mn>7</mn></mrow><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math>, giving <math class=nj-algebra-math data-nj-expression=-5a-3b-3><mrow><mrow><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mn>3</mn></mrow></math>.
-    (b) The m terms are already correct. The n coefficient must change from −2 to −7: <math class=nj-algebra-math data-nj-expression=-2-5%3D-7><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>−</mo><mn>5</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>7</mn></mrow></mrow></math>, so the missing term is <math class=nj-algebra-math data-nj-expression=-5n><mrow><mrow><mo>−</mo><mn>5</mn></mrow><mo>⁢</mo><mi>n</mi></mrow></math>. (c) All groups cancel, giving <math class=nj-algebra-math data-nj-expression=0><mn>0</mn></math>. When a variable’s signed coefficients sum to zero, it contributes nothing to the expression.'
+  solution: '(a) 3𝑎−8𝑎=−5𝑎, −5𝑏+2𝑏=−3𝑏 and −7+4=−3, giving −5𝑎−3𝑏−3.
+    (b) The m terms are already correct. The n coefficient must change from −2 to −7: −2−5=−7, so the missing term is −5𝑛. (c) All groups cancel, giving 0. When a variable’s signed coefficients sum to zero, it contributes nothing to the expression.'
 related:
 - kind: Prerequisite
   title: Collecting Positive Like Terms
@@ -267,7 +267,12 @@ related:
   title: Expanding and Simplifying Multiple Single Brackets
   skill_id: skill-algebra--algebraic-notation-and-expressions--expanding-single-and-triple-brackets--expanding-and-simplifying-multiple-single-brackets
   description: Collect like terms after expanding brackets.
----
+---<style>
+.nj-safe-fraction{display:inline-flex;vertical-align:middle;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;line-height:1.1;font-family:"Cambria Math","STIX Two Math",math,serif;margin:0 .12em}
+.nj-safe-fraction>span:first-child{border-bottom:1px solid currentColor;padding:0 .16em .08em}
+.nj-safe-fraction>span:last-child{padding:.08em .16em 0}
+</style>
+
 <style>
 math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Math",math;vertical-align:middle;line-height:1.25}
 .csl-box{background:#eef3f4;border:1px solid #c6dce0;border-radius:12px;padding:16px;margin:14px 0}.csl-controls{display:flex;gap:9px;align-items:end;flex-wrap:wrap;margin:10px 0}.csl-field{display:grid;gap:5px;flex:1;min-width:150px;color:#415b70;font-weight:650;font-size:.85rem}.csl-field select,.csl-field input{width:100%;background:#fff;border:1px solid #a7c2cf;border-radius:8px;padding:10px;color:#173451;font:inherit;font-size:1rem;box-sizing:border-box}.csl-field input{font-size:1.15rem}.csl-btn{border:1px solid #1c6b86;background:#1c6b86;color:#fff;border-radius:8px;padding:10px 14px;font:inherit;font-weight:650;cursor:pointer}.csl-btn.secondary{background:#fff;color:#1c6b86}.csl-btn:disabled,.csl-keyline button:disabled{opacity:.48;cursor:not-allowed}.csl-btn:focus-visible,.csl-keyline button:focus-visible{outline:3px solid #d99930;outline-offset:2px}
@@ -277,15 +282,15 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 .csl-tile.negative{background:#fff0f0;color:#8c3034;border-color:#ca767c;border-style:dashed}.csl-tile.positive{border-style:solid}.csl-pair-list{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.csl-pair{display:flex;align-items:center;gap:3px;background:#f2f2f2;border:1px dashed #85939e;border-radius:6px;padding:3px}.csl-pair .csl-tile{opacity:.67;text-decoration:line-through}.csl-pair-label{font-size:.72rem;font-weight:700;color:#53677a}.csl-no-tiles{color:#526877;font-size:.9rem;padding:7px 0}.csl-pair-summary{font-size:.86rem;color:#415b70;margin:8px 0}.csl-sign-legend{display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:.86rem;color:#415b70;margin:10px 0}.csl-sign-legend>span{display:flex;align-items:center;gap:5px}
 </style>
 <div class="knowledge-text">
-<h3>Collect the signed coefficients</h3><p>Every term has a sign. Keep it attached to its coefficient when you rearrange terms. For example, in <math class=nj-algebra-math data-nj-expression=5x-2x><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math> the coefficients are 5 and −2. A letter on its own has coefficient 1, and a negative letter on its own has coefficient −1.</p>
-<div class="csl-sign-legend"><span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span> Positive tile</span><span><span class="csl-tile v0 negative"><math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math></span> Negative tile</span></div>
-<div class="csl-model-grid"><div class="csl-model-card v0"><div class="csl-model-heading"><math class=nj-algebra-math data-nj-expression=5x><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></math></div><div class="csl-tiles"><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span></div></div><div class="csl-model-card v0"><div class="csl-model-heading"><math class=nj-algebra-math data-nj-expression=-2x><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></math></div><div class="csl-tiles"><span class="csl-tile v0 negative"><math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 negative"><math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math></span></div></div><div class="csl-model-card v0"><div class="csl-model-heading">Cancel two zero pairs</div><div class="csl-pair-list"><span class="csl-pair"><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 negative"><math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math></span><span class="csl-pair-label">= 0</span></span><span class="csl-pair"><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 negative"><math class=nj-algebra-math data-nj-expression=-x><mrow><mo>−</mo><mi>x</mi></mrow></math></span><span class="csl-pair-label">= 0</span></span></div><p class="csl-pair-summary">Remaining positive tiles</p><div class="csl-tiles"><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span><span class="csl-tile v0 positive"><math class=nj-algebra-math data-nj-expression=%2Bx><mrow><mo>+</mo><mi>x</mi></mrow></math></span></div></div></div>
-<div class="csl-equation"><math class=nj-algebra-math data-nj-expression=5x-2x%3D3x><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>=</mo><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math></div><p>A positive tile and a negative tile of the same kind cancel because <math class=nj-algebra-math data-nj-expression=x-x%3D0><mrow><mrow><mi>x</mi><mo>−</mo><mi>x</mi></mrow><mo>=</mo><mn>0</mn></mrow></math>. If more negative tiles remain, the coefficient is negative: <math class=nj-algebra-math data-nj-expression=2x-5x%3D-3x><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow></mrow><mo>=</mo><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>⁢</mo><mi>x</mi></mrow></mrow></math>. If all tiles cancel, the entire group contributes zero.</p>
-<h3>Group unlike terms separately</h3><p>Collect <math class=nj-algebra-math data-nj-expression=4a-3b%2B1-6a%2Bb-4><mrow><mrow><mrow><mrow><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>+</mo><mn>1</mn></mrow><mo>−</mo><mrow><mn>6</mn><mo>⁢</mo><mi>a</mi></mrow></mrow><mo>+</mo><mi>b</mi></mrow><mo>−</mo><mn>4</mn></mrow></math> by adding the signed coefficients within each group.</p>
-<table class="csl-table"><thead><tr><th scope="col">Group</th><th scope="col">Signed coefficients</th><th scope="col">Combined term</th></tr></thead><tbody><tr><td><math class=nj-algebra-math data-nj-expression=a><mi>a</mi></math></td><td><math class=nj-algebra-math data-nj-expression=4-6%3D-2><mrow><mrow><mn>4</mn><mo>−</mo><mn>6</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=-2a><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>a</mi></mrow></math></td></tr><tr><td><math class=nj-algebra-math data-nj-expression=b><mi>b</mi></math></td><td><math class=nj-algebra-math data-nj-expression=-3%2B1%3D-2><mrow><mrow><mrow><mo>−</mo><mn>3</mn></mrow><mo>+</mo><mn>1</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>2</mn></mrow></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=-2b><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>b</mi></mrow></math></td></tr><tr><td>Constants</td><td><math class=nj-algebra-math data-nj-expression=1-4%3D-3><mrow><mrow><mn>1</mn><mo>−</mo><mn>4</mn></mrow><mo>=</mo><mrow><mo>−</mo><mn>3</mn></mrow></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=-3><mrow><mo>−</mo><mn>3</mn></mrow></math></td></tr></tbody></table><div class="csl-equation"><math class=nj-algebra-math data-nj-expression=-2a-2b-3><mrow><mrow><mrow><mrow><mo>−</mo><mn>2</mn></mrow><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>b</mi></mrow></mrow><mo>−</mo><mn>3</mn></mrow></math></div>
-<p>Do not cancel different letters, even when their coefficients are opposites. For example, <math class=nj-algebra-math data-nj-expression=4a-4b><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>−</mo><mrow><mn>4</mn><mo>⁢</mo><mi>b</mi></mrow></mrow></math> is already simplified. Omit groups with total coefficient zero: <math class=nj-algebra-math data-nj-expression=3p-3p%2B2q%3D2q><mrow><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>p</mi></mrow><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>p</mi></mrow></mrow><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>q</mi></mrow></mrow><mo>=</mo><mrow><mn>2</mn><mo>⁢</mo><mi>q</mi></mrow></mrow></math>. If every group cancels, write <math class=nj-algebra-math data-nj-expression=0><mn>0</mn></math>.</p>
+<h3>Collect the signed coefficients</h3><p>Every term has a sign. Keep it attached to its coefficient when you rearrange terms. For example, in 5𝑥−2𝑥 the coefficients are 5 and −2. A letter on its own has coefficient 1, and a negative letter on its own has coefficient −1.</p>
+<div class="csl-sign-legend"><span><span class="csl-tile v0 positive">+𝑥</span> Positive tile</span><span><span class="csl-tile v0 negative">−𝑥</span> Negative tile</span></div>
+<div class="csl-model-grid"><div class="csl-model-card v0"><div class="csl-model-heading">5𝑥</div><div class="csl-tiles"><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 positive">+𝑥</span></div></div><div class="csl-model-card v0"><div class="csl-model-heading">−2𝑥</div><div class="csl-tiles"><span class="csl-tile v0 negative">−𝑥</span><span class="csl-tile v0 negative">−𝑥</span></div></div><div class="csl-model-card v0"><div class="csl-model-heading">Cancel two zero pairs</div><div class="csl-pair-list"><span class="csl-pair"><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 negative">−𝑥</span><span class="csl-pair-label">= 0</span></span><span class="csl-pair"><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 negative">−𝑥</span><span class="csl-pair-label">= 0</span></span></div><p class="csl-pair-summary">Remaining positive tiles</p><div class="csl-tiles"><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 positive">+𝑥</span><span class="csl-tile v0 positive">+𝑥</span></div></div></div>
+<div class="csl-equation">5𝑥−2𝑥=3𝑥</div><p>A positive tile and a negative tile of the same kind cancel because 𝑥−𝑥=0. If more negative tiles remain, the coefficient is negative: 2𝑥−5𝑥=−3𝑥. If all tiles cancel, the entire group contributes zero.</p>
+<h3>Group unlike terms separately</h3><p>Collect 4𝑎−3𝑏+1−6𝑎+𝑏−4 by adding the signed coefficients within each group.</p>
+<table class="csl-table"><thead><tr><th scope="col">Group</th><th scope="col">Signed coefficients</th><th scope="col">Combined term</th></tr></thead><tbody><tr><td>𝑎</td><td>4−6=−2</td><td>−2𝑎</td></tr><tr><td>𝑏</td><td>−3+1=−2</td><td>−2𝑏</td></tr><tr><td>Constants</td><td>1−4=−3</td><td>−3</td></tr></tbody></table><div class="csl-equation">−2𝑎−2𝑏−3</div>
+<p>Do not cancel different letters, even when their coefficients are opposites. For example, 4𝑎−4𝑏 is already simplified. Omit groups with total coefficient zero: 3𝑝−3𝑝+2𝑞=2𝑞. If every group cancels, write 0.</p>
 <div class="csl-box"><h4>Interactive signed collecting model</h4><p>Choose an example. Group matching terms, cancel zero pairs, then write the remaining terms.</p><div class="csl-controls"><label class="csl-field" for="csl-preset">Example<select id="csl-preset"><option value="0">Positive result: 5x − 2x</option><option value="1">Negative result: 2a − 5a</option><option value="2">Complete cancellation</option><option value="3">Negative terms together</option><option value="4">Implied coefficients of 1 and −1</option><option value="5">Different letters: cancel independently</option><option value="6">Constants and a disappearing term</option><option value="7">Everything cancels</option></select></label><button type="button" class="csl-btn secondary" id="csl-model-reset">Reset model</button></div>
-<div class="csl-equation" id="csl-expression"><math class=nj-algebra-math data-nj-expression=5x-2x><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>x</mi></mrow><mo>−</mo><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow></mrow></math></div><p class="csl-step-label" id="csl-model-status" role="status"></p><div class="csl-model-grid" id="csl-model"></div><div class="csl-result" id="csl-result" hidden>Fully simplified<div class="csl-equation" id="csl-result-expression"></div></div><div class="csl-controls"><button class="csl-btn secondary" type="button" id="csl-back" disabled>Previous step</button><button class="csl-btn" type="button" id="csl-forward">Group like terms</button></div></div>
+<div class="csl-equation" id="csl-expression">5𝑥−2𝑥</div><p class="csl-step-label" id="csl-model-status" role="status"></p><div class="csl-model-grid" id="csl-model"></div><div class="csl-result" id="csl-result" hidden>Fully simplified<div class="csl-equation" id="csl-result-expression"></div></div><div class="csl-controls"><button class="csl-btn secondary" type="button" id="csl-back" disabled>Previous step</button><button class="csl-btn" type="button" id="csl-forward">Group like terms</button></div></div>
 <h3>Practise collecting signed like terms</h3><div class="csl-box"><div class="csl-controls"><label class="csl-field" for="csl-mode">Practice type<select id="csl-mode"><option value="single">One variable</option><option value="cancellation">Zero pairs and cancellation</option><option value="mixed">Different variables</option><option value="constants">Variables and constants</option><option value="all" selected>All questions</option></select></label><button class="csl-btn secondary" type="button" id="csl-reset" data-algebra-clear>Reset practice</button></div><p class="csl-small" id="csl-round" aria-live="polite">Question 1</p><div class="csl-equation" id="csl-question" aria-live="polite"></div>
 <form id="csl-answer-form" novalidate><div data-nj-algebra-preview id="csl-trainer-control"><label class="csl-field" for="csl-answer">Simplify fully<input type="text" id="csl-answer" autocomplete="off" spellcheck="false" maxlength="150" placeholder="e.g. −5x+3y"></label><div class="csl-keyline" id="csl-keys"><span id="csl-letters"></span><button type="button" data-insert="+" aria-label="Insert plus">+</button><button type="button" data-insert="−" aria-label="Insert minus">−</button><button type="button" data-insert="(" aria-label="Insert open bracket">(</button><button type="button" data-insert=")" aria-label="Insert close bracket">)</button></div></div><p class="csl-small">Type the simplified expression. Terms can appear in any order. Keep signs; omit zero terms and enter 0 if everything cancels.</p><div class="csl-controls"><button class="csl-btn" type="submit" id="csl-check">Check answer</button><button class="csl-btn secondary" type="button" id="csl-reveal">Reveal answer</button><button class="csl-btn" type="button" id="csl-next" disabled>Next question</button></div></form><p class="csl-feedback" id="csl-feedback" role="status"></p><p class="csl-small" id="csl-score" aria-live="polite">First answers correct: 0 / 0</p><p class="csl-small">Questions are shuffled without repeats within a round. Revealing an answer records an unsuccessful first attempt.</p></div>
 <noscript><p>JavaScript is required for the interactive model and practice. The static examples remain available.</p></noscript><div class="warning"><strong>Common mistakes:</strong> ignoring the sign of a term; subtracting the smaller coefficient from the larger regardless of order; cancelling unlike letters; leaving a zero term in the final expression; overlooking signed constants.</div>
@@ -296,7 +301,8 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 'use strict';
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
-function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+const deitalic=s=>String(s).replace(/[\u{1D434}-\u{1D467}ℎ]/gu,c=>c.normalize('NFKC'));
+function normalize(s){return deitalic(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
 function parse(raw){
  const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
  while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
@@ -332,12 +338,12 @@ function staticMath(raw){
 // and skill.js uses textContent for diagnostic feedback. Repair the latter
 // by decoding only our expression attribute and re-rendering the parsed AST.
 // Never insert the original HTML as executable markup.
-const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+const displayToken=/<math\s+class=(?:"nj-algebra-math"|'nj-algebra-math'|nj-algebra-math)\s+data-nj-expression=(?:"([A-Za-z0-9%._~+-]+)"|'([A-Za-z0-9%._~+-]+)'|([A-Za-z0-9%._~+-]+))\s*>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧|([0-9\u{1D434}-\u{1D467}ℎ+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*[\u{1D434}-\u{1D467}ℎ][0-9\u{1D434}-\u{1D467}ℎ+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*)/gu;
 function formatText(value){
  const s=String(value);let last=0,out='';
  for(const m of s.matchAll(displayToken)){
-  out+=escape(s.slice(last,m.index));let raw=m[2];
-  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
+  out+=escape(s.slice(last,m.index));let raw=m[4]??(m[5]===undefined?undefined:deitalic(m[5]));
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]??m[2]??m[3]);out+=math(raw);}
   catch{out+=escape(raw??m[0]);}
   last=m.index+m[0].length;
  }
@@ -346,9 +352,9 @@ function formatText(value){
 const api={parse,math,staticMath,formatText,normalize};
 if(typeof module==='object'&&module.exports)module.exports=api;
 if(typeof document==='undefined')return;
-if(window.NJAlgebraInput?.pageDisplayRevision)return;
+if((window.NJAlgebraInput?.pageDisplayRevision||0)>=2)return;
 const existing=window.NJAlgebraInput;
-api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+api.pageDisplayRevision=2;window.NJAlgebraInput=api;
 const installed=new WeakMap();
 function attach(input,spec,control){
  if(installed.has(input))return;
@@ -374,7 +380,7 @@ function scan(){
  }
  for(const node of document.querySelectorAll('[data-nj-algebra-preview]')){const input=node.querySelector('input[type=text]');if(input)attach(input,{answer_type:'algebra',variables:(node.dataset.variables||'xy').split('')},node);}
 }
-const skip='script,style,math,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
+const skip='script,style,math,.nj-safe-fraction,textarea,input,pre,code,select,option,noscript,svg,[contenteditable]';
 function upgrade(root){
  if(!root||!document.createTreeWalker)return;
  function convert(t){
