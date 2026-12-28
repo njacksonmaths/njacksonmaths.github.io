@@ -4,169 +4,169 @@ title: Substituting Positive Integers
 skill_id: skill-algebra--algebraic-notation-and-expressions--substitution--substituting-positive-integers
 objective: Substitute positive integer values into algebraic expressions and evaluate them using the correct order of operations.
 hero:
-  left: <math class=nj-algebra-math data-nj-expression=3x%2B5><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>5</mn></mrow></math>
-  right: <math class=nj-algebra-math data-nj-expression=17><mn>17</mn></math>
-  caption: When <math class=nj-algebra-math data-nj-expression=x%3D4><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>, replace x with 4 and evaluate.
+  left: 3𝑥+5
+  right: '17'
+  caption: When 𝑥=4, replace x with 4 and evaluate.
 video_id: ''
 video_title: Substituting positive integers
 video_plan:
 - Explain that substituting means replacing each letter with its given numerical value.
-- 'Model addition and subtraction, then show that a coefficient implies multiplication: when <math class=nj-algebra-math data-nj-expression=a%3D6><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow></math>, <math class=nj-algebra-math data-nj-expression=5a%3D5%2A6%3D30><mrow><mrow><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow><mo>=</mo><mrow><mn>5</mn><mo>×</mo><mn>6</mn></mrow></mrow><mo>=</mo><mn>30</mn></mrow></math>.'
+- 'Model addition and subtraction, then show that a coefficient implies multiplication: when 𝑎=6, 5𝑎=5×6=30.'
 - Perform multiplication and division before addition or subtraction. Write the complete substituted calculation before evaluating.
-- Substitute different values into expressions with two or more letters, including products such as <math class=nj-algebra-math data-nj-expression=2ab><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math>.
+- Substitute different values into expressions with two or more letters, including products such as 2𝑎𝑏.
 - Interpret a fraction bar as division. Explain that positive input values can still give negative answers.
 examples:
 - heading: Replace the letter
-  prompt: Evaluate <math class=nj-algebra-math data-nj-expression=x%2B7><mrow><mi>x</mi><mo>+</mo><mn>7</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=x%3D4><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>.
+  prompt: Evaluate 𝑥+7 when 𝑥=4.
   steps:
-  - 'Replace x with 4: <math class=nj-algebra-math data-nj-expression=4%2B7><mrow><mn>4</mn><mo>+</mo><mn>7</mn></mrow></math>.'
-  - 'Add: <math class=nj-algebra-math data-nj-expression=4%2B7%3D11><mrow><mrow><mn>4</mn><mo>+</mo><mn>7</mn></mrow><mo>=</mo><mn>11</mn></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=11><mn>11</mn></math>
+  - 'Replace x with 4: 4+7.'
+  - 'Add: 4+7=11.'
+  answer: '11'
   note: The value of the expression depends on the value assigned to x.
 - heading: A coefficient means multiply
-  prompt: Evaluate <math class=nj-algebra-math data-nj-expression=5a><mrow><mn>5</mn><mo>⁢</mo><mi>a</mi></mrow></math> when <math class=nj-algebra-math data-nj-expression=a%3D6><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow></math>.
+  prompt: Evaluate 5𝑎 when 𝑎=6.
   steps:
   - The expression means five multiplied by a.
-  - 'Substitute: <math class=nj-algebra-math data-nj-expression=5%2A6><mrow><mn>5</mn><mo>×</mo><mn>6</mn></mrow></math>.'
-  - 'Multiply: <math class=nj-algebra-math data-nj-expression=5%2A6%3D30><mrow><mrow><mn>5</mn><mo>×</mo><mn>6</mn></mrow><mo>=</mo><mn>30</mn></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=30><mn>30</mn></math>
+  - 'Substitute: 5×6.'
+  - 'Multiply: 5×6=30.'
+  answer: '30'
   note: Do not join the digits to make 56.
 - heading: Use the order of operations
-  prompt: Evaluate <math class=nj-algebra-math data-nj-expression=3m%2B4><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>m</mi></mrow><mo>+</mo><mn>4</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=m%3D5><mrow><mi>m</mi><mo>=</mo><mn>5</mn></mrow></math>.
+  prompt: Evaluate 3𝑚+4 when 𝑚=5.
   steps:
-  - 'Substitute: <math class=nj-algebra-math data-nj-expression=3%2A5%2B4><mrow><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow><mo>+</mo><mn>4</mn></mrow></math>.'
-  - 'Multiply first: <math class=nj-algebra-math data-nj-expression=15%2B4><mrow><mn>15</mn><mo>+</mo><mn>4</mn></mrow></math>.'
-  - 'Add: <math class=nj-algebra-math data-nj-expression=15%2B4%3D19><mrow><mrow><mn>15</mn><mo>+</mo><mn>4</mn></mrow><mo>=</mo><mn>19</mn></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=19><mn>19</mn></math>
+  - 'Substitute: 3×5+4.'
+  - 'Multiply first: 15+4.'
+  - 'Add: 15+4=19.'
+  answer: '19'
   note: Multiplication takes priority over addition.
 - heading: Substitute more than one letter
-  prompt: Evaluate <math class=nj-algebra-math data-nj-expression=2p%2B3q><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow></math> when <math class=nj-algebra-math data-nj-expression=p%3D4><mrow><mi>p</mi><mo>=</mo><mn>4</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=q%3D5><mrow><mi>q</mi><mo>=</mo><mn>5</mn></mrow></math>.
+  prompt: Evaluate 2𝑝+3𝑞 when 𝑝=4 and 𝑞=5.
   steps:
-  - 'Replace p with 4 and q with 5: <math class=nj-algebra-math data-nj-expression=2%2A4%2B3%2A5><mrow><mrow><mn>2</mn><mo>×</mo><mn>4</mn></mrow><mo>+</mo><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow></mrow></math>.'
-  - 'Multiply: <math class=nj-algebra-math data-nj-expression=8%2B15><mrow><mn>8</mn><mo>+</mo><mn>15</mn></mrow></math>.'
-  - 'Add: <math class=nj-algebra-math data-nj-expression=8%2B15%3D23><mrow><mrow><mn>8</mn><mo>+</mo><mn>15</mn></mrow><mo>=</mo><mn>23</mn></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=23><mn>23</mn></math>
-  note: A product such as <math class=nj-algebra-math data-nj-expression=pq><mrow><mi>p</mi><mo>⁢</mo><mi>q</mi></mrow></math> would instead mean <math class=nj-algebra-math data-nj-expression=4%2A5><mrow><mn>4</mn><mo>×</mo><mn>5</mn></mrow></math>.
+  - 'Replace p with 4 and q with 5: 2×4+3×5.'
+  - 'Multiply: 8+15.'
+  - 'Add: 8+15=23.'
+  answer: '23'
+  note: A product such as 𝑝𝑞 would instead mean 4×5.
 - heading: Substitution involving division
-  prompt: Evaluate <math class=nj-algebra-math data-nj-expression=t%2F4%2B7><mrow><mfrac><mi>t</mi><mn>4</mn></mfrac><mo>+</mo><mn>7</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=t%3D20><mrow><mi>t</mi><mo>=</mo><mn>20</mn></mrow></math>.
+  prompt: Evaluate 𝑡⁄4+7 when 𝑡=20.
   steps:
-  - 'Substitute: <math class=nj-algebra-math data-nj-expression=20%2F4%2B7><mrow><mfrac><mn>20</mn><mn>4</mn></mfrac><mo>+</mo><mn>7</mn></mrow></math>.'
-  - 'Divide first: <math class=nj-algebra-math data-nj-expression=5%2B7><mrow><mn>5</mn><mo>+</mo><mn>7</mn></mrow></math>.'
-  - 'Add: <math class=nj-algebra-math data-nj-expression=5%2B7%3D12><mrow><mrow><mn>5</mn><mo>+</mo><mn>7</mn></mrow><mo>=</mo><mn>12</mn></mrow></math>.'
-  answer: <math class=nj-algebra-math data-nj-expression=12><mn>12</mn></math>
+  - 'Substitute: 20⁄4+7.'
+  - 'Divide first: 5+7.'
+  - 'Add: 5+7=12.'
+  answer: '12'
   note: A fraction bar represents division.
 diagnostic:
-- prompt: Which calculation represents <math class=nj-algebra-math data-nj-expression=3x><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow></math> when <math class=nj-algebra-math data-nj-expression=x%3D5><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow></math>?
+- prompt: Which calculation represents 3𝑥 when 𝑥=5?
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=3%2B5><mrow><mn>3</mn><mo>+</mo><mn>5</mn></mrow></math>
+  - text: 3+5
     correct: false
     feedback: The coefficient indicates multiplication, not addition.
-  - text: <math class=nj-algebra-math data-nj-expression=3%2A5><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow></math>
+  - text: 3×5
     correct: true
     feedback: Correct. Replace x with 5 and show multiplication.
-  - text: <math class=nj-algebra-math data-nj-expression=35><mn>35</mn></math>
+  - text: '35'
     correct: false
     feedback: The digits are not joined; the coefficient multiplies the value.
-  - text: <math class=nj-algebra-math data-nj-expression=5%2A5><mrow><mn>5</mn><mo>×</mo><mn>5</mn></mrow></math>
+  - text: 5×5
     correct: false
     feedback: Keep the coefficient 3 unchanged.
-- prompt: Evaluate <math class=nj-algebra-math data-nj-expression=4a%2B3><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow><mo>+</mo><mn>3</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=a%3D2><mrow><mi>a</mi><mo>=</mo><mn>2</mn></mrow></math>.
+- prompt: Evaluate 4𝑎+3 when 𝑎=2.
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=14><mn>14</mn></math>
+  - text: '14'
     correct: false
     feedback: Substitute 2 for a. Multiply before adding.
-  - text: <math class=nj-algebra-math data-nj-expression=20><mn>20</mn></math>
+  - text: '20'
     correct: false
     feedback: Do not add 2 and 3 before multiplying by 4.
-  - text: <math class=nj-algebra-math data-nj-expression=11><mn>11</mn></math>
+  - text: '11'
     correct: true
-    feedback: 'Correct: <math class=nj-algebra-math data-nj-expression=4%2A2%2B3%3D11><mrow><mrow><mrow><mn>4</mn><mo>×</mo><mn>2</mn></mrow><mo>+</mo><mn>3</mn></mrow><mo>=</mo><mn>11</mn></mrow></math>.'
-  - text: <math class=nj-algebra-math data-nj-expression=9><mn>9</mn></math>
+    feedback: 'Correct: 4×2+3=11.'
+  - text: '9'
     correct: false
     feedback: 4a means four multiplied by a, not four added to a.
-- prompt: Evaluate <math class=nj-algebra-math data-nj-expression=2p%2B3q><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow></math> when <math class=nj-algebra-math data-nj-expression=p%3D3><mrow><mi>p</mi><mo>=</mo><mn>3</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=q%3D4><mrow><mi>q</mi><mo>=</mo><mn>4</mn></mrow></math>.
+- prompt: Evaluate 2𝑝+3𝑞 when 𝑝=3 and 𝑞=4.
   options:
-  - text: <math class=nj-algebra-math data-nj-expression=18><mn>18</mn></math>
+  - text: '18'
     correct: true
-    feedback: 'Correct: <math class=nj-algebra-math data-nj-expression=2%2A3%2B3%2A4%3D18><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mo>+</mo><mrow><mn>3</mn><mo>×</mo><mn>4</mn></mrow></mrow><mo>=</mo><mn>18</mn></mrow></math>.'
-  - text: <math class=nj-algebra-math data-nj-expression=17><mn>17</mn></math>
+    feedback: 'Correct: 2×3+3×4=18.'
+  - text: '17'
     correct: false
     feedback: Check that p is 3 and q is 4, not the other way round.
-  - text: <math class=nj-algebra-math data-nj-expression=24><mn>24</mn></math>
+  - text: '24'
     correct: false
     feedback: The two products are 6 and 12; add them.
-  - text: <math class=nj-algebra-math data-nj-expression=12><mn>12</mn></math>
+  - text: '12'
     correct: false
     feedback: Remember to calculate both terms and add their values.
 practice:
 - heading: Substitute into a single operation
   items:
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=x%2B8><mrow><mi>x</mi><mo>+</mo><mn>8</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=x%3D5><mrow><mi>x</mi><mo>=</mo><mn>5</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=5%2B8%3D13><mrow><mrow><mn>5</mn><mo>+</mo><mn>8</mn></mrow><mo>=</mo><mn>13</mn></mrow></math>.
+  - prompt: Evaluate 𝑥+8 when 𝑥=5.
+    solution: 5+8=13.
     answer_type: integer
     answer: '13'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=9-a><mrow><mn>9</mn><mo>−</mo><mi>a</mi></mrow></math> when <math class=nj-algebra-math data-nj-expression=a%3D4><mrow><mi>a</mi><mo>=</mo><mn>4</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=9-4%3D5><mrow><mrow><mn>9</mn><mo>−</mo><mn>4</mn></mrow><mo>=</mo><mn>5</mn></mrow></math>.
+  - prompt: Evaluate 9−𝑎 when 𝑎=4.
+    solution: 9−4=5.
     answer_type: integer
     answer: '5'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=6m><mrow><mn>6</mn><mo>⁢</mo><mi>m</mi></mrow></math> when <math class=nj-algebra-math data-nj-expression=m%3D7><mrow><mi>m</mi><mo>=</mo><mn>7</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=6%2A7%3D42><mrow><mrow><mn>6</mn><mo>×</mo><mn>7</mn></mrow><mo>=</mo><mn>42</mn></mrow></math>.
+  - prompt: Evaluate 6𝑚 when 𝑚=7.
+    solution: 6×7=42.
     answer_type: integer
     answer: '42'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=p%2F3><mfrac><mi>p</mi><mn>3</mn></mfrac></math> when <math class=nj-algebra-math data-nj-expression=p%3D24><mrow><mi>p</mi><mo>=</mo><mn>24</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=24%2F3%3D8><mrow><mfrac><mn>24</mn><mn>3</mn></mfrac><mo>=</mo><mn>8</mn></mrow></math>.
+  - prompt: Evaluate 𝑝⁄3 when 𝑝=24.
+    solution: 24⁄3=8.
     answer_type: integer
     answer: '8'
     input_hint: Enter the evaluated whole-number value.
 - heading: Use the correct order of operations
   items:
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=4q%2B2><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>q</mi></mrow><mo>+</mo><mn>2</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=q%3D6><mrow><mi>q</mi><mo>=</mo><mn>6</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=4%2A6%2B2%3D24%2B2%3D26><mrow><mrow><mrow><mrow><mn>4</mn><mo>×</mo><mn>6</mn></mrow><mo>+</mo><mn>2</mn></mrow><mo>=</mo><mrow><mn>24</mn><mo>+</mo><mn>2</mn></mrow></mrow><mo>=</mo><mn>26</mn></mrow></math>.
+  - prompt: Evaluate 4𝑞+2 when 𝑞=6.
+    solution: 4×6+2=24+2=26.
     answer_type: integer
     answer: '26'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=20-3r><mrow><mn>20</mn><mo>−</mo><mrow><mn>3</mn><mo>⁢</mo><mi>r</mi></mrow></mrow></math> when <math class=nj-algebra-math data-nj-expression=r%3D5><mrow><mi>r</mi><mo>=</mo><mn>5</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=20-3%2A5%3D20-15%3D5><mrow><mrow><mrow><mn>20</mn><mo>−</mo><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow></mrow><mo>=</mo><mrow><mn>20</mn><mo>−</mo><mn>15</mn></mrow></mrow><mo>=</mo><mn>5</mn></mrow></math>.
+  - prompt: Evaluate 20−3𝑟 when 𝑟=5.
+    solution: 20−3×5=20−15=5.
     answer_type: integer
     answer: '5'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=3b-10><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>b</mi></mrow><mo>−</mo><mn>10</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=b%3D2><mrow><mi>b</mi><mo>=</mo><mn>2</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=3%2A2-10%3D6-10%3D-4><mrow><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mn>2</mn></mrow><mo>−</mo><mn>10</mn></mrow><mo>=</mo><mrow><mn>6</mn><mo>−</mo><mn>10</mn></mrow></mrow><mo>=</mo><mrow><mo>−</mo><mn>4</mn></mrow></mrow></math>.
+  - prompt: Evaluate 3𝑏−10 when 𝑏=2.
+    solution: 3×2−10=6−10=−4.
     answer_type: integer
     answer: '-4'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=2x%2B5y><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mrow><mn>5</mn><mo>⁢</mo><mi>y</mi></mrow></mrow></math> when <math class=nj-algebra-math data-nj-expression=x%3D3><mrow><mi>x</mi><mo>=</mo><mn>3</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=y%3D4><mrow><mi>y</mi><mo>=</mo><mn>4</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=2%2A3%2B5%2A4%3D6%2B20%3D26><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mo>+</mo><mrow><mn>5</mn><mo>×</mo><mn>4</mn></mrow></mrow><mo>=</mo><mrow><mn>6</mn><mo>+</mo><mn>20</mn></mrow></mrow><mo>=</mo><mn>26</mn></mrow></math>.
+  - prompt: Evaluate 2𝑥+5𝑦 when 𝑥=3 and 𝑦=4.
+    solution: 2×3+5×4=6+20=26.
     answer_type: integer
     answer: '26'
     input_hint: Enter the evaluated whole-number value.
 - heading: Substitute into multi-variable expressions
   items:
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=ab><mrow><mi>a</mi><mo>⁢</mo><mi>b</mi></mrow></math> when <math class=nj-algebra-math data-nj-expression=a%3D6><mrow><mi>a</mi><mo>=</mo><mn>6</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=b%3D4><mrow><mi>b</mi><mo>=</mo><mn>4</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=6%2A4%3D24><mrow><mrow><mn>6</mn><mo>×</mo><mn>4</mn></mrow><mo>=</mo><mn>24</mn></mrow></math>.
+  - prompt: Evaluate 𝑎𝑏 when 𝑎=6 and 𝑏=4.
+    solution: 6×4=24.
     answer_type: integer
     answer: '24'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=3mn-5><mrow><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>m</mi></mrow><mo>⁢</mo><mi>n</mi></mrow><mo>−</mo><mn>5</mn></mrow></math> when <math class=nj-algebra-math data-nj-expression=m%3D2><mrow><mi>m</mi><mo>=</mo><mn>2</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=n%3D4><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=3%2A2%2A4-5%3D24-5%3D19><mrow><mrow><mrow><mrow><mrow><mn>3</mn><mo>×</mo><mn>2</mn></mrow><mo>×</mo><mn>4</mn></mrow><mo>−</mo><mn>5</mn></mrow><mo>=</mo><mrow><mn>24</mn><mo>−</mo><mn>5</mn></mrow></mrow><mo>=</mo><mn>19</mn></mrow></math>.
+  - prompt: Evaluate 3𝑚𝑛−5 when 𝑚=2 and 𝑛=4.
+    solution: 3×2×4−5=24−5=19.
     answer_type: integer
     answer: '19'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=t%2F4%2B2s><mrow><mfrac><mi>t</mi><mn>4</mn></mfrac><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>s</mi></mrow></mrow></math> when <math class=nj-algebra-math data-nj-expression=t%3D20><mrow><mi>t</mi><mo>=</mo><mn>20</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=s%3D3><mrow><mi>s</mi><mo>=</mo><mn>3</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=20%2F4%2B2%2A3%3D5%2B6%3D11><mrow><mrow><mrow><mfrac><mn>20</mn><mn>4</mn></mfrac><mo>+</mo><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow></mrow><mo>=</mo><mrow><mn>5</mn><mo>+</mo><mn>6</mn></mrow></mrow><mo>=</mo><mn>11</mn></mrow></math>.
+  - prompt: Evaluate 𝑡⁄4+2𝑠 when 𝑡=20 and 𝑠=3.
+    solution: 20⁄4+2×3=5+6=11.
     answer_type: integer
     answer: '11'
     input_hint: Enter the evaluated whole-number value.
-  - prompt: Evaluate <math class=nj-algebra-math data-nj-expression=p%2Fq%2B2r><mrow><mfrac><mi>p</mi><mi>q</mi></mfrac><mo>+</mo><mrow><mn>2</mn><mo>⁢</mo><mi>r</mi></mrow></mrow></math> when <math class=nj-algebra-math data-nj-expression=p%3D24><mrow><mi>p</mi><mo>=</mo><mn>24</mn></mrow></math>, <math class=nj-algebra-math data-nj-expression=q%3D6><mrow><mi>q</mi><mo>=</mo><mn>6</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=r%3D5><mrow><mi>r</mi><mo>=</mo><mn>5</mn></mrow></math>.
-    solution: <math class=nj-algebra-math data-nj-expression=24%2F6%2B2%2A5%3D4%2B10%3D14><mrow><mrow><mrow><mfrac><mn>24</mn><mn>6</mn></mfrac><mo>+</mo><mrow><mn>2</mn><mo>×</mo><mn>5</mn></mrow></mrow><mo>=</mo><mrow><mn>4</mn><mo>+</mo><mn>10</mn></mrow></mrow><mo>=</mo><mn>14</mn></mrow></math>.
+  - prompt: Evaluate 𝑝⁄𝑞+2𝑟 when 𝑝=24, 𝑞=6 and 𝑟=5.
+    solution: 24⁄6+2×5=4+10=14.
     answer_type: integer
     answer: '14'
     input_hint: Enter the evaluated whole-number value.
 challenge:
-  prompt: Let <math class=nj-algebra-math data-nj-expression=p%3D3><mrow><mi>p</mi><mo>=</mo><mn>3</mn></mrow></math> and <math class=nj-algebra-math data-nj-expression=q%3D5><mrow><mi>q</mi><mo>=</mo><mn>5</mn></mrow></math>. (a) Write the numerical calculation for <math class=nj-algebra-math data-nj-expression=4p%2B3q><mrow><mrow><mn>4</mn><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mrow><mn>3</mn><mo>⁢</mo><mi>q</mi></mrow></mrow></math> without evaluating it. (b) Evaluate the calculation. (c) Evaluate <math class=nj-algebra-math data-nj-expression=2pq%2Bq><mrow><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow><mo>⁢</mo><mi>q</mi></mrow><mo>+</mo><mi>q</mi></mrow></math>. Explain why every occurrence of q must be replaced by the same number.
+  prompt: Let 𝑝=3 and 𝑞=5. (a) Write the numerical calculation for 4𝑝+3𝑞 without evaluating it. (b) Evaluate the calculation. (c) Evaluate 2𝑝𝑞+𝑞. Explain why every occurrence of q must be replaced by the same number.
   answer_type: multi_part
   parts:
   - label: a) Unevaluated calculation
@@ -183,7 +183,7 @@ challenge:
     answer_type: integer
     answer: '35'
     input_hint: Enter the evaluated whole-number value.
-  solution: (a) <math class=nj-algebra-math data-nj-expression=4%2A3%2B3%2A5><mrow><mrow><mn>4</mn><mo>×</mo><mn>3</mn></mrow><mo>+</mo><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow></mrow></math>. (b) <math class=nj-algebra-math data-nj-expression=4%2A3%2B3%2A5%3D12%2B15%3D27><mrow><mrow><mrow><mrow><mn>4</mn><mo>×</mo><mn>3</mn></mrow><mo>+</mo><mrow><mn>3</mn><mo>×</mo><mn>5</mn></mrow></mrow><mo>=</mo><mrow><mn>12</mn><mo>+</mo><mn>15</mn></mrow></mrow><mo>=</mo><mn>27</mn></mrow></math>. (c) <math class=nj-algebra-math data-nj-expression=2%2A3%2A5%2B5%3D30%2B5%3D35><mrow><mrow><mrow><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mo>×</mo><mn>5</mn></mrow><mo>+</mo><mn>5</mn></mrow><mo>=</mo><mrow><mn>30</mn><mo>+</mo><mn>5</mn></mrow></mrow><mo>=</mo><mn>35</mn></mrow></math>. Each occurrence of the same letter represents the same assigned value, so q must be replaced by 5 both times.
+  solution: (a) 4×3+3×5. (b) 4×3+3×5=12+15=27. (c) 2×3×5+5=30+5=35. Each occurrence of the same letter represents the same assigned value, so q must be replaced by 5 both times.
 related:
 - kind: Prerequisite
   title: Coefficients, Terms and Constants
@@ -221,13 +221,13 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 @media(max-width:560px){.spi-step-card{grid-template-columns:1fr}.spi-step-description{grid-column:1}.spi-step-math{text-align:center}}
 </style>
 <div class="knowledge-text">
-<h3>What does substitution mean?</h3><p>Substituting means replacing a letter with its given numerical value. When <math class=nj-algebra-math data-nj-expression=x%3D4><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>, find the value of <math class=nj-algebra-math data-nj-expression=3x%2B5><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>5</mn></mrow></math> by replacing x with 4 and then calculating.</p>
-<div class="spi-model-grid"><div class="spi-step-card"><div class="spi-step-title">Expression</div><div class="spi-step-math"><math class=nj-algebra-math data-nj-expression=3x%2B5><mrow><mrow><mn>3</mn><mo>⁢</mo><mi>x</mi></mrow><mo>+</mo><mn>5</mn></mrow></math></div><p class="spi-step-description">Given <math class=nj-algebra-math data-nj-expression=x%3D4><mrow><mi>x</mi><mo>=</mo><mn>4</mn></mrow></math>.</p></div><div class="spi-step-card"><div class="spi-step-title">Substitute</div><div class="spi-step-math"><math class=nj-algebra-math data-nj-expression=3%2A4%2B5><mrow><mrow><mn>3</mn><mo>×</mo><mn>4</mn></mrow><mo>+</mo><mn>5</mn></mrow></math></div><p class="spi-step-description">Write the multiplication sign.</p></div><div class="spi-step-card"><div class="spi-step-title">Multiply first</div><div class="spi-step-math"><math class=nj-algebra-math data-nj-expression=12%2B5><mrow><mn>12</mn><mo>+</mo><mn>5</mn></mrow></math></div><p class="spi-step-description">Multiplication comes before addition.</p></div><div class="spi-step-card current"><div class="spi-step-title">Evaluate</div><div class="spi-step-math"><math class=nj-algebra-math data-nj-expression=17><mn>17</mn></math></div><p class="spi-step-description">The numerical value.</p></div></div>
+<h3>What does substitution mean?</h3><p>Substituting means replacing a letter with its given numerical value. When 𝑥=4, find the value of 3𝑥+5 by replacing x with 4 and then calculating.</p>
+<div class="spi-model-grid"><div class="spi-step-card"><div class="spi-step-title">Expression</div><div class="spi-step-math">3𝑥+5</div><p class="spi-step-description">Given 𝑥=4.</p></div><div class="spi-step-card"><div class="spi-step-title">Substitute</div><div class="spi-step-math">3×4+5</div><p class="spi-step-description">Write the multiplication sign.</p></div><div class="spi-step-card"><div class="spi-step-title">Multiply first</div><div class="spi-step-math">12+5</div><p class="spi-step-description">Multiplication comes before addition.</p></div><div class="spi-step-card current"><div class="spi-step-title">Evaluate</div><div class="spi-step-math">17</div><p class="spi-step-description">The numerical value.</p></div></div>
 <h3>Read the algebraic notation carefully</h3><p>A coefficient next to a letter means multiplication. Adjacent letters are also multiplied. A fraction bar means division. For each repeated letter, substitute the same value every time it appears.</p>
-<table class="spi-table"><thead><tr><th scope="col">Expression</th><th scope="col">Given values</th><th scope="col">Substitution</th><th scope="col">Value</th></tr></thead><tbody><tr><td><math class=nj-algebra-math data-nj-expression=4a><mrow><mn>4</mn><mo>⁢</mo><mi>a</mi></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=a%3D3><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=4%2A3><mrow><mn>4</mn><mo>×</mo><mn>3</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=12><mn>12</mn></math></td></tr><tr><td><math class=nj-algebra-math data-nj-expression=2ab><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>a</mi></mrow><mo>⁢</mo><mi>b</mi></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=a%3D3><mrow><mi>a</mi><mo>=</mo><mn>3</mn></mrow></math>, <math class=nj-algebra-math data-nj-expression=b%3D4><mrow><mi>b</mi><mo>=</mo><mn>4</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=2%2A3%2A4><mrow><mrow><mn>2</mn><mo>×</mo><mn>3</mn></mrow><mo>×</mo><mn>4</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=24><mn>24</mn></math></td></tr><tr><td><math class=nj-algebra-math data-nj-expression=m%2F4><mfrac><mi>m</mi><mn>4</mn></mfrac></math></td><td><math class=nj-algebra-math data-nj-expression=m%3D20><mrow><mi>m</mi><mo>=</mo><mn>20</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=20%2F4><mfrac><mn>20</mn><mn>4</mn></mfrac></math></td><td><math class=nj-algebra-math data-nj-expression=5><mn>5</mn></math></td></tr><tr><td><math class=nj-algebra-math data-nj-expression=2p%2Bp><mrow><mrow><mn>2</mn><mo>⁢</mo><mi>p</mi></mrow><mo>+</mo><mi>p</mi></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=p%3D5><mrow><mi>p</mi><mo>=</mo><mn>5</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=2%2A5%2B5><mrow><mrow><mn>2</mn><mo>×</mo><mn>5</mn></mrow><mo>+</mo><mn>5</mn></mrow></math></td><td><math class=nj-algebra-math data-nj-expression=15><mn>15</mn></math></td></tr></tbody></table>
-<p>Even though the values being substituted are positive, the final answer may be zero or negative. For example, when <math class=nj-algebra-math data-nj-expression=n%3D3><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow></math>, <math class=nj-algebra-math data-nj-expression=n-8%3D3-8%3D-5><mrow><mrow><mrow><mi>n</mi><mo>−</mo><mn>8</mn></mrow><mo>=</mo><mrow><mn>3</mn><mo>−</mo><mn>8</mn></mrow></mrow><mo>=</mo><mrow><mo>−</mo><mn>5</mn></mrow></mrow></math>.</p>
+<table class="spi-table"><thead><tr><th scope="col">Expression</th><th scope="col">Given values</th><th scope="col">Substitution</th><th scope="col">Value</th></tr></thead><tbody><tr><td>4𝑎</td><td>𝑎=3</td><td>4×3</td><td>12</td></tr><tr><td>2𝑎𝑏</td><td>𝑎=3, 𝑏=4</td><td>2×3×4</td><td>24</td></tr><tr><td>𝑚⁄4</td><td>𝑚=20</td><td>20⁄4</td><td>5</td></tr><tr><td>2𝑝+𝑝</td><td>𝑝=5</td><td>2×5+5</td><td>15</td></tr></tbody></table>
+<p>Even though the values being substituted are positive, the final answer may be zero or negative. For example, when 𝑛=3, 𝑛−8=3−8=−5.</p>
 <div class="spi-box"><h4>Interactive substitution explorer</h4><p>Choose an example and change the positive integer values. Step through the substitution and calculation in order.</p>
-<div class="spi-controls"><label class="spi-field" for="spi-preset">Expression<select id="spi-preset"><option value="0">Addition: a + 7</option><option value="1">A numerical coefficient: 4x</option><option value="2">Multiplication before addition: 3x + 5</option><option value="3">Subtraction: 20 − 2p</option><option value="4">Two different letters: 2x + 3y</option><option value="5">Product of variables: 2ab</option><option value="6">A quotient: m ÷ 4</option><option value="7">Two operations with division</option></select></label><button type="button" class="spi-btn secondary" id="spi-model-reset">Reset model</button></div><div id="spi-inputs" class="spi-controls"></div><div id="spi-expression" class="spi-equation"><math class=nj-algebra-math data-nj-expression=a%2B7><mrow><mi>a</mi><mo>+</mo><mn>7</mn></mrow></math></div><div id="spi-values" class="spi-value-row"></div><p class="spi-step-label" id="spi-model-status" role="status"></p><div class="spi-model-grid" id="spi-model"></div><div class="spi-result" id="spi-result" hidden>Evaluated value<div class="spi-equation" id="spi-result-expression"></div></div><div class="spi-controls"><button type="button" class="spi-btn secondary" id="spi-back" disabled>Previous step</button><button type="button" class="spi-btn" id="spi-forward">Substitute values</button></div></div>
+<div class="spi-controls"><label class="spi-field" for="spi-preset">Expression<select id="spi-preset"><option value="0">Addition: a + 7</option><option value="1">A numerical coefficient: 4x</option><option value="2">Multiplication before addition: 3x + 5</option><option value="3">Subtraction: 20 − 2p</option><option value="4">Two different letters: 2x + 3y</option><option value="5">Product of variables: 2ab</option><option value="6">A quotient: m ÷ 4</option><option value="7">Two operations with division</option></select></label><button type="button" class="spi-btn secondary" id="spi-model-reset">Reset model</button></div><div id="spi-inputs" class="spi-controls"></div><div id="spi-expression" class="spi-equation">𝑎+7</div><div id="spi-values" class="spi-value-row"></div><p class="spi-step-label" id="spi-model-status" role="status"></p><div class="spi-model-grid" id="spi-model"></div><div class="spi-result" id="spi-result" hidden>Evaluated value<div class="spi-equation" id="spi-result-expression"></div></div><div class="spi-controls"><button type="button" class="spi-btn secondary" id="spi-back" disabled>Previous step</button><button type="button" class="spi-btn" id="spi-forward">Substitute values</button></div></div>
 <h3>Practise substituting values</h3><div class="spi-box"><div class="spi-controls"><label class="spi-field" for="spi-mode">Practice type<select id="spi-mode"><option value="single">Single operation</option><option value="linear">Multiplication and addition or subtraction</option><option value="multiple">Multiple letters</option><option value="division">Division</option><option value="all" selected>All questions</option></select></label><button class="spi-btn secondary" type="button" id="spi-reset">Reset practice</button></div><p class="spi-small" id="spi-round" aria-live="polite">Question 1</p><div class="spi-equation" id="spi-question" aria-live="polite"></div><div id="spi-question-values" class="spi-value-row"></div>
 <form id="spi-answer-form" novalidate><label class="spi-field" for="spi-answer">Evaluated value<input type="text" id="spi-answer" autocomplete="off" spellcheck="false" maxlength="20" placeholder="e.g. 24"></label><div class="spi-keyline" id="spi-keys"><button type="button" data-insert="−" aria-label="Insert minus">−</button></div><p class="spi-small">Enter the calculated integer, not the algebraic expression or unevaluated calculation.</p><div class="spi-controls"><button class="spi-btn" type="submit" id="spi-check">Check answer</button><button class="spi-btn secondary" type="button" id="spi-reveal">Reveal answer</button><button class="spi-btn" type="button" id="spi-next" disabled>Next question</button></div></form><p class="spi-feedback" id="spi-feedback" role="status"></p><p class="spi-small" id="spi-score" aria-live="polite">First answers correct: 0 / 0</p><p class="spi-small">Questions are shuffled without repeats within a round. Revealing an answer records an unsuccessful first attempt.</p></div>
 <noscript><p>JavaScript is required for the interactive explorer and practice. The static examples remain available.</p></noscript><div class="warning"><strong>Common mistakes:</strong> treating a coefficient as addition; joining digits instead of multiplying; swapping values assigned to different letters; calculating addition before multiplication; failing to substitute every occurrence of a letter.</div><div class="recap" id="prerequisite"><strong>Before you begin:</strong> recognise coefficients and the meaning of algebraic multiplication and division. Recall the priority of operations.</div></div>
@@ -237,7 +237,8 @@ math.nj-algebra-math{font-family:"Cambria Math","STIX Two Math","Latin Modern Ma
 'use strict';
 const escape=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;");
 const supers={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'-'};
-function normalize(s){return String(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
+const deitalic=s=>String(s).replace(/[\u{1D434}-\u{1D467}ℎ]/gu,c=>c.normalize('NFKC'));
+function normalize(s){return deitalic(s).trim().replace(/[−–—]/g,'-').replace(/[×·∙]/g,'*').replace(/[÷⁄]/g,'/').replace(/π/g,'pi').replace(/√/g,'sqrt').replace(/≤/g,'<=').replace(/≥/g,'>=').replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]+/g,x=>'^('+Array.from(x,c=>supers[c]).join('')+')');}
 function parse(raw){
  const s=normalize(raw);if(!s||s.length>300)throw Error('Incomplete expression');let pos=0,t=[];
  while(pos<s.length){const r=s.slice(pos),m=r.match(/^(?:\d+(?:\.\d*)?|\.\d+)(?:[eE][+-]?\d+)?|^sqrt|^pi|^[A-Za-z]|^(?:<=|>=|[=≡<>+*/^()\-])|^\s+/);if(!m)throw Error('Unreadable notation');let v=m[0];pos+=v.length;if(!v.trim())continue;let k=/^(?:\d|\.)/.test(v)?'n':v==='sqrt'?'sqrt':/^[a-z]/i.test(v)?'v':v;t.push({k,v});if(t.length>220)throw Error('Expression too long');}
@@ -273,13 +274,13 @@ function staticMath(raw){
 // and skill.js uses textContent for diagnostic feedback. Repair the latter
 // by decoding only our expression attribute and re-rendering the parsed AST.
 // Never insert the original HTML as executable markup.
-const displayToken=/<math class=nj-algebra-math data-nj-expression=([A-Za-z0-9%._~+-]+)>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧/g;
+const displayToken=/<math\s+class=(?:"nj-algebra-math"|'nj-algebra-math'|nj-algebra-math)\s+data-nj-expression=(?:"([A-Za-z0-9%._~+-]+)"|'([A-Za-z0-9%._~+-]+)'|([A-Za-z0-9%._~+-]+))\s*>[\s\S]*?<\/math>|⟦([^⟦⟧]+)⟧|([0-9\u{1D434}-\u{1D467}ℎ()+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*[\u{1D434}-\u{1D467}ℎ⁄][0-9\u{1D434}-\u{1D467}ℎ()+−=×⁄⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺]*)/gu;
 function formatText(value){
  const s=String(value);let last=0,out='';
  for(const m of s.matchAll(displayToken)){
-  out+=escape(s.slice(last,m.index));let raw=m[2];
-  try{if(raw===undefined)raw=decodeURIComponent(m[1]);out+=math(raw);}
-  catch{out+=escape(raw??m[0]);}
+  out+=escape(s.slice(last,m.index));let raw=m[4]??(m[5]===undefined?undefined:deitalic(m[5]));
+  try{if(raw===undefined)raw=decodeURIComponent(m[1]??m[2]??m[3]);out+=math(raw);}
+  catch{out+=escape(m[5]??raw??m[0]);}
   last=m.index+m[0].length;
  }
  return out+escape(s.slice(last));
@@ -287,9 +288,9 @@ function formatText(value){
 const api={parse,math,staticMath,formatText,normalize};
 if(typeof module==='object'&&module.exports)module.exports=api;
 if(typeof document==='undefined')return;
-if(window.NJAlgebraInput?.pageDisplayRevision)return;
+if((window.NJAlgebraInput?.pageDisplayRevision||0)>=2)return;
 const existing=window.NJAlgebraInput;
-api.pageDisplayRevision=1;window.NJAlgebraInput=api;
+api.pageDisplayRevision=2;window.NJAlgebraInput=api;
 const installed=new WeakMap();
 function attach(input,spec,control){
  if(installed.has(input))return;
