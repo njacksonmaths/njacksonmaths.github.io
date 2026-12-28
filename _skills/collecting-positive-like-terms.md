@@ -254,7 +254,8 @@ related:
   title: Collecting Like Surds
   skill_id: skill-number--surds-and-exact-values--simplifying-surds--collecting-like-surds
   description: Combine coefficients of matching radicals.
----<style>
+---
+<style>
 .nj-safe-fraction{display:inline-flex;vertical-align:middle;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;line-height:1.1;font-family:"Cambria Math","STIX Two Math",math,serif;margin:0 .12em}
 .nj-safe-fraction>span:first-child{border-bottom:1px solid currentColor;padding:0 .16em .08em}
 .nj-safe-fraction>span:last-child{padding:.08em .16em 0}

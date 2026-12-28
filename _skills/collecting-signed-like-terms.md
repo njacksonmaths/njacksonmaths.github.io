@@ -267,7 +267,8 @@ related:
   title: Expanding and Simplifying Multiple Single Brackets
   skill_id: skill-algebra--algebraic-notation-and-expressions--expanding-single-and-triple-brackets--expanding-and-simplifying-multiple-single-brackets
   description: Collect like terms after expanding brackets.
----<style>
+---
+<style>
 .nj-safe-fraction{display:inline-flex;vertical-align:middle;flex-direction:column;align-items:stretch;justify-content:center;text-align:center;line-height:1.1;font-family:"Cambria Math","STIX Two Math",math,serif;margin:0 .12em}
 .nj-safe-fraction>span:first-child{border-bottom:1px solid currentColor;padding:0 .16em .08em}
 .nj-safe-fraction>span:last-child{padding:.08em .16em 0}
